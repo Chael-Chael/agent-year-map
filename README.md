@@ -2,9 +2,11 @@
 
 A prompt that gets your coding agent to draw your year of AI agent conversations as one picture you can drag around.
 
+**[See mine live: my 2026 with agents, 1,808 conversations](https://chael-chael.github.io/blog/my-2026-with-agents/)**
+
 ![A big circle packed with small ones, one per conversation, tied by threads to the agents along the top](preview.png)
 
-*Made-up data. [Mine is here](https://chael-chael.github.io/blog/my-2026-with-agents/), and you can play with it.*
+*The picture above uses made-up data.*
 
 ## Use it
 
