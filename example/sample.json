@@ -1,0 +1,11262 @@
+{
+"title": "My 2026 with agents",
+"note": "Synthetic example data.",
+"topics": [
+{
+"name": "Research"
+},
+{
+"name": "Building tools"
+},
+{
+"name": "Study"
+},
+{
+"name": "Site & creative"
+},
+{
+"name": "Everyday"
+},
+{
+"name": "Automated runs",
+"auto": true
+}
+],
+"conversations": [
+{
+"id": "paper-reading-0",
+"agent": "Claude Code",
+"date": "2026-04-20",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 97,
+"replies": 775,
+"files": {
+"/paper-reading/part38.py": 1,
+"/paper-reading/part34.py": 3,
+"/paper-reading/part3.py": 1,
+"/paper-reading/part8.py": 3,
+"/paper-reading/part30.py": 1,
+"/paper-reading/part2.py": 1
+},
+"name": "RTFM"
+},
+{
+"id": "paper-reading-1",
+"agent": "Cursor",
+"date": "2026-09-09",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 38,
+"replies": 219,
+"files": {
+"/paper-reading/part23.py": 1,
+"/paper-reading/part15.py": 1,
+"/paper-reading/part37.py": 3
+},
+"name": "TL;DR"
+},
+{
+"id": "paper-reading-2",
+"agent": "Codex",
+"date": "2026-08-30",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 36,
+"replies": 230,
+"files": {
+"/paper-reading/part42.py": 3,
+"/paper-reading/part35.py": 1,
+"/paper-reading/part20.py": 1,
+"/paper-reading/part27.py": 3
+},
+"name": "Lost in|translation"
+},
+{
+"id": "paper-reading-3",
+"agent": "Codex",
+"date": "2026-03-25",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 34,
+"replies": 98,
+"files": {}
+},
+{
+"id": "paper-reading-4",
+"agent": "Codex",
+"date": "2026-01-29",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 25,
+"replies": 58,
+"files": {
+"/paper-reading/part13.py": 1,
+"/paper-reading/part23.py": 3,
+"/paper-reading/part38.py": 1
+}
+},
+{
+"id": "paper-reading-5",
+"agent": "Codex",
+"date": "2026-02-12",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 19,
+"replies": 128,
+"files": {}
+},
+{
+"id": "paper-reading-6",
+"agent": "Claude Code",
+"date": "2026-12-18",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 28,
+"replies": 175,
+"files": {
+"/paper-reading/part22.py": 3,
+"/paper-reading/part38.py": 3
+}
+},
+{
+"id": "paper-reading-7",
+"agent": "Claude Code",
+"date": "2026-03-23",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 26,
+"replies": 200,
+"files": {
+"/paper-reading/part0.py": 3,
+"/paper-reading/part33.py": 1,
+"/paper-reading/part7.py": 1,
+"/paper-reading/part39.py": 1
+}
+},
+{
+"id": "paper-reading-8",
+"agent": "Codex",
+"date": "2026-03-29",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 20,
+"replies": 166,
+"files": {}
+},
+{
+"id": "paper-reading-9",
+"agent": "Codex",
+"date": "2026-01-15",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 12,
+"replies": 34,
+"files": {
+"/paper-reading/part34.py": 3,
+"/paper-reading/part1.py": 3,
+"/paper-reading/part17.py": 3
+}
+},
+{
+"id": "paper-reading-10",
+"agent": "Cursor",
+"date": "2026-05-04",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 10,
+"replies": 56,
+"files": {}
+},
+{
+"id": "paper-reading-11",
+"agent": "Gemini CLI",
+"date": "2026-06-15",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 11,
+"replies": 26,
+"files": {
+"/paper-reading/part5.py": 1,
+"/paper-reading/part32.py": 1
+}
+},
+{
+"id": "paper-reading-12",
+"agent": "Codex",
+"date": "2026-02-08",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 8,
+"replies": 41,
+"files": {}
+},
+{
+"id": "paper-reading-13",
+"agent": "Codex",
+"date": "2026-01-08",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 9,
+"replies": 66,
+"files": {
+"/paper-reading/part45.py": 1,
+"/paper-reading/part6.py": 1
+}
+},
+{
+"id": "paper-reading-14",
+"agent": "Gemini CLI",
+"date": "2026-01-24",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 9,
+"replies": 81,
+"files": {
+"/paper-reading/part43.py": 1,
+"/paper-reading/part46.py": 1
+}
+},
+{
+"id": "paper-reading-15",
+"agent": "Codex",
+"date": "2026-03-05",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 7,
+"replies": 17,
+"files": {
+"/paper-reading/part13.py": 3
+}
+},
+{
+"id": "paper-reading-16",
+"agent": "Gemini CLI",
+"date": "2026-04-14",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 6,
+"replies": 44,
+"files": {
+"/paper-reading/part33.py": 3,
+"/paper-reading/part28.py": 3
+}
+},
+{
+"id": "paper-reading-17",
+"agent": "Codex",
+"date": "2026-06-03",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 13,
+"replies": 53,
+"files": {
+"/paper-reading/part3.py": 1,
+"/paper-reading/part16.py": 1,
+"/paper-reading/part25.py": 3
+}
+},
+{
+"id": "paper-reading-18",
+"agent": "Claude Code",
+"date": "2026-09-20",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 11,
+"replies": 59,
+"files": {
+"/paper-reading/part26.py": 1,
+"/paper-reading/part44.py": 3
+}
+},
+{
+"id": "paper-reading-19",
+"agent": "Cursor",
+"date": "2026-09-25",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 5,
+"replies": 41,
+"files": {}
+},
+{
+"id": "paper-reading-20",
+"agent": "Claude Code",
+"date": "2026-11-06",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 9,
+"replies": 62,
+"files": {
+"/paper-reading/part4.py": 3,
+"/paper-reading/part8.py": 1
+}
+},
+{
+"id": "paper-reading-21",
+"agent": "Claude Code",
+"date": "2026-11-30",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 5,
+"replies": 19,
+"files": {}
+},
+{
+"id": "paper-reading-22",
+"agent": "Codex",
+"date": "2026-11-26",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 8,
+"replies": 43,
+"files": {
+"/paper-reading/part41.py": 1
+}
+},
+{
+"id": "paper-reading-23",
+"agent": "Cursor",
+"date": "2026-06-08",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 6,
+"replies": 53,
+"files": {
+"/paper-reading/part14.py": 3,
+"/paper-reading/part46.py": 1
+}
+},
+{
+"id": "paper-reading-24",
+"agent": "Codex",
+"date": "2026-03-01",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 7,
+"replies": 56,
+"files": {
+"/paper-reading/part30.py": 3
+}
+},
+{
+"id": "paper-reading-25",
+"agent": "Codex",
+"date": "2026-03-29",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 7,
+"replies": 44,
+"files": {}
+},
+{
+"id": "paper-reading-26",
+"agent": "Codex",
+"date": "2026-04-14",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 8,
+"replies": 60,
+"files": {}
+},
+{
+"id": "paper-reading-27",
+"agent": "Claude Code",
+"date": "2026-03-06",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 7,
+"replies": 43,
+"files": {}
+},
+{
+"id": "paper-reading-28",
+"agent": "Claude Code",
+"date": "2026-09-22",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 24,
+"replies": 208,
+"files": {
+"/paper-reading/part17.py": 1
+}
+},
+{
+"id": "paper-reading-29",
+"agent": "Claude Code",
+"date": "2026-10-14",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 10,
+"replies": 25,
+"files": {
+"/paper-reading/part19.py": 3
+}
+},
+{
+"id": "paper-reading-30",
+"agent": "Claude Code",
+"date": "2026-01-21",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 7,
+"replies": 39,
+"files": {
+"/paper-reading/part9.py": 3
+}
+},
+{
+"id": "paper-reading-31",
+"agent": "Aider",
+"date": "2026-11-29",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 5,
+"replies": 37,
+"files": {
+"/paper-reading/part36.py": 1,
+"/paper-reading/part42.py": 3
+}
+},
+{
+"id": "paper-reading-32",
+"agent": "Aider",
+"date": "2026-01-10",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 7,
+"replies": 26,
+"files": {
+"/paper-reading/part10.py": 3
+}
+},
+{
+"id": "paper-reading-33",
+"agent": "Claude Code",
+"date": "2026-11-01",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 9,
+"files": {
+"/paper-reading/part22.py": 1,
+"/paper-reading/part26.py": 1
+}
+},
+{
+"id": "paper-reading-34",
+"agent": "Claude Code",
+"date": "2026-09-02",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 8,
+"replies": 22,
+"files": {
+"/paper-reading/part10.py": 1
+}
+},
+{
+"id": "paper-reading-35",
+"agent": "Claude Code",
+"date": "2026-05-16",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 6,
+"replies": 30,
+"files": {}
+},
+{
+"id": "paper-reading-36",
+"agent": "Codex",
+"date": "2026-11-02",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 16,
+"files": {}
+},
+{
+"id": "paper-reading-37",
+"agent": "Cursor",
+"date": "2026-03-23",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 5,
+"replies": 29,
+"files": {
+"/paper-reading/part36.py": 1
+}
+},
+{
+"id": "paper-reading-38",
+"agent": "Claude Code",
+"date": "2026-07-05",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 17,
+"files": {
+"/paper-reading/part41.py": 3
+}
+},
+{
+"id": "paper-reading-39",
+"agent": "Gemini CLI",
+"date": "2026-09-17",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 16,
+"files": {
+"/paper-reading/part19.py": 3
+}
+},
+{
+"id": "paper-reading-40",
+"agent": "Aider",
+"date": "2026-06-01",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 16,
+"files": {
+"/paper-reading/part37.py": 3,
+"/paper-reading/part3.py": 3
+}
+},
+{
+"id": "paper-reading-41",
+"agent": "Codex",
+"date": "2026-05-05",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 7,
+"replies": 32,
+"files": {
+"/paper-reading/part13.py": 1,
+"/paper-reading/part30.py": 1
+}
+},
+{
+"id": "paper-reading-42",
+"agent": "Gemini CLI",
+"date": "2026-04-14",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 6,
+"replies": 42,
+"files": {
+"/paper-reading/part21.py": 1
+}
+},
+{
+"id": "paper-reading-43",
+"agent": "Aider",
+"date": "2026-09-25",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 5,
+"replies": 30,
+"files": {
+"/paper-reading/part27.py": 1
+}
+},
+{
+"id": "paper-reading-44",
+"agent": "Codex",
+"date": "2026-01-25",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 5,
+"replies": 24,
+"files": {
+"/paper-reading/part3.py": 3,
+"/paper-reading/part46.py": 3
+}
+},
+{
+"id": "paper-reading-45",
+"agent": "Claude Code",
+"date": "2026-02-15",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 34,
+"files": {}
+},
+{
+"id": "paper-reading-46",
+"agent": "Codex",
+"date": "2026-09-23",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 24,
+"files": {}
+},
+{
+"id": "paper-reading-47",
+"agent": "Codex",
+"date": "2026-09-01",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 27,
+"files": {
+"/paper-reading/part19.py": 3
+}
+},
+{
+"id": "paper-reading-48",
+"agent": "Codex",
+"date": "2026-12-05",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 16,
+"files": {}
+},
+{
+"id": "paper-reading-49",
+"agent": "Gemini CLI",
+"date": "2026-07-02",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 23,
+"files": {}
+},
+{
+"id": "paper-reading-50",
+"agent": "Claude Code",
+"date": "2026-01-28",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 11,
+"files": {
+"/paper-reading/part24.py": 3,
+"/paper-reading/part15.py": 1
+}
+},
+{
+"id": "paper-reading-51",
+"agent": "Claude Code",
+"date": "2026-09-25",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 31,
+"files": {
+"/paper-reading/part42.py": 3,
+"/paper-reading/part14.py": 3
+}
+},
+{
+"id": "paper-reading-52",
+"agent": "Codex",
+"date": "2026-04-02",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 9,
+"files": {}
+},
+{
+"id": "paper-reading-53",
+"agent": "Claude Code",
+"date": "2026-12-19",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 14,
+"files": {}
+},
+{
+"id": "paper-reading-54",
+"agent": "Aider",
+"date": "2026-04-23",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 24,
+"files": {
+"/paper-reading/part11.py": 3,
+"/paper-reading/part3.py": 3
+}
+},
+{
+"id": "paper-reading-55",
+"agent": "Claude Code",
+"date": "2026-10-18",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 25,
+"files": {
+"/paper-reading/part11.py": 1
+}
+},
+{
+"id": "paper-reading-56",
+"agent": "Gemini CLI",
+"date": "2026-10-20",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 22,
+"files": {}
+},
+{
+"id": "paper-reading-57",
+"agent": "Gemini CLI",
+"date": "2026-06-03",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 27,
+"files": {}
+},
+{
+"id": "paper-reading-58",
+"agent": "Codex",
+"date": "2026-11-13",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 13,
+"files": {
+"/paper-reading/part34.py": 1
+}
+},
+{
+"id": "paper-reading-59",
+"agent": "Claude Code",
+"date": "2026-04-24",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 12,
+"files": {}
+},
+{
+"id": "paper-reading-60",
+"agent": "Claude Code",
+"date": "2026-07-09",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 4,
+"replies": 12,
+"files": {}
+},
+{
+"id": "paper-reading-61",
+"agent": "Codex",
+"date": "2026-09-24",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 16,
+"files": {}
+},
+{
+"id": "paper-reading-62",
+"agent": "Claude Code",
+"date": "2026-11-29",
+"topic": "Research",
+"project": "paper-reading",
+"prompts": 3,
+"replies": 8,
+"files": {
+"/paper-reading/part9.py": 3,
+"/paper-reading/part43.py": 3
+}
+},
+{
+"id": "training-0",
+"agent": "Claude Code",
+"date": "2026-09-25",
+"topic": "Research",
+"project": "training",
+"prompts": 71,
+"replies": 531,
+"files": {
+"/training/part12.py": 3,
+"/training/part21.py": 3,
+"/training/part46.py": 3,
+"/training/part11.py": 1,
+"/training/part45.py": 3,
+"/training/part8.py": 3
+},
+"name": "GPU go|brrr"
+},
+{
+"id": "training-1",
+"agent": "Codex",
+"date": "2026-09-19",
+"topic": "Research",
+"project": "training",
+"prompts": 36,
+"replies": 271,
+"files": {
+"/training/part12.py": 3,
+"/training/part34.py": 1,
+"/training/part33.py": 3,
+"/training/part2.py": 3,
+"/training/part38.py": 1
+},
+"name": "Number|go up?"
+},
+{
+"id": "training-2",
+"agent": "Codex",
+"date": "2026-09-12",
+"topic": "Research",
+"project": "training",
+"prompts": 37,
+"replies": 202,
+"files": {
+"/training/part1.py": 3,
+"/training/part37.py": 3
+},
+"name": "Loop|the loop"
+},
+{
+"id": "training-3",
+"agent": "Claude Code",
+"date": "2026-10-29",
+"topic": "Research",
+"project": "training",
+"prompts": 33,
+"replies": 68,
+"files": {
+"/training/part14.py": 3,
+"/training/part19.py": 1,
+"/training/part21.py": 1
+}
+},
+{
+"id": "training-4",
+"agent": "Codex",
+"date": "2026-09-10",
+"topic": "Research",
+"project": "training",
+"prompts": 26,
+"replies": 227,
+"files": {
+"/training/part41.py": 1,
+"/training/part30.py": 3
+}
+},
+{
+"id": "training-5",
+"agent": "Aider",
+"date": "2026-01-18",
+"topic": "Research",
+"project": "training",
+"prompts": 21,
+"replies": 108,
+"files": {
+"/training/part3.py": 3
+}
+},
+{
+"id": "training-6",
+"agent": "Codex",
+"date": "2026-02-03",
+"topic": "Research",
+"project": "training",
+"prompts": 21,
+"replies": 84,
+"files": {
+"/training/part30.py": 3,
+"/training/part40.py": 3,
+"/training/part33.py": 1
+}
+},
+{
+"id": "training-7",
+"agent": "Codex",
+"date": "2026-03-14",
+"topic": "Research",
+"project": "training",
+"prompts": 20,
+"replies": 174,
+"files": {
+"/training/part34.py": 1,
+"/training/part8.py": 3,
+"/training/part43.py": 1
+}
+},
+{
+"id": "training-8",
+"agent": "Gemini CLI",
+"date": "2026-05-03",
+"topic": "Research",
+"project": "training",
+"prompts": 11,
+"replies": 84,
+"files": {
+"/training/part26.py": 3
+}
+},
+{
+"id": "training-9",
+"agent": "Codex",
+"date": "2026-08-16",
+"topic": "Research",
+"project": "training",
+"prompts": 18,
+"replies": 56,
+"files": {
+"/training/part45.py": 1
+}
+},
+{
+"id": "training-10",
+"agent": "Claude Code",
+"date": "2026-10-29",
+"topic": "Research",
+"project": "training",
+"prompts": 12,
+"replies": 52,
+"files": {
+"/training/part11.py": 1,
+"/training/part25.py": 3,
+"/training/part26.py": 1
+}
+},
+{
+"id": "training-11",
+"agent": "Claude Code",
+"date": "2026-12-11",
+"topic": "Research",
+"project": "training",
+"prompts": 15,
+"replies": 89,
+"files": {
+"/training/part2.py": 1,
+"/training/part19.py": 3
+}
+},
+{
+"id": "training-12",
+"agent": "Claude Code",
+"date": "2026-11-20",
+"topic": "Research",
+"project": "training",
+"prompts": 9,
+"replies": 27,
+"files": {
+"/training/part13.py": 1
+}
+},
+{
+"id": "training-13",
+"agent": "Claude Code",
+"date": "2026-07-18",
+"topic": "Research",
+"project": "training",
+"prompts": 8,
+"replies": 36,
+"files": {
+"/training/part30.py": 3
+}
+},
+{
+"id": "training-14",
+"agent": "Codex",
+"date": "2026-11-12",
+"topic": "Research",
+"project": "training",
+"prompts": 8,
+"replies": 17,
+"files": {}
+},
+{
+"id": "training-15",
+"agent": "Codex",
+"date": "2026-06-05",
+"topic": "Research",
+"project": "training",
+"prompts": 10,
+"replies": 21,
+"files": {}
+},
+{
+"id": "training-16",
+"agent": "Claude Code",
+"date": "2026-05-16",
+"topic": "Research",
+"project": "training",
+"prompts": 9,
+"replies": 47,
+"files": {
+"/training/part16.py": 3
+}
+},
+{
+"id": "training-17",
+"agent": "Claude Code",
+"date": "2026-08-16",
+"topic": "Research",
+"project": "training",
+"prompts": 11,
+"replies": 46,
+"files": {
+"/training/part24.py": 3,
+"/training/part34.py": 1
+}
+},
+{
+"id": "training-18",
+"agent": "Cursor",
+"date": "2026-09-10",
+"topic": "Research",
+"project": "training",
+"prompts": 9,
+"replies": 77,
+"files": {
+"/training/part27.py": 3,
+"/training/part12.py": 3
+}
+},
+{
+"id": "training-19",
+"agent": "Claude Code",
+"date": "2026-02-20",
+"topic": "Research",
+"project": "training",
+"prompts": 8,
+"replies": 39,
+"files": {
+"/training/part39.py": 1
+}
+},
+{
+"id": "training-20",
+"agent": "Cursor",
+"date": "2026-08-17",
+"topic": "Research",
+"project": "training",
+"prompts": 11,
+"replies": 48,
+"files": {
+"/training/part40.py": 3
+}
+},
+{
+"id": "training-21",
+"agent": "Claude Code",
+"date": "2026-09-09",
+"topic": "Research",
+"project": "training",
+"prompts": 7,
+"replies": 49,
+"files": {
+"/training/part14.py": 1,
+"/training/part13.py": 3
+}
+},
+{
+"id": "training-22",
+"agent": "Codex",
+"date": "2026-07-06",
+"topic": "Research",
+"project": "training",
+"prompts": 8,
+"replies": 18,
+"files": {
+"/training/part11.py": 3,
+"/training/part12.py": 3
+}
+},
+{
+"id": "training-23",
+"agent": "Codex",
+"date": "2026-09-23",
+"topic": "Research",
+"project": "training",
+"prompts": 8,
+"replies": 50,
+"files": {
+"/training/part38.py": 1
+}
+},
+{
+"id": "training-24",
+"agent": "Claude Code",
+"date": "2026-09-12",
+"topic": "Research",
+"project": "training",
+"prompts": 6,
+"replies": 43,
+"files": {}
+},
+{
+"id": "training-25",
+"agent": "Claude Code",
+"date": "2026-04-14",
+"topic": "Research",
+"project": "training",
+"prompts": 8,
+"replies": 59,
+"files": {
+"/training/part45.py": 1
+}
+},
+{
+"id": "training-26",
+"agent": "Claude Code",
+"date": "2026-07-08",
+"topic": "Research",
+"project": "training",
+"prompts": 6,
+"replies": 30,
+"files": {
+"/training/part24.py": 3,
+"/training/part12.py": 1
+}
+},
+{
+"id": "training-27",
+"agent": "Gemini CLI",
+"date": "2026-05-13",
+"topic": "Research",
+"project": "training",
+"prompts": 7,
+"replies": 37,
+"files": {}
+},
+{
+"id": "training-28",
+"agent": "Claude Code",
+"date": "2026-10-23",
+"topic": "Research",
+"project": "training",
+"prompts": 7,
+"replies": 55,
+"files": {}
+},
+{
+"id": "training-29",
+"agent": "Claude Code",
+"date": "2026-10-13",
+"topic": "Research",
+"project": "training",
+"prompts": 10,
+"replies": 39,
+"files": {}
+},
+{
+"id": "training-30",
+"agent": "Codex",
+"date": "2026-11-10",
+"topic": "Research",
+"project": "training",
+"prompts": 6,
+"replies": 18,
+"files": {
+"/training/part41.py": 1,
+"/training/part2.py": 1
+}
+},
+{
+"id": "training-31",
+"agent": "Claude Code",
+"date": "2026-11-12",
+"topic": "Research",
+"project": "training",
+"prompts": 5,
+"replies": 38,
+"files": {
+"/training/part13.py": 1,
+"/training/part5.py": 1
+}
+},
+{
+"id": "training-32",
+"agent": "Cursor",
+"date": "2026-07-30",
+"topic": "Research",
+"project": "training",
+"prompts": 5,
+"replies": 11,
+"files": {}
+},
+{
+"id": "training-33",
+"agent": "Claude Code",
+"date": "2026-11-29",
+"topic": "Research",
+"project": "training",
+"prompts": 4,
+"replies": 27,
+"files": {}
+},
+{
+"id": "training-34",
+"agent": "Cursor",
+"date": "2026-07-08",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 24,
+"files": {
+"/training/part10.py": 1
+}
+},
+{
+"id": "training-35",
+"agent": "Gemini CLI",
+"date": "2026-11-23",
+"topic": "Research",
+"project": "training",
+"prompts": 6,
+"replies": 18,
+"files": {
+"/training/part18.py": 1
+}
+},
+{
+"id": "training-36",
+"agent": "Claude Code",
+"date": "2026-09-04",
+"topic": "Research",
+"project": "training",
+"prompts": 5,
+"replies": 20,
+"files": {}
+},
+{
+"id": "training-37",
+"agent": "Claude Code",
+"date": "2026-08-31",
+"topic": "Research",
+"project": "training",
+"prompts": 5,
+"replies": 18,
+"files": {
+"/training/part28.py": 1,
+"/training/part45.py": 3
+}
+},
+{
+"id": "training-38",
+"agent": "Claude Code",
+"date": "2026-11-08",
+"topic": "Research",
+"project": "training",
+"prompts": 5,
+"replies": 15,
+"files": {}
+},
+{
+"id": "training-39",
+"agent": "Claude Code",
+"date": "2026-10-18",
+"topic": "Research",
+"project": "training",
+"prompts": 5,
+"replies": 27,
+"files": {
+"/training/part10.py": 1,
+"/training/part33.py": 1
+}
+},
+{
+"id": "training-40",
+"agent": "Codex",
+"date": "2026-04-23",
+"topic": "Research",
+"project": "training",
+"prompts": 4,
+"replies": 13,
+"files": {
+"/training/part22.py": 1
+}
+},
+{
+"id": "training-41",
+"agent": "Codex",
+"date": "2026-07-15",
+"topic": "Research",
+"project": "training",
+"prompts": 5,
+"replies": 31,
+"files": {
+"/training/part18.py": 1,
+"/training/part4.py": 3
+}
+},
+{
+"id": "training-42",
+"agent": "Cursor",
+"date": "2026-11-07",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 10,
+"files": {
+"/training/part11.py": 3
+}
+},
+{
+"id": "training-43",
+"agent": "Codex",
+"date": "2026-08-29",
+"topic": "Research",
+"project": "training",
+"prompts": 4,
+"replies": 36,
+"files": {
+"/training/part37.py": 3,
+"/training/part44.py": 3
+}
+},
+{
+"id": "training-44",
+"agent": "Claude Code",
+"date": "2026-04-30",
+"topic": "Research",
+"project": "training",
+"prompts": 9,
+"replies": 27,
+"files": {
+"/training/part28.py": 3,
+"/training/part41.py": 1
+}
+},
+{
+"id": "training-45",
+"agent": "Claude Code",
+"date": "2026-02-17",
+"topic": "Research",
+"project": "training",
+"prompts": 6,
+"replies": 48,
+"files": {
+"/training/part36.py": 3,
+"/training/part15.py": 1
+}
+},
+{
+"id": "training-46",
+"agent": "Claude Code",
+"date": "2026-12-02",
+"topic": "Research",
+"project": "training",
+"prompts": 4,
+"replies": 32,
+"files": {
+"/training/part29.py": 1,
+"/training/part23.py": 1
+}
+},
+{
+"id": "training-47",
+"agent": "Codex",
+"date": "2026-06-14",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 18,
+"files": {}
+},
+{
+"id": "training-48",
+"agent": "Claude Code",
+"date": "2026-05-23",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 23,
+"files": {
+"/training/part7.py": 1
+}
+},
+{
+"id": "training-49",
+"agent": "Claude Code",
+"date": "2026-08-06",
+"topic": "Research",
+"project": "training",
+"prompts": 6,
+"replies": 33,
+"files": {
+"/training/part44.py": 1,
+"/training/part10.py": 1
+}
+},
+{
+"id": "training-50",
+"agent": "Claude Code",
+"date": "2026-08-03",
+"topic": "Research",
+"project": "training",
+"prompts": 4,
+"replies": 34,
+"files": {
+"/training/part18.py": 1
+}
+},
+{
+"id": "training-51",
+"agent": "Claude Code",
+"date": "2026-01-31",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 18,
+"files": {
+"/training/part10.py": 1,
+"/training/part24.py": 1
+}
+},
+{
+"id": "training-52",
+"agent": "Cursor",
+"date": "2026-07-07",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 12,
+"files": {
+"/training/part33.py": 1
+}
+},
+{
+"id": "training-53",
+"agent": "Aider",
+"date": "2026-08-28",
+"topic": "Research",
+"project": "training",
+"prompts": 4,
+"replies": 23,
+"files": {
+"/training/part9.py": 3,
+"/training/part41.py": 1
+}
+},
+{
+"id": "training-54",
+"agent": "Codex",
+"date": "2026-11-12",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 12,
+"files": {
+"/training/part27.py": 3,
+"/training/part34.py": 1
+}
+},
+{
+"id": "training-55",
+"agent": "Codex",
+"date": "2026-09-01",
+"topic": "Research",
+"project": "training",
+"prompts": 2,
+"replies": 16,
+"files": {}
+},
+{
+"id": "training-56",
+"agent": "Claude Code",
+"date": "2026-03-18",
+"topic": "Research",
+"project": "training",
+"prompts": 2,
+"replies": 6,
+"files": {}
+},
+{
+"id": "training-57",
+"agent": "Codex",
+"date": "2026-05-22",
+"topic": "Research",
+"project": "training",
+"prompts": 6,
+"replies": 54,
+"files": {
+"/training/part45.py": 3,
+"/training/part25.py": 3
+}
+},
+{
+"id": "training-58",
+"agent": "Claude Code",
+"date": "2026-07-05",
+"topic": "Research",
+"project": "training",
+"prompts": 5,
+"replies": 41,
+"files": {}
+},
+{
+"id": "training-59",
+"agent": "Codex",
+"date": "2026-01-07",
+"topic": "Research",
+"project": "training",
+"prompts": 2,
+"replies": 13,
+"files": {
+"/training/part28.py": 1,
+"/training/part40.py": 1
+}
+},
+{
+"id": "training-60",
+"agent": "Claude Code",
+"date": "2026-08-26",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 9,
+"files": {
+"/training/part29.py": 3
+}
+},
+{
+"id": "training-61",
+"agent": "Claude Code",
+"date": "2026-07-29",
+"topic": "Research",
+"project": "training",
+"prompts": 4,
+"replies": 24,
+"files": {
+"/training/part7.py": 3
+}
+},
+{
+"id": "training-62",
+"agent": "Claude Code",
+"date": "2026-08-01",
+"topic": "Research",
+"project": "training",
+"prompts": 3,
+"replies": 27,
+"files": {
+"/training/part17.py": 1
+}
+},
+{
+"id": "thesis-0",
+"agent": "Cursor",
+"date": "2026-04-26",
+"topic": "Research",
+"project": "thesis",
+"prompts": 91,
+"replies": 546,
+"files": {
+"/thesis/part5.py": 3,
+"/thesis/part15.py": 3,
+"/thesis/part1.py": 1,
+"/thesis/part35.py": 1
+},
+"name": "Kill your|darlings"
+},
+{
+"id": "thesis-1",
+"agent": "Gemini CLI",
+"date": "2026-08-09",
+"topic": "Research",
+"project": "thesis",
+"prompts": 51,
+"replies": 364,
+"files": {
+"/thesis/part3.py": 3,
+"/thesis/part7.py": 1,
+"/thesis/part36.py": 3,
+"/thesis/part11.py": 3,
+"/thesis/part16.py": 3,
+"/thesis/part1.py": 1
+},
+"name": "Figure 3, again"
+},
+{
+"id": "thesis-2",
+"agent": "Codex",
+"date": "2026-10-19",
+"topic": "Research",
+"project": "thesis",
+"prompts": 38,
+"replies": 330,
+"files": {
+"/thesis/part20.py": 3
+}
+},
+{
+"id": "thesis-3",
+"agent": "Claude Code",
+"date": "2026-07-27",
+"topic": "Research",
+"project": "thesis",
+"prompts": 20,
+"replies": 124,
+"files": {
+"/thesis/part11.py": 1,
+"/thesis/part7.py": 1
+}
+},
+{
+"id": "thesis-4",
+"agent": "Claude Code",
+"date": "2026-03-22",
+"topic": "Research",
+"project": "thesis",
+"prompts": 25,
+"replies": 83,
+"files": {}
+},
+{
+"id": "thesis-5",
+"agent": "Codex",
+"date": "2026-10-24",
+"topic": "Research",
+"project": "thesis",
+"prompts": 15,
+"replies": 129,
+"files": {
+"/thesis/part38.py": 1,
+"/thesis/part28.py": 1
+}
+},
+{
+"id": "thesis-6",
+"agent": "Codex",
+"date": "2026-02-11",
+"topic": "Research",
+"project": "thesis",
+"prompts": 13,
+"replies": 68,
+"files": {
+"/thesis/part19.py": 3,
+"/thesis/part27.py": 3,
+"/thesis/part37.py": 1
+}
+},
+{
+"id": "thesis-7",
+"agent": "Codex",
+"date": "2026-04-22",
+"topic": "Research",
+"project": "thesis",
+"prompts": 20,
+"replies": 81,
+"files": {}
+},
+{
+"id": "thesis-8",
+"agent": "Claude Code",
+"date": "2026-11-24",
+"topic": "Research",
+"project": "thesis",
+"prompts": 16,
+"replies": 47,
+"files": {
+"/thesis/part4.py": 1,
+"/thesis/part39.py": 1
+}
+},
+{
+"id": "thesis-9",
+"agent": "Codex",
+"date": "2026-12-03",
+"topic": "Research",
+"project": "thesis",
+"prompts": 12,
+"replies": 104,
+"files": {
+"/thesis/part37.py": 1,
+"/thesis/part26.py": 1,
+"/thesis/part25.py": 1
+}
+},
+{
+"id": "thesis-10",
+"agent": "Claude Code",
+"date": "2026-09-20",
+"topic": "Research",
+"project": "thesis",
+"prompts": 13,
+"replies": 67,
+"files": {
+"/thesis/part32.py": 1
+}
+},
+{
+"id": "thesis-11",
+"agent": "Cursor",
+"date": "2026-05-01",
+"topic": "Research",
+"project": "thesis",
+"prompts": 11,
+"replies": 80,
+"files": {
+"/thesis/part2.py": 1
+}
+},
+{
+"id": "thesis-12",
+"agent": "Codex",
+"date": "2026-04-26",
+"topic": "Research",
+"project": "thesis",
+"prompts": 9,
+"replies": 66,
+"files": {
+"/thesis/part28.py": 3,
+"/thesis/part0.py": 1
+}
+},
+{
+"id": "thesis-13",
+"agent": "Codex",
+"date": "2026-01-26",
+"topic": "Research",
+"project": "thesis",
+"prompts": 12,
+"replies": 102,
+"files": {
+"/thesis/part24.py": 1
+}
+},
+{
+"id": "thesis-14",
+"agent": "Claude Code",
+"date": "2026-07-11",
+"topic": "Research",
+"project": "thesis",
+"prompts": 7,
+"replies": 31,
+"files": {
+"/thesis/part36.py": 3
+}
+},
+{
+"id": "thesis-15",
+"agent": "Claude Code",
+"date": "2026-05-06",
+"topic": "Research",
+"project": "thesis",
+"prompts": 8,
+"replies": 49,
+"files": {
+"/thesis/part17.py": 3
+}
+},
+{
+"id": "thesis-16",
+"agent": "Claude Code",
+"date": "2026-03-13",
+"topic": "Research",
+"project": "thesis",
+"prompts": 6,
+"replies": 29,
+"files": {}
+},
+{
+"id": "thesis-17",
+"agent": "Cursor",
+"date": "2026-10-05",
+"topic": "Research",
+"project": "thesis",
+"prompts": 9,
+"replies": 32,
+"files": {}
+},
+{
+"id": "thesis-18",
+"agent": "Codex",
+"date": "2026-04-04",
+"topic": "Research",
+"project": "thesis",
+"prompts": 7,
+"replies": 37,
+"files": {
+"/thesis/part29.py": 1,
+"/thesis/part38.py": 3
+}
+},
+{
+"id": "thesis-19",
+"agent": "Claude Code",
+"date": "2026-01-22",
+"topic": "Research",
+"project": "thesis",
+"prompts": 10,
+"replies": 34,
+"files": {}
+},
+{
+"id": "thesis-20",
+"agent": "Codex",
+"date": "2026-09-25",
+"topic": "Research",
+"project": "thesis",
+"prompts": 7,
+"replies": 41,
+"files": {
+"/thesis/part40.py": 3,
+"/thesis/part27.py": 1
+}
+},
+{
+"id": "thesis-21",
+"agent": "Codex",
+"date": "2026-11-17",
+"topic": "Research",
+"project": "thesis",
+"prompts": 12,
+"replies": 87,
+"files": {
+"/thesis/part10.py": 3,
+"/thesis/part6.py": 3,
+"/thesis/part0.py": 3
+}
+},
+{
+"id": "thesis-22",
+"agent": "Codex",
+"date": "2026-08-29",
+"topic": "Research",
+"project": "thesis",
+"prompts": 9,
+"replies": 44,
+"files": {
+"/thesis/part1.py": 3,
+"/thesis/part32.py": 1
+}
+},
+{
+"id": "thesis-23",
+"agent": "Cursor",
+"date": "2026-10-10",
+"topic": "Research",
+"project": "thesis",
+"prompts": 8,
+"replies": 30,
+"files": {
+"/thesis/part13.py": 1
+}
+},
+{
+"id": "thesis-24",
+"agent": "Cursor",
+"date": "2026-08-18",
+"topic": "Research",
+"project": "thesis",
+"prompts": 7,
+"replies": 57,
+"files": {}
+},
+{
+"id": "thesis-25",
+"agent": "Codex",
+"date": "2026-04-22",
+"topic": "Research",
+"project": "thesis",
+"prompts": 7,
+"replies": 42,
+"files": {
+"/thesis/part28.py": 3
+}
+},
+{
+"id": "thesis-26",
+"agent": "Codex",
+"date": "2026-06-12",
+"topic": "Research",
+"project": "thesis",
+"prompts": 9,
+"replies": 32,
+"files": {
+"/thesis/part20.py": 3
+}
+},
+{
+"id": "thesis-27",
+"agent": "Codex",
+"date": "2026-04-30",
+"topic": "Research",
+"project": "thesis",
+"prompts": 23,
+"replies": 169,
+"files": {
+"/thesis/part14.py": 3,
+"/thesis/part21.py": 3,
+"/thesis/part39.py": 3
+}
+},
+{
+"id": "thesis-28",
+"agent": "Aider",
+"date": "2026-02-11",
+"topic": "Research",
+"project": "thesis",
+"prompts": 7,
+"replies": 42,
+"files": {}
+},
+{
+"id": "thesis-29",
+"agent": "Codex",
+"date": "2026-04-08",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 20,
+"files": {
+"/thesis/part7.py": 1,
+"/thesis/part2.py": 3
+}
+},
+{
+"id": "thesis-30",
+"agent": "Codex",
+"date": "2026-10-04",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 20,
+"files": {
+"/thesis/part39.py": 3,
+"/thesis/part34.py": 3
+}
+},
+{
+"id": "thesis-31",
+"agent": "Cursor",
+"date": "2026-12-16",
+"topic": "Research",
+"project": "thesis",
+"prompts": 9,
+"replies": 51,
+"files": {}
+},
+{
+"id": "thesis-32",
+"agent": "Codex",
+"date": "2026-08-21",
+"topic": "Research",
+"project": "thesis",
+"prompts": 6,
+"replies": 21,
+"files": {}
+},
+{
+"id": "thesis-33",
+"agent": "Gemini CLI",
+"date": "2026-02-11",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 22,
+"files": {}
+},
+{
+"id": "thesis-34",
+"agent": "Cursor",
+"date": "2026-11-27",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 33,
+"files": {
+"/thesis/part34.py": 1,
+"/thesis/part17.py": 3
+}
+},
+{
+"id": "thesis-35",
+"agent": "Aider",
+"date": "2026-01-26",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 13,
+"files": {}
+},
+{
+"id": "thesis-36",
+"agent": "Codex",
+"date": "2026-10-22",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 27,
+"files": {}
+},
+{
+"id": "thesis-37",
+"agent": "Codex",
+"date": "2026-09-17",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 16,
+"files": {
+"/thesis/part18.py": 3,
+"/thesis/part16.py": 1
+}
+},
+{
+"id": "thesis-38",
+"agent": "Cursor",
+"date": "2026-06-18",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 23,
+"files": {
+"/thesis/part9.py": 1,
+"/thesis/part8.py": 1
+}
+},
+{
+"id": "thesis-39",
+"agent": "Codex",
+"date": "2026-07-16",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 32,
+"files": {
+"/thesis/part9.py": 3
+}
+},
+{
+"id": "thesis-40",
+"agent": "Codex",
+"date": "2026-12-04",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 34,
+"files": {
+"/thesis/part27.py": 3,
+"/thesis/part10.py": 3
+}
+},
+{
+"id": "thesis-41",
+"agent": "Cursor",
+"date": "2026-10-30",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 33,
+"files": {}
+},
+{
+"id": "thesis-42",
+"agent": "Codex",
+"date": "2026-05-09",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 15,
+"files": {}
+},
+{
+"id": "thesis-43",
+"agent": "Claude Code",
+"date": "2026-06-07",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 23,
+"files": {
+"/thesis/part42.py": 1,
+"/thesis/part6.py": 3
+}
+},
+{
+"id": "thesis-44",
+"agent": "Cursor",
+"date": "2026-11-09",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 13,
+"files": {
+"/thesis/part25.py": 3
+}
+},
+{
+"id": "thesis-45",
+"agent": "Claude Code",
+"date": "2026-07-21",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 18,
+"files": {
+"/thesis/part44.py": 1,
+"/thesis/part16.py": 3
+}
+},
+{
+"id": "thesis-46",
+"agent": "Codex",
+"date": "2026-07-27",
+"topic": "Research",
+"project": "thesis",
+"prompts": 7,
+"replies": 19,
+"files": {
+"/thesis/part33.py": 1,
+"/thesis/part41.py": 1
+}
+},
+{
+"id": "thesis-47",
+"agent": "Codex",
+"date": "2026-11-28",
+"topic": "Research",
+"project": "thesis",
+"prompts": 13,
+"replies": 61,
+"files": {
+"/thesis/part26.py": 1
+}
+},
+{
+"id": "thesis-48",
+"agent": "Claude Code",
+"date": "2026-12-17",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 20,
+"files": {
+"/thesis/part26.py": 1
+}
+},
+{
+"id": "thesis-49",
+"agent": "Codex",
+"date": "2026-07-25",
+"topic": "Research",
+"project": "thesis",
+"prompts": 17,
+"replies": 150,
+"files": {
+"/thesis/part42.py": 3
+}
+},
+{
+"id": "thesis-50",
+"agent": "Codex",
+"date": "2026-02-08",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 10,
+"files": {}
+},
+{
+"id": "thesis-51",
+"agent": "Cursor",
+"date": "2026-06-09",
+"topic": "Research",
+"project": "thesis",
+"prompts": 10,
+"replies": 36,
+"files": {
+"/thesis/part12.py": 1
+}
+},
+{
+"id": "thesis-52",
+"agent": "Codex",
+"date": "2026-04-03",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 24,
+"files": {
+"/thesis/part13.py": 3,
+"/thesis/part23.py": 3
+}
+},
+{
+"id": "thesis-53",
+"agent": "Codex",
+"date": "2026-09-18",
+"topic": "Research",
+"project": "thesis",
+"prompts": 3,
+"replies": 14,
+"files": {
+"/thesis/part0.py": 3,
+"/thesis/part45.py": 1
+}
+},
+{
+"id": "thesis-54",
+"agent": "Claude Code",
+"date": "2026-09-19",
+"topic": "Research",
+"project": "thesis",
+"prompts": 8,
+"replies": 50,
+"files": {}
+},
+{
+"id": "thesis-55",
+"agent": "Claude Code",
+"date": "2026-04-27",
+"topic": "Research",
+"project": "thesis",
+"prompts": 3,
+"replies": 16,
+"files": {
+"/thesis/part21.py": 3,
+"/thesis/part19.py": 1
+}
+},
+{
+"id": "thesis-56",
+"agent": "Claude Code",
+"date": "2026-10-26",
+"topic": "Research",
+"project": "thesis",
+"prompts": 5,
+"replies": 33,
+"files": {
+"/thesis/part27.py": 3
+}
+},
+{
+"id": "thesis-57",
+"agent": "Claude Code",
+"date": "2026-09-18",
+"topic": "Research",
+"project": "thesis",
+"prompts": 3,
+"replies": 9,
+"files": {}
+},
+{
+"id": "thesis-58",
+"agent": "Codex",
+"date": "2026-06-12",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 24,
+"files": {
+"/thesis/part7.py": 1
+}
+},
+{
+"id": "thesis-59",
+"agent": "Codex",
+"date": "2026-01-14",
+"topic": "Research",
+"project": "thesis",
+"prompts": 3,
+"replies": 9,
+"files": {
+"/thesis/part21.py": 1,
+"/thesis/part46.py": 3
+}
+},
+{
+"id": "thesis-60",
+"agent": "Codex",
+"date": "2026-11-02",
+"topic": "Research",
+"project": "thesis",
+"prompts": 4,
+"replies": 35,
+"files": {
+"/thesis/part5.py": 3,
+"/thesis/part6.py": 3
+}
+},
+{
+"id": "thesis-61",
+"agent": "Claude Code",
+"date": "2026-08-24",
+"topic": "Research",
+"project": "thesis",
+"prompts": 3,
+"replies": 9,
+"files": {
+"/thesis/part0.py": 3
+}
+},
+{
+"id": "thesis-62",
+"agent": "Cursor",
+"date": "2026-09-01",
+"topic": "Research",
+"project": "thesis",
+"prompts": 3,
+"replies": 25,
+"files": {
+"/thesis/part35.py": 1,
+"/thesis/part30.py": 3
+}
+},
+{
+"id": "cli-0",
+"agent": "Codex",
+"date": "2026-11-10",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 109,
+"replies": 541,
+"files": {
+"/cli/part73.py": 3
+},
+"name": "Yet another|chatbox"
+},
+{
+"id": "cli-1",
+"agent": "Codex",
+"date": "2026-10-18",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 50,
+"replies": 393,
+"files": {
+"/cli/part32.py": 1,
+"/cli/part22.py": 3,
+"/cli/part33.py": 1
+},
+"name": "Bug|hunt"
+},
+{
+"id": "cli-2",
+"agent": "Codex",
+"date": "2026-02-11",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 30,
+"replies": 113,
+"files": {
+"/cli/part35.py": 3,
+"/cli/part79.py": 3
+},
+"name": "Need for|speed"
+},
+{
+"id": "cli-3",
+"agent": "Gemini CLI",
+"date": "2026-10-02",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 25,
+"replies": 142,
+"files": {
+"/cli/part64.py": 3,
+"/cli/part49.py": 3
+}
+},
+{
+"id": "cli-4",
+"agent": "Claude Code",
+"date": "2026-11-21",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 43,
+"replies": 348,
+"files": {}
+},
+{
+"id": "cli-5",
+"agent": "Cursor",
+"date": "2026-04-29",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 19,
+"replies": 61,
+"files": {
+"/cli/part72.py": 3,
+"/cli/part16.py": 3
+}
+},
+{
+"id": "cli-6",
+"agent": "Claude Code",
+"date": "2026-06-27",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 16,
+"replies": 55,
+"files": {
+"/cli/part3.py": 1,
+"/cli/part46.py": 3
+}
+},
+{
+"id": "cli-7",
+"agent": "Claude Code",
+"date": "2026-11-26",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 15,
+"replies": 108,
+"files": {}
+},
+{
+"id": "cli-8",
+"agent": "Claude Code",
+"date": "2026-05-12",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 16,
+"replies": 85,
+"files": {}
+},
+{
+"id": "cli-9",
+"agent": "Codex",
+"date": "2026-10-09",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 18,
+"replies": 59,
+"files": {
+"/cli/part65.py": 1,
+"/cli/part49.py": 3,
+"/cli/part5.py": 1
+}
+},
+{
+"id": "cli-10",
+"agent": "Aider",
+"date": "2026-09-28",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 10,
+"replies": 36,
+"files": {
+"/cli/part60.py": 1
+}
+},
+{
+"id": "cli-11",
+"agent": "Claude Code",
+"date": "2026-11-18",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 10,
+"replies": 52,
+"files": {
+"/cli/part13.py": 1
+}
+},
+{
+"id": "cli-12",
+"agent": "Codex",
+"date": "2026-04-28",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 13,
+"replies": 89,
+"files": {
+"/cli/part40.py": 1,
+"/cli/part30.py": 1
+}
+},
+{
+"id": "cli-13",
+"agent": "Codex",
+"date": "2026-11-19",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 11,
+"replies": 67,
+"files": {}
+},
+{
+"id": "cli-14",
+"agent": "Claude Code",
+"date": "2026-06-01",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 51,
+"files": {}
+},
+{
+"id": "cli-15",
+"agent": "Codex",
+"date": "2026-09-21",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 10,
+"replies": 52,
+"files": {
+"/cli/part40.py": 1,
+"/cli/part6.py": 3
+}
+},
+{
+"id": "cli-16",
+"agent": "Codex",
+"date": "2026-03-01",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 8,
+"replies": 18,
+"files": {
+"/cli/part81.py": 1,
+"/cli/part6.py": 1
+}
+},
+{
+"id": "cli-17",
+"agent": "Codex",
+"date": "2026-04-20",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 8,
+"replies": 57,
+"files": {
+"/cli/part36.py": 1,
+"/cli/part30.py": 1
+}
+},
+{
+"id": "cli-18",
+"agent": "Codex",
+"date": "2026-11-13",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 22,
+"files": {
+"/cli/part66.py": 1,
+"/cli/part64.py": 3
+}
+},
+{
+"id": "cli-19",
+"agent": "Claude Code",
+"date": "2026-05-02",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 11,
+"replies": 75,
+"files": {}
+},
+{
+"id": "cli-20",
+"agent": "Claude Code",
+"date": "2026-12-20",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 10,
+"replies": 60,
+"files": {
+"/cli/part76.py": 1,
+"/cli/part63.py": 3
+}
+},
+{
+"id": "cli-21",
+"agent": "Claude Code",
+"date": "2026-12-07",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 11,
+"replies": 77,
+"files": {
+"/cli/part37.py": 3,
+"/cli/part24.py": 3
+}
+},
+{
+"id": "cli-22",
+"agent": "Codex",
+"date": "2026-03-01",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 31,
+"files": {
+"/cli/part49.py": 1
+}
+},
+{
+"id": "cli-23",
+"agent": "Gemini CLI",
+"date": "2026-03-14",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 23,
+"files": {
+"/cli/part13.py": 1
+}
+},
+{
+"id": "cli-24",
+"agent": "Gemini CLI",
+"date": "2026-09-29",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 9,
+"replies": 61,
+"files": {
+"/cli/part47.py": 3,
+"/cli/part77.py": 1
+}
+},
+{
+"id": "cli-25",
+"agent": "Codex",
+"date": "2026-08-16",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 6,
+"replies": 50,
+"files": {}
+},
+{
+"id": "cli-26",
+"agent": "Claude Code",
+"date": "2026-06-17",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 19,
+"files": {}
+},
+{
+"id": "cli-27",
+"agent": "Codex",
+"date": "2026-04-01",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 6,
+"replies": 25,
+"files": {}
+},
+{
+"id": "cli-28",
+"agent": "Codex",
+"date": "2026-03-08",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 58,
+"files": {
+"/cli/part14.py": 3,
+"/cli/part15.py": 1
+}
+},
+{
+"id": "cli-29",
+"agent": "Claude Code",
+"date": "2026-12-19",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 10,
+"replies": 68,
+"files": {
+"/cli/part80.py": 3
+}
+},
+{
+"id": "cli-30",
+"agent": "Claude Code",
+"date": "2026-05-12",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 6,
+"replies": 40,
+"files": {
+"/cli/part40.py": 3
+}
+},
+{
+"id": "cli-31",
+"agent": "Claude Code",
+"date": "2026-07-05",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 6,
+"replies": 54,
+"files": {
+"/cli/part22.py": 1,
+"/cli/part76.py": 1
+}
+},
+{
+"id": "cli-32",
+"agent": "Codex",
+"date": "2026-01-05",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 8,
+"replies": 70,
+"files": {
+"/cli/part77.py": 3
+}
+},
+{
+"id": "cli-33",
+"agent": "Codex",
+"date": "2026-05-10",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 21,
+"files": {
+"/cli/part46.py": 1,
+"/cli/part58.py": 3
+}
+},
+{
+"id": "cli-34",
+"agent": "Claude Code",
+"date": "2026-02-26",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 53,
+"files": {
+"/cli/part62.py": 1
+}
+},
+{
+"id": "cli-35",
+"agent": "Claude Code",
+"date": "2026-02-03",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 32,
+"files": {
+"/cli/part14.py": 3,
+"/cli/part80.py": 3
+}
+},
+{
+"id": "cli-36",
+"agent": "Codex",
+"date": "2026-07-19",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 18,
+"files": {}
+},
+{
+"id": "cli-37",
+"agent": "Claude Code",
+"date": "2026-08-04",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 28,
+"files": {
+"/cli/part25.py": 3,
+"/cli/part2.py": 3
+}
+},
+{
+"id": "cli-38",
+"agent": "Claude Code",
+"date": "2026-07-11",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 7,
+"files": {
+"/cli/part9.py": 3
+}
+},
+{
+"id": "cli-39",
+"agent": "Codex",
+"date": "2026-06-13",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 19,
+"files": {}
+},
+{
+"id": "cli-40",
+"agent": "Codex",
+"date": "2026-02-03",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 13,
+"files": {
+"/cli/part75.py": 3,
+"/cli/part20.py": 3
+}
+},
+{
+"id": "cli-41",
+"agent": "Claude Code",
+"date": "2026-04-17",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 8,
+"replies": 27,
+"files": {}
+},
+{
+"id": "cli-42",
+"agent": "Cursor",
+"date": "2026-04-16",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 25,
+"files": {
+"/cli/part43.py": 3
+}
+},
+{
+"id": "cli-43",
+"agent": "Claude Code",
+"date": "2026-04-23",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 22,
+"files": {}
+},
+{
+"id": "cli-44",
+"agent": "Codex",
+"date": "2026-01-18",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 36,
+"files": {
+"/cli/part26.py": 1,
+"/cli/part41.py": 1
+}
+},
+{
+"id": "cli-45",
+"agent": "Gemini CLI",
+"date": "2026-04-04",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 53,
+"files": {}
+},
+{
+"id": "cli-46",
+"agent": "Claude Code",
+"date": "2026-08-02",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 38,
+"files": {
+"/cli/part15.py": 3,
+"/cli/part2.py": 3
+}
+},
+{
+"id": "cli-47",
+"agent": "Claude Code",
+"date": "2026-08-31",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 16,
+"files": {
+"/cli/part67.py": 1,
+"/cli/part55.py": 3
+}
+},
+{
+"id": "cli-48",
+"agent": "Codex",
+"date": "2026-03-17",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 28,
+"files": {}
+},
+{
+"id": "cli-49",
+"agent": "Claude Code",
+"date": "2026-02-05",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 28,
+"files": {
+"/cli/part55.py": 1,
+"/cli/part43.py": 3
+}
+},
+{
+"id": "cli-50",
+"agent": "Gemini CLI",
+"date": "2026-12-07",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 33,
+"files": {
+"/cli/part30.py": 3
+}
+},
+{
+"id": "cli-51",
+"agent": "Codex",
+"date": "2026-07-18",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 6,
+"replies": 30,
+"files": {
+"/cli/part81.py": 1,
+"/cli/part66.py": 1
+}
+},
+{
+"id": "cli-52",
+"agent": "Claude Code",
+"date": "2026-08-06",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 21,
+"files": {}
+},
+{
+"id": "cli-53",
+"agent": "Claude Code",
+"date": "2026-05-20",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 19,
+"files": {}
+},
+{
+"id": "cli-54",
+"agent": "Claude Code",
+"date": "2026-03-08",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 15,
+"files": {
+"/cli/part78.py": 1,
+"/cli/part72.py": 3
+}
+},
+{
+"id": "cli-55",
+"agent": "Claude Code",
+"date": "2026-11-05",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 21,
+"files": {
+"/cli/part62.py": 3
+}
+},
+{
+"id": "cli-56",
+"agent": "Codex",
+"date": "2026-08-15",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 11,
+"files": {}
+},
+{
+"id": "cli-57",
+"agent": "Codex",
+"date": "2026-01-10",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 7,
+"files": {}
+},
+{
+"id": "cli-58",
+"agent": "Gemini CLI",
+"date": "2026-01-24",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 9,
+"files": {}
+},
+{
+"id": "cli-59",
+"agent": "Codex",
+"date": "2026-11-06",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 111,
+"replies": 855,
+"files": {
+"/cli/part25.py": 3,
+"/cli/part44.py": 3,
+"/cli/part59.py": 1,
+"/cli/part14.py": 3,
+"/cli/part41.py": 3,
+"/cli/part13.py": 3,
+"/cli/part5.py": 3,
+"/cli/part51.py": 3,
+"/cli/part8.py": 1,
+"/cli/part42.py": 3,
+"/cli/part66.py": 3
+}
+},
+{
+"id": "cli-60",
+"agent": "Claude Code",
+"date": "2026-12-14",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 8,
+"files": {}
+},
+{
+"id": "cli-61",
+"agent": "Claude Code",
+"date": "2026-09-23",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 35,
+"files": {
+"/cli/part73.py": 3,
+"/cli/part20.py": 1
+}
+},
+{
+"id": "cli-62",
+"agent": "Cursor",
+"date": "2026-02-19",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 7,
+"files": {}
+},
+{
+"id": "cli-63",
+"agent": "Claude Code",
+"date": "2026-10-29",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 27,
+"files": {}
+},
+{
+"id": "cli-64",
+"agent": "Claude Code",
+"date": "2026-12-17",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 12,
+"files": {}
+},
+{
+"id": "cli-65",
+"agent": "Codex",
+"date": "2026-12-11",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 27,
+"files": {}
+},
+{
+"id": "cli-66",
+"agent": "Codex",
+"date": "2026-01-12",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 20,
+"files": {
+"/cli/part69.py": 1
+}
+},
+{
+"id": "cli-67",
+"agent": "Cursor",
+"date": "2026-06-22",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 7,
+"replies": 30,
+"files": {
+"/cli/part36.py": 3,
+"/cli/part79.py": 1
+}
+},
+{
+"id": "cli-68",
+"agent": "Claude Code",
+"date": "2026-04-21",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 20,
+"files": {
+"/cli/part58.py": 3,
+"/cli/part12.py": 3
+}
+},
+{
+"id": "cli-69",
+"agent": "Codex",
+"date": "2026-04-24",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 16,
+"files": {
+"/cli/part9.py": 1
+}
+},
+{
+"id": "cli-70",
+"agent": "Codex",
+"date": "2026-11-20",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 21,
+"files": {
+"/cli/part58.py": 1
+}
+},
+{
+"id": "cli-71",
+"agent": "Claude Code",
+"date": "2026-12-11",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 15,
+"files": {
+"/cli/part19.py": 1,
+"/cli/part30.py": 3
+}
+},
+{
+"id": "cli-72",
+"agent": "Codex",
+"date": "2026-05-21",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 14,
+"files": {
+"/cli/part42.py": 1
+}
+},
+{
+"id": "cli-73",
+"agent": "Claude Code",
+"date": "2026-08-21",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 21,
+"files": {}
+},
+{
+"id": "cli-74",
+"agent": "Codex",
+"date": "2026-11-19",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 9,
+"files": {
+"/cli/part55.py": 3,
+"/cli/part63.py": 3
+}
+},
+{
+"id": "cli-75",
+"agent": "Gemini CLI",
+"date": "2026-04-21",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 3,
+"replies": 8,
+"files": {
+"/cli/part22.py": 3
+}
+},
+{
+"id": "cli-76",
+"agent": "Codex",
+"date": "2026-01-15",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 4,
+"replies": 23,
+"files": {
+"/cli/part7.py": 1,
+"/cli/part76.py": 3
+}
+},
+{
+"id": "cli-77",
+"agent": "Claude Code",
+"date": "2026-05-04",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 9,
+"files": {
+"/cli/part39.py": 3,
+"/cli/part41.py": 1
+}
+},
+{
+"id": "cli-78",
+"agent": "Codex",
+"date": "2026-10-29",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 33,
+"files": {}
+},
+{
+"id": "cli-79",
+"agent": "Cursor",
+"date": "2026-03-14",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 12,
+"files": {}
+},
+{
+"id": "cli-80",
+"agent": "Claude Code",
+"date": "2026-01-12",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 5,
+"replies": 19,
+"files": {
+"/cli/part69.py": 3,
+"/cli/part34.py": 3
+}
+},
+{
+"id": "cli-81",
+"agent": "Claude Code",
+"date": "2026-10-22",
+"topic": "Building tools",
+"project": "cli",
+"prompts": 2,
+"replies": 15,
+"files": {}
+},
+{
+"id": "plugin-0",
+"agent": "Codex",
+"date": "2026-05-17",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 105,
+"replies": 340,
+"files": {
+"/plugin/part26.py": 1,
+"/plugin/part45.py": 1,
+"/plugin/part6.py": 1,
+"/plugin/part25.py": 3,
+"/plugin/part50.py": 3,
+"/plugin/part27.py": 1,
+"/plugin/part71.py": 1,
+"/plugin/part19.py": 1
+},
+"name": "Ship it"
+},
+{
+"id": "plugin-1",
+"agent": "Claude Code",
+"date": "2026-02-10",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 47,
+"replies": 356,
+"files": {
+"/plugin/part42.py": 3
+},
+"name": "Toggle trouble"
+},
+{
+"id": "plugin-2",
+"agent": "Cursor",
+"date": "2026-03-05",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 37,
+"replies": 97,
+"files": {
+"/plugin/part67.py": 3,
+"/plugin/part71.py": 3,
+"/plugin/part54.py": 3,
+"/plugin/part49.py": 3
+},
+"name": "Scroll wheel drama"
+},
+{
+"id": "plugin-3",
+"agent": "Claude Code",
+"date": "2026-05-28",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 29,
+"replies": 122,
+"files": {
+"/plugin/part64.py": 3,
+"/plugin/part38.py": 1,
+"/plugin/part27.py": 1,
+"/plugin/part53.py": 3
+}
+},
+{
+"id": "plugin-4",
+"agent": "Codex",
+"date": "2026-03-01",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 19,
+"replies": 102,
+"files": {
+"/plugin/part5.py": 1,
+"/plugin/part62.py": 1,
+"/plugin/part18.py": 3
+}
+},
+{
+"id": "plugin-5",
+"agent": "Cursor",
+"date": "2026-08-16",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 19,
+"replies": 94,
+"files": {
+"/plugin/part62.py": 3
+}
+},
+{
+"id": "plugin-6",
+"agent": "Codex",
+"date": "2026-07-03",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 19,
+"replies": 102,
+"files": {}
+},
+{
+"id": "plugin-7",
+"agent": "Claude Code",
+"date": "2026-02-11",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 22,
+"replies": 88,
+"files": {
+"/plugin/part72.py": 3,
+"/plugin/part12.py": 3
+}
+},
+{
+"id": "plugin-8",
+"agent": "Claude Code",
+"date": "2026-07-26",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 23,
+"replies": 172,
+"files": {}
+},
+{
+"id": "plugin-9",
+"agent": "Cursor",
+"date": "2026-11-09",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 56,
+"replies": 341,
+"files": {
+"/plugin/part11.py": 3,
+"/plugin/part56.py": 1,
+"/plugin/part51.py": 3,
+"/plugin/part79.py": 3
+}
+},
+{
+"id": "plugin-10",
+"agent": "Codex",
+"date": "2026-01-25",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 9,
+"replies": 81,
+"files": {}
+},
+{
+"id": "plugin-11",
+"agent": "Codex",
+"date": "2026-03-09",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 10,
+"replies": 46,
+"files": {
+"/plugin/part47.py": 1,
+"/plugin/part79.py": 1
+}
+},
+{
+"id": "plugin-12",
+"agent": "Codex",
+"date": "2026-01-17",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 10,
+"replies": 43,
+"files": {
+"/plugin/part2.py": 3
+}
+},
+{
+"id": "plugin-13",
+"agent": "Claude Code",
+"date": "2026-01-28",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 9,
+"replies": 35,
+"files": {
+"/plugin/part60.py": 1
+}
+},
+{
+"id": "plugin-14",
+"agent": "Claude Code",
+"date": "2026-05-31",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 14,
+"replies": 54,
+"files": {
+"/plugin/part32.py": 1,
+"/plugin/part78.py": 1
+}
+},
+{
+"id": "plugin-15",
+"agent": "Claude Code",
+"date": "2026-01-26",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 7,
+"replies": 57,
+"files": {
+"/plugin/part34.py": 3
+}
+},
+{
+"id": "plugin-16",
+"agent": "Codex",
+"date": "2026-07-21",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 9,
+"replies": 45,
+"files": {
+"/plugin/part20.py": 3,
+"/plugin/part39.py": 3
+}
+},
+{
+"id": "plugin-17",
+"agent": "Cursor",
+"date": "2026-10-10",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 9,
+"replies": 31,
+"files": {
+"/plugin/part58.py": 1,
+"/plugin/part0.py": 1
+}
+},
+{
+"id": "plugin-18",
+"agent": "Cursor",
+"date": "2026-11-16",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 6,
+"replies": 39,
+"files": {
+"/plugin/part47.py": 3,
+"/plugin/part30.py": 3
+}
+},
+{
+"id": "plugin-19",
+"agent": "Codex",
+"date": "2026-11-28",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 105,
+"replies": 290,
+"files": {
+"/plugin/part33.py": 3,
+"/plugin/part52.py": 3,
+"/plugin/part76.py": 1,
+"/plugin/part78.py": 3,
+"/plugin/part49.py": 1,
+"/plugin/part8.py": 1,
+"/plugin/part44.py": 3
+}
+},
+{
+"id": "plugin-20",
+"agent": "Claude Code",
+"date": "2026-01-10",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 9,
+"replies": 63,
+"files": {
+"/plugin/part17.py": 1
+}
+},
+{
+"id": "plugin-21",
+"agent": "Codex",
+"date": "2026-01-27",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 8,
+"replies": 71,
+"files": {
+"/plugin/part47.py": 3
+}
+},
+{
+"id": "plugin-22",
+"agent": "Claude Code",
+"date": "2026-07-23",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 8,
+"replies": 18,
+"files": {
+"/plugin/part23.py": 1,
+"/plugin/part0.py": 3
+}
+},
+{
+"id": "plugin-23",
+"agent": "Codex",
+"date": "2026-06-02",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 7,
+"replies": 56,
+"files": {
+"/plugin/part43.py": 3,
+"/plugin/part61.py": 1
+}
+},
+{
+"id": "plugin-24",
+"agent": "Codex",
+"date": "2026-10-29",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 6,
+"replies": 29,
+"files": {
+"/plugin/part26.py": 1
+}
+},
+{
+"id": "plugin-25",
+"agent": "Claude Code",
+"date": "2026-11-25",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 8,
+"replies": 30,
+"files": {}
+},
+{
+"id": "plugin-26",
+"agent": "Codex",
+"date": "2026-02-12",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 16,
+"replies": 67,
+"files": {
+"/plugin/part10.py": 3,
+"/plugin/part55.py": 3
+}
+},
+{
+"id": "plugin-27",
+"agent": "Codex",
+"date": "2026-10-13",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 7,
+"replies": 19,
+"files": {
+"/plugin/part65.py": 1
+}
+},
+{
+"id": "plugin-28",
+"agent": "Cursor",
+"date": "2026-11-25",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 6,
+"replies": 45,
+"files": {
+"/plugin/part43.py": 3,
+"/plugin/part10.py": 3
+}
+},
+{
+"id": "plugin-29",
+"agent": "Codex",
+"date": "2026-10-11",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 5,
+"replies": 13,
+"files": {
+"/plugin/part2.py": 1
+}
+},
+{
+"id": "plugin-30",
+"agent": "Codex",
+"date": "2026-05-29",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 9,
+"replies": 42,
+"files": {
+"/plugin/part81.py": 3
+}
+},
+{
+"id": "plugin-31",
+"agent": "Codex",
+"date": "2026-11-22",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 28,
+"files": {
+"/plugin/part53.py": 3
+}
+},
+{
+"id": "plugin-32",
+"agent": "Claude Code",
+"date": "2026-09-06",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 21,
+"files": {}
+},
+{
+"id": "plugin-33",
+"agent": "Codex",
+"date": "2026-12-06",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 6,
+"replies": 43,
+"files": {
+"/plugin/part61.py": 3,
+"/plugin/part81.py": 3
+}
+},
+{
+"id": "plugin-34",
+"agent": "Gemini CLI",
+"date": "2026-03-30",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 6,
+"replies": 41,
+"files": {}
+},
+{
+"id": "plugin-35",
+"agent": "Codex",
+"date": "2026-05-16",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 6,
+"replies": 54,
+"files": {
+"/plugin/part16.py": 1,
+"/plugin/part77.py": 3
+}
+},
+{
+"id": "plugin-36",
+"agent": "Claude Code",
+"date": "2026-08-28",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 5,
+"replies": 37,
+"files": {
+"/plugin/part14.py": 1
+}
+},
+{
+"id": "plugin-37",
+"agent": "Codex",
+"date": "2026-01-08",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 22,
+"files": {
+"/plugin/part49.py": 3
+}
+},
+{
+"id": "plugin-38",
+"agent": "Codex",
+"date": "2026-09-09",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 6,
+"replies": 14,
+"files": {
+"/plugin/part80.py": 3
+}
+},
+{
+"id": "plugin-39",
+"agent": "Codex",
+"date": "2026-10-05",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 6,
+"replies": 52,
+"files": {
+"/plugin/part57.py": 3
+}
+},
+{
+"id": "plugin-40",
+"agent": "Cursor",
+"date": "2026-02-04",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 13,
+"files": {
+"/plugin/part44.py": 1
+}
+},
+{
+"id": "plugin-41",
+"agent": "Cursor",
+"date": "2026-02-19",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 28,
+"replies": 207,
+"files": {
+"/plugin/part61.py": 1,
+"/plugin/part54.py": 1,
+"/plugin/part42.py": 1,
+"/plugin/part41.py": 1
+}
+},
+{
+"id": "plugin-42",
+"agent": "Cursor",
+"date": "2026-03-31",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 5,
+"replies": 17,
+"files": {}
+},
+{
+"id": "plugin-43",
+"agent": "Cursor",
+"date": "2026-06-08",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 8,
+"replies": 37,
+"files": {}
+},
+{
+"id": "plugin-44",
+"agent": "Codex",
+"date": "2026-08-13",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 32,
+"replies": 159,
+"files": {
+"/plugin/part81.py": 1
+}
+},
+{
+"id": "plugin-45",
+"agent": "Codex",
+"date": "2026-04-08",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 20,
+"files": {
+"/plugin/part6.py": 3,
+"/plugin/part49.py": 1
+}
+},
+{
+"id": "plugin-46",
+"agent": "Cursor",
+"date": "2026-05-19",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 13,
+"replies": 36,
+"files": {
+"/plugin/part58.py": 1
+}
+},
+{
+"id": "plugin-47",
+"agent": "Claude Code",
+"date": "2026-01-25",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 36,
+"files": {
+"/plugin/part43.py": 3
+}
+},
+{
+"id": "plugin-48",
+"agent": "Codex",
+"date": "2026-05-27",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 10,
+"replies": 60,
+"files": {
+"/plugin/part34.py": 1,
+"/plugin/part14.py": 1
+}
+},
+{
+"id": "plugin-49",
+"agent": "Claude Code",
+"date": "2026-09-23",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 13,
+"files": {}
+},
+{
+"id": "plugin-50",
+"agent": "Claude Code",
+"date": "2026-07-25",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 11,
+"replies": 51,
+"files": {
+"/plugin/part41.py": 3
+}
+},
+{
+"id": "plugin-51",
+"agent": "Claude Code",
+"date": "2026-09-20",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 13,
+"files": {}
+},
+{
+"id": "plugin-52",
+"agent": "Claude Code",
+"date": "2026-02-16",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 14,
+"files": {
+"/plugin/part58.py": 1
+}
+},
+{
+"id": "plugin-53",
+"agent": "Codex",
+"date": "2026-02-02",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 27,
+"files": {
+"/plugin/part61.py": 3
+}
+},
+{
+"id": "plugin-54",
+"agent": "Codex",
+"date": "2026-07-07",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 33,
+"files": {
+"/plugin/part52.py": 3,
+"/plugin/part54.py": 1
+}
+},
+{
+"id": "plugin-55",
+"agent": "Codex",
+"date": "2026-01-12",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 26,
+"replies": 203,
+"files": {
+"/plugin/part31.py": 3,
+"/plugin/part19.py": 3
+}
+},
+{
+"id": "plugin-56",
+"agent": "Claude Code",
+"date": "2026-07-31",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 28,
+"files": {}
+},
+{
+"id": "plugin-57",
+"agent": "Claude Code",
+"date": "2026-04-15",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 9,
+"files": {
+"/plugin/part49.py": 3,
+"/plugin/part39.py": 3
+}
+},
+{
+"id": "plugin-58",
+"agent": "Gemini CLI",
+"date": "2026-11-27",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 26,
+"files": {
+"/plugin/part53.py": 1
+}
+},
+{
+"id": "plugin-59",
+"agent": "Aider",
+"date": "2026-11-01",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 26,
+"files": {
+"/plugin/part6.py": 1
+}
+},
+{
+"id": "plugin-60",
+"agent": "Claude Code",
+"date": "2026-04-28",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 13,
+"replies": 87,
+"files": {
+"/plugin/part65.py": 3
+}
+},
+{
+"id": "plugin-61",
+"agent": "Codex",
+"date": "2026-02-27",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 11,
+"files": {
+"/plugin/part77.py": 1
+}
+},
+{
+"id": "plugin-62",
+"agent": "Claude Code",
+"date": "2026-06-04",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 21,
+"files": {
+"/plugin/part37.py": 3,
+"/plugin/part27.py": 1
+}
+},
+{
+"id": "plugin-63",
+"agent": "Claude Code",
+"date": "2026-02-01",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 24,
+"files": {
+"/plugin/part16.py": 3
+}
+},
+{
+"id": "plugin-64",
+"agent": "Claude Code",
+"date": "2026-07-28",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 2,
+"replies": 9,
+"files": {
+"/plugin/part47.py": 1,
+"/plugin/part2.py": 1
+}
+},
+{
+"id": "plugin-65",
+"agent": "Codex",
+"date": "2026-12-16",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 4,
+"replies": 34,
+"files": {
+"/plugin/part21.py": 1,
+"/plugin/part45.py": 1
+}
+},
+{
+"id": "plugin-66",
+"agent": "Gemini CLI",
+"date": "2026-11-15",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 7,
+"files": {
+"/plugin/part57.py": 3,
+"/plugin/part65.py": 1
+}
+},
+{
+"id": "plugin-67",
+"agent": "Claude Code",
+"date": "2026-05-25",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 2,
+"replies": 8,
+"files": {
+"/plugin/part21.py": 1
+}
+},
+{
+"id": "plugin-68",
+"agent": "Cursor",
+"date": "2026-02-26",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 18,
+"files": {
+"/plugin/part10.py": 1
+}
+},
+{
+"id": "plugin-69",
+"agent": "Codex",
+"date": "2026-10-07",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 2,
+"replies": 5,
+"files": {}
+},
+{
+"id": "plugin-70",
+"agent": "Codex",
+"date": "2026-03-09",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 15,
+"files": {
+"/plugin/part70.py": 3
+}
+},
+{
+"id": "plugin-71",
+"agent": "Claude Code",
+"date": "2026-01-17",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 2,
+"replies": 17,
+"files": {}
+},
+{
+"id": "plugin-72",
+"agent": "Codex",
+"date": "2026-09-10",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 10,
+"files": {}
+},
+{
+"id": "plugin-73",
+"agent": "Claude Code",
+"date": "2026-08-27",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 2,
+"replies": 8,
+"files": {
+"/plugin/part34.py": 3,
+"/plugin/part35.py": 3
+}
+},
+{
+"id": "plugin-74",
+"agent": "Codex",
+"date": "2026-08-05",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 2,
+"replies": 16,
+"files": {
+"/plugin/part58.py": 3,
+"/plugin/part30.py": 1
+}
+},
+{
+"id": "plugin-75",
+"agent": "Codex",
+"date": "2026-04-05",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 8,
+"files": {}
+},
+{
+"id": "plugin-76",
+"agent": "Claude Code",
+"date": "2026-03-09",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 14,
+"files": {
+"/plugin/part79.py": 3,
+"/plugin/part74.py": 1
+}
+},
+{
+"id": "plugin-77",
+"agent": "Codex",
+"date": "2026-05-29",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 20,
+"files": {
+"/plugin/part46.py": 1,
+"/plugin/part16.py": 3
+}
+},
+{
+"id": "plugin-78",
+"agent": "Codex",
+"date": "2026-03-13",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 2,
+"replies": 9,
+"files": {}
+},
+{
+"id": "plugin-79",
+"agent": "Cursor",
+"date": "2026-11-14",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 2,
+"replies": 7,
+"files": {
+"/plugin/part75.py": 3
+}
+},
+{
+"id": "plugin-80",
+"agent": "Cursor",
+"date": "2026-11-16",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 5,
+"replies": 11,
+"files": {}
+},
+{
+"id": "plugin-81",
+"agent": "Gemini CLI",
+"date": "2026-10-28",
+"topic": "Building tools",
+"project": "plugin",
+"prompts": 3,
+"replies": 15,
+"files": {
+"/plugin/part31.py": 3
+}
+},
+{
+"id": "refactor-0",
+"agent": "Claude Code",
+"date": "2026-05-03",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 67,
+"replies": 457,
+"files": {
+"/refactor/part61.py": 1,
+"/refactor/part53.py": 3,
+"/refactor/part60.py": 3,
+"/refactor/part7.py": 3,
+"/refactor/part29.py": 3,
+"/refactor/part74.py": 1
+},
+"name": "Loose|ends"
+},
+{
+"id": "refactor-1",
+"agent": "Gemini CLI",
+"date": "2026-07-20",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 56,
+"replies": 318,
+"files": {
+"/refactor/part40.py": 3,
+"/refactor/part49.py": 3
+},
+"name": "Branching|out"
+},
+{
+"id": "refactor-2",
+"agent": "Claude Code",
+"date": "2026-03-20",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 44,
+"replies": 307,
+"files": {
+"/refactor/part50.py": 1,
+"/refactor/part19.py": 3,
+"/refactor/part58.py": 1,
+"/refactor/part46.py": 1,
+"/refactor/part80.py": 3
+},
+"name": "Big if|true"
+},
+{
+"id": "refactor-3",
+"agent": "Claude Code",
+"date": "2026-11-24",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 28,
+"replies": 64,
+"files": {
+"/refactor/part75.py": 3,
+"/refactor/part48.py": 3
+}
+},
+{
+"id": "refactor-4",
+"agent": "Claude Code",
+"date": "2026-05-05",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 24,
+"replies": 98,
+"files": {
+"/refactor/part17.py": 3,
+"/refactor/part13.py": 1,
+"/refactor/part6.py": 3,
+"/refactor/part72.py": 3
+}
+},
+{
+"id": "refactor-5",
+"agent": "Codex",
+"date": "2026-08-16",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 42,
+"replies": 174,
+"files": {
+"/refactor/part4.py": 3,
+"/refactor/part39.py": 3,
+"/refactor/part41.py": 3
+}
+},
+{
+"id": "refactor-6",
+"agent": "Cursor",
+"date": "2026-10-18",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 18,
+"replies": 73,
+"files": {}
+},
+{
+"id": "refactor-7",
+"agent": "Claude Code",
+"date": "2026-05-06",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 17,
+"replies": 66,
+"files": {
+"/refactor/part16.py": 1,
+"/refactor/part36.py": 1,
+"/refactor/part34.py": 3
+}
+},
+{
+"id": "refactor-8",
+"agent": "Claude Code",
+"date": "2026-02-07",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 14,
+"replies": 82,
+"files": {
+"/refactor/part33.py": 1,
+"/refactor/part5.py": 1,
+"/refactor/part57.py": 3
+}
+},
+{
+"id": "refactor-9",
+"agent": "Codex",
+"date": "2026-10-02",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 15,
+"replies": 56,
+"files": {}
+},
+{
+"id": "refactor-10",
+"agent": "Claude Code",
+"date": "2026-07-26",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 16,
+"replies": 80,
+"files": {}
+},
+{
+"id": "refactor-11",
+"agent": "Aider",
+"date": "2026-06-04",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 13,
+"replies": 69,
+"files": {
+"/refactor/part57.py": 1,
+"/refactor/part25.py": 3
+}
+},
+{
+"id": "refactor-12",
+"agent": "Codex",
+"date": "2026-08-02",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 10,
+"replies": 70,
+"files": {}
+},
+{
+"id": "refactor-13",
+"agent": "Claude Code",
+"date": "2026-06-24",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 8,
+"replies": 44,
+"files": {
+"/refactor/part65.py": 1
+}
+},
+{
+"id": "refactor-14",
+"agent": "Cursor",
+"date": "2026-03-26",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 11,
+"replies": 65,
+"files": {
+"/refactor/part30.py": 3,
+"/refactor/part24.py": 1
+}
+},
+{
+"id": "refactor-15",
+"agent": "Codex",
+"date": "2026-06-01",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 11,
+"replies": 37,
+"files": {}
+},
+{
+"id": "refactor-16",
+"agent": "Codex",
+"date": "2026-07-30",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 9,
+"replies": 43,
+"files": {
+"/refactor/part30.py": 1,
+"/refactor/part0.py": 1
+}
+},
+{
+"id": "refactor-17",
+"agent": "Codex",
+"date": "2026-12-03",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 18,
+"replies": 129,
+"files": {}
+},
+{
+"id": "refactor-18",
+"agent": "Cursor",
+"date": "2026-08-11",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 9,
+"replies": 28,
+"files": {
+"/refactor/part1.py": 3,
+"/refactor/part78.py": 1
+}
+},
+{
+"id": "refactor-19",
+"agent": "Claude Code",
+"date": "2026-08-06",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 9,
+"replies": 47,
+"files": {}
+},
+{
+"id": "refactor-20",
+"agent": "Claude Code",
+"date": "2026-12-18",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 10,
+"replies": 84,
+"files": {}
+},
+{
+"id": "refactor-21",
+"agent": "Codex",
+"date": "2026-03-10",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 7,
+"replies": 17,
+"files": {
+"/refactor/part62.py": 3,
+"/refactor/part17.py": 3
+}
+},
+{
+"id": "refactor-22",
+"agent": "Claude Code",
+"date": "2026-02-21",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 7,
+"replies": 26,
+"files": {
+"/refactor/part21.py": 3
+}
+},
+{
+"id": "refactor-23",
+"agent": "Codex",
+"date": "2026-01-23",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 7,
+"replies": 53,
+"files": {}
+},
+{
+"id": "refactor-24",
+"agent": "Claude Code",
+"date": "2026-03-11",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 9,
+"replies": 47,
+"files": {
+"/refactor/part35.py": 1
+}
+},
+{
+"id": "refactor-25",
+"agent": "Claude Code",
+"date": "2026-06-02",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 40,
+"files": {}
+},
+{
+"id": "refactor-26",
+"agent": "Codex",
+"date": "2026-02-18",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 7,
+"replies": 47,
+"files": {
+"/refactor/part60.py": 3
+}
+},
+{
+"id": "refactor-27",
+"agent": "Codex",
+"date": "2026-12-13",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 13,
+"files": {
+"/refactor/part71.py": 3,
+"/refactor/part66.py": 1
+}
+},
+{
+"id": "refactor-28",
+"agent": "Claude Code",
+"date": "2026-08-25",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 7,
+"replies": 17,
+"files": {
+"/refactor/part58.py": 1
+}
+},
+{
+"id": "refactor-29",
+"agent": "Claude Code",
+"date": "2026-02-17",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 8,
+"replies": 49,
+"files": {
+"/refactor/part47.py": 3,
+"/refactor/part29.py": 3
+}
+},
+{
+"id": "refactor-30",
+"agent": "Claude Code",
+"date": "2026-01-08",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 11,
+"replies": 37,
+"files": {
+"/refactor/part75.py": 3,
+"/refactor/part79.py": 1
+}
+},
+{
+"id": "refactor-31",
+"agent": "Claude Code",
+"date": "2026-04-12",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 7,
+"replies": 54,
+"files": {}
+},
+{
+"id": "refactor-32",
+"agent": "Claude Code",
+"date": "2026-06-09",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 25,
+"files": {
+"/refactor/part32.py": 3
+}
+},
+{
+"id": "refactor-33",
+"agent": "Claude Code",
+"date": "2026-06-06",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 6,
+"replies": 38,
+"files": {
+"/refactor/part0.py": 3,
+"/refactor/part2.py": 1
+}
+},
+{
+"id": "refactor-34",
+"agent": "Codex",
+"date": "2026-05-25",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 9,
+"replies": 60,
+"files": {
+"/refactor/part0.py": 3,
+"/refactor/part69.py": 3
+}
+},
+{
+"id": "refactor-35",
+"agent": "Codex",
+"date": "2026-08-20",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 42,
+"files": {
+"/refactor/part40.py": 3
+}
+},
+{
+"id": "refactor-36",
+"agent": "Gemini CLI",
+"date": "2026-05-27",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 41,
+"files": {
+"/refactor/part36.py": 3,
+"/refactor/part37.py": 3
+}
+},
+{
+"id": "refactor-37",
+"agent": "Aider",
+"date": "2026-09-26",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 33,
+"files": {}
+},
+{
+"id": "refactor-38",
+"agent": "Claude Code",
+"date": "2026-06-09",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 20,
+"files": {
+"/refactor/part31.py": 3
+}
+},
+{
+"id": "refactor-39",
+"agent": "Codex",
+"date": "2026-02-18",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 13,
+"files": {
+"/refactor/part68.py": 1
+}
+},
+{
+"id": "refactor-40",
+"agent": "Claude Code",
+"date": "2026-04-19",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 9,
+"files": {}
+},
+{
+"id": "refactor-41",
+"agent": "Codex",
+"date": "2026-09-13",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 19,
+"files": {
+"/refactor/part68.py": 1,
+"/refactor/part54.py": 3
+}
+},
+{
+"id": "refactor-42",
+"agent": "Claude Code",
+"date": "2026-01-16",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 12,
+"files": {
+"/refactor/part15.py": 3,
+"/refactor/part19.py": 1
+}
+},
+{
+"id": "refactor-43",
+"agent": "Codex",
+"date": "2026-05-10",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 33,
+"files": {
+"/refactor/part12.py": 3,
+"/refactor/part43.py": 1
+}
+},
+{
+"id": "refactor-44",
+"agent": "Cursor",
+"date": "2026-01-08",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 12,
+"files": {}
+},
+{
+"id": "refactor-45",
+"agent": "Codex",
+"date": "2026-09-07",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 8,
+"replies": 55,
+"files": {
+"/refactor/part50.py": 1
+}
+},
+{
+"id": "refactor-46",
+"agent": "Codex",
+"date": "2026-07-03",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 22,
+"files": {
+"/refactor/part17.py": 1,
+"/refactor/part60.py": 1
+}
+},
+{
+"id": "refactor-47",
+"agent": "Claude Code",
+"date": "2026-06-18",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 37,
+"files": {}
+},
+{
+"id": "refactor-48",
+"agent": "Codex",
+"date": "2026-08-05",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 14,
+"files": {
+"/refactor/part42.py": 1,
+"/refactor/part13.py": 3
+}
+},
+{
+"id": "refactor-49",
+"agent": "Claude Code",
+"date": "2026-10-04",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 7,
+"replies": 42,
+"files": {
+"/refactor/part81.py": 1
+}
+},
+{
+"id": "refactor-50",
+"agent": "Claude Code",
+"date": "2026-07-26",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 8,
+"replies": 64,
+"files": {
+"/refactor/part35.py": 3
+}
+},
+{
+"id": "refactor-51",
+"agent": "Gemini CLI",
+"date": "2026-11-02",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 6,
+"replies": 19,
+"files": {}
+},
+{
+"id": "refactor-52",
+"agent": "Claude Code",
+"date": "2026-04-06",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 19,
+"files": {}
+},
+{
+"id": "refactor-53",
+"agent": "Codex",
+"date": "2026-11-12",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 2,
+"replies": 7,
+"files": {}
+},
+{
+"id": "refactor-54",
+"agent": "Codex",
+"date": "2026-02-04",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 21,
+"files": {
+"/refactor/part66.py": 1,
+"/refactor/part1.py": 1
+}
+},
+{
+"id": "refactor-55",
+"agent": "Gemini CLI",
+"date": "2026-08-05",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 15,
+"files": {
+"/refactor/part42.py": 3
+}
+},
+{
+"id": "refactor-56",
+"agent": "Codex",
+"date": "2026-05-02",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 7,
+"files": {
+"/refactor/part36.py": 1
+}
+},
+{
+"id": "refactor-57",
+"agent": "Codex",
+"date": "2026-02-19",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 21,
+"files": {}
+},
+{
+"id": "refactor-58",
+"agent": "Codex",
+"date": "2026-06-05",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 11,
+"files": {
+"/refactor/part3.py": 1
+}
+},
+{
+"id": "refactor-59",
+"agent": "Claude Code",
+"date": "2026-05-22",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 21,
+"files": {
+"/refactor/part59.py": 1
+}
+},
+{
+"id": "refactor-60",
+"agent": "Codex",
+"date": "2026-05-18",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 23,
+"files": {
+"/refactor/part60.py": 1
+}
+},
+{
+"id": "refactor-61",
+"agent": "Codex",
+"date": "2026-07-26",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 7,
+"files": {}
+},
+{
+"id": "refactor-62",
+"agent": "Claude Code",
+"date": "2026-09-03",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 2,
+"replies": 14,
+"files": {}
+},
+{
+"id": "refactor-63",
+"agent": "Claude Code",
+"date": "2026-12-08",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 20,
+"files": {}
+},
+{
+"id": "refactor-64",
+"agent": "Codex",
+"date": "2026-11-29",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 12,
+"files": {
+"/refactor/part66.py": 1,
+"/refactor/part46.py": 1
+}
+},
+{
+"id": "refactor-65",
+"agent": "Cursor",
+"date": "2026-11-08",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 23,
+"replies": 78,
+"files": {
+"/refactor/part28.py": 1
+}
+},
+{
+"id": "refactor-66",
+"agent": "Claude Code",
+"date": "2026-04-11",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 26,
+"files": {
+"/refactor/part22.py": 3
+}
+},
+{
+"id": "refactor-67",
+"agent": "Claude Code",
+"date": "2026-10-26",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 2,
+"replies": 6,
+"files": {
+"/refactor/part16.py": 1
+}
+},
+{
+"id": "refactor-68",
+"agent": "Codex",
+"date": "2026-07-19",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 23,
+"files": {
+"/refactor/part57.py": 3
+}
+},
+{
+"id": "refactor-69",
+"agent": "Claude Code",
+"date": "2026-03-22",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 2,
+"replies": 5,
+"files": {
+"/refactor/part73.py": 3,
+"/refactor/part72.py": 3
+}
+},
+{
+"id": "refactor-70",
+"agent": "Codex",
+"date": "2026-11-12",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 25,
+"files": {
+"/refactor/part61.py": 3,
+"/refactor/part36.py": 1
+}
+},
+{
+"id": "refactor-71",
+"agent": "Codex",
+"date": "2026-08-10",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 20,
+"files": {
+"/refactor/part40.py": 3
+}
+},
+{
+"id": "refactor-72",
+"agent": "Claude Code",
+"date": "2026-11-10",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 20,
+"files": {
+"/refactor/part25.py": 3,
+"/refactor/part79.py": 3
+}
+},
+{
+"id": "refactor-73",
+"agent": "Codex",
+"date": "2026-04-06",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "refactor-74",
+"agent": "Claude Code",
+"date": "2026-07-30",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 24,
+"files": {
+"/refactor/part43.py": 1,
+"/refactor/part4.py": 3
+}
+},
+{
+"id": "refactor-75",
+"agent": "Gemini CLI",
+"date": "2026-11-26",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 5,
+"replies": 11,
+"files": {
+"/refactor/part63.py": 3
+}
+},
+{
+"id": "refactor-76",
+"agent": "Claude Code",
+"date": "2026-09-08",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 19,
+"replies": 107,
+"files": {
+"/refactor/part45.py": 1
+}
+},
+{
+"id": "refactor-77",
+"agent": "Gemini CLI",
+"date": "2026-09-29",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 4,
+"replies": 22,
+"files": {}
+},
+{
+"id": "refactor-78",
+"agent": "Codex",
+"date": "2026-10-31",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 9,
+"files": {
+"/refactor/part22.py": 3,
+"/refactor/part19.py": 3
+}
+},
+{
+"id": "refactor-79",
+"agent": "Gemini CLI",
+"date": "2026-10-25",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 3,
+"replies": 15,
+"files": {
+"/refactor/part16.py": 1,
+"/refactor/part24.py": 3
+}
+},
+{
+"id": "refactor-80",
+"agent": "Claude Code",
+"date": "2026-11-06",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 14,
+"replies": 126,
+"files": {
+"/refactor/part42.py": 3,
+"/refactor/part15.py": 3,
+"/refactor/part23.py": 3
+}
+},
+{
+"id": "refactor-81",
+"agent": "Codex",
+"date": "2026-02-03",
+"topic": "Building tools",
+"project": "refactor",
+"prompts": 2,
+"replies": 18,
+"files": {}
+},
+{
+"id": "release-0",
+"agent": "Claude Code",
+"date": "2026-02-22",
+"topic": "Building tools",
+"project": "release",
+"prompts": 78,
+"replies": 613,
+"files": {
+"/release/part32.py": 3,
+"/release/part81.py": 1,
+"/release/part41.py": 1,
+"/release/part76.py": 3,
+"/release/part54.py": 1,
+"/release/part2.py": 3,
+"/release/part30.py": 1,
+"/release/part15.py": 1
+},
+"name": "Preflight"
+},
+{
+"id": "release-1",
+"agent": "Claude Code",
+"date": "2026-09-29",
+"topic": "Building tools",
+"project": "release",
+"prompts": 58,
+"replies": 323,
+"files": {},
+"name": "Works on|my machine"
+},
+{
+"id": "release-2",
+"agent": "Codex",
+"date": "2026-04-22",
+"topic": "Building tools",
+"project": "release",
+"prompts": 44,
+"replies": 238,
+"files": {}
+},
+{
+"id": "release-3",
+"agent": "Codex",
+"date": "2026-10-02",
+"topic": "Building tools",
+"project": "release",
+"prompts": 25,
+"replies": 167,
+"files": {
+"/release/part7.py": 3,
+"/release/part67.py": 3,
+"/release/part11.py": 3
+}
+},
+{
+"id": "release-4",
+"agent": "Claude Code",
+"date": "2026-08-25",
+"topic": "Building tools",
+"project": "release",
+"prompts": 25,
+"replies": 149,
+"files": {
+"/release/part70.py": 1
+}
+},
+{
+"id": "release-5",
+"agent": "Claude Code",
+"date": "2026-12-16",
+"topic": "Building tools",
+"project": "release",
+"prompts": 18,
+"replies": 160,
+"files": {}
+},
+{
+"id": "release-6",
+"agent": "Codex",
+"date": "2026-05-01",
+"topic": "Building tools",
+"project": "release",
+"prompts": 15,
+"replies": 135,
+"files": {}
+},
+{
+"id": "release-7",
+"agent": "Codex",
+"date": "2026-02-27",
+"topic": "Building tools",
+"project": "release",
+"prompts": 18,
+"replies": 143,
+"files": {
+"/release/part67.py": 3,
+"/release/part71.py": 1,
+"/release/part40.py": 3
+}
+},
+{
+"id": "release-8",
+"agent": "Cursor",
+"date": "2026-05-18",
+"topic": "Building tools",
+"project": "release",
+"prompts": 10,
+"replies": 68,
+"files": {
+"/release/part22.py": 3,
+"/release/part58.py": 1
+}
+},
+{
+"id": "release-9",
+"agent": "Codex",
+"date": "2026-10-29",
+"topic": "Building tools",
+"project": "release",
+"prompts": 78,
+"replies": 521,
+"files": {
+"/release/part78.py": 3,
+"/release/part44.py": 3
+}
+},
+{
+"id": "release-10",
+"agent": "Gemini CLI",
+"date": "2026-02-14",
+"topic": "Building tools",
+"project": "release",
+"prompts": 14,
+"replies": 67,
+"files": {
+"/release/part78.py": 1,
+"/release/part5.py": 3
+}
+},
+{
+"id": "release-11",
+"agent": "Cursor",
+"date": "2026-06-10",
+"topic": "Building tools",
+"project": "release",
+"prompts": 11,
+"replies": 78,
+"files": {
+"/release/part17.py": 1,
+"/release/part31.py": 3
+}
+},
+{
+"id": "release-12",
+"agent": "Codex",
+"date": "2026-09-21",
+"topic": "Building tools",
+"project": "release",
+"prompts": 17,
+"replies": 82,
+"files": {
+"/release/part73.py": 3,
+"/release/part8.py": 3
+}
+},
+{
+"id": "release-13",
+"agent": "Codex",
+"date": "2026-09-17",
+"topic": "Building tools",
+"project": "release",
+"prompts": 12,
+"replies": 27,
+"files": {
+"/release/part60.py": 1,
+"/release/part6.py": 1
+}
+},
+{
+"id": "release-14",
+"agent": "Codex",
+"date": "2026-02-15",
+"topic": "Building tools",
+"project": "release",
+"prompts": 11,
+"replies": 70,
+"files": {}
+},
+{
+"id": "release-15",
+"agent": "Gemini CLI",
+"date": "2026-06-09",
+"topic": "Building tools",
+"project": "release",
+"prompts": 8,
+"replies": 67,
+"files": {
+"/release/part17.py": 1
+}
+},
+{
+"id": "release-16",
+"agent": "Claude Code",
+"date": "2026-06-10",
+"topic": "Building tools",
+"project": "release",
+"prompts": 9,
+"replies": 28,
+"files": {}
+},
+{
+"id": "release-17",
+"agent": "Claude Code",
+"date": "2026-01-09",
+"topic": "Building tools",
+"project": "release",
+"prompts": 11,
+"replies": 47,
+"files": {
+"/release/part18.py": 1
+}
+},
+{
+"id": "release-18",
+"agent": "Claude Code",
+"date": "2026-09-30",
+"topic": "Building tools",
+"project": "release",
+"prompts": 11,
+"replies": 26,
+"files": {
+"/release/part61.py": 3,
+"/release/part41.py": 1
+}
+},
+{
+"id": "release-19",
+"agent": "Claude Code",
+"date": "2026-05-17",
+"topic": "Building tools",
+"project": "release",
+"prompts": 6,
+"replies": 13,
+"files": {
+"/release/part23.py": 1
+}
+},
+{
+"id": "release-20",
+"agent": "Codex",
+"date": "2026-08-19",
+"topic": "Building tools",
+"project": "release",
+"prompts": 6,
+"replies": 40,
+"files": {}
+},
+{
+"id": "release-21",
+"agent": "Codex",
+"date": "2026-01-13",
+"topic": "Building tools",
+"project": "release",
+"prompts": 5,
+"replies": 22,
+"files": {
+"/release/part36.py": 1,
+"/release/part22.py": 3
+}
+},
+{
+"id": "release-22",
+"agent": "Claude Code",
+"date": "2026-05-28",
+"topic": "Building tools",
+"project": "release",
+"prompts": 11,
+"replies": 89,
+"files": {}
+},
+{
+"id": "release-23",
+"agent": "Codex",
+"date": "2026-04-13",
+"topic": "Building tools",
+"project": "release",
+"prompts": 6,
+"replies": 27,
+"files": {
+"/release/part41.py": 1
+}
+},
+{
+"id": "release-24",
+"agent": "Claude Code",
+"date": "2026-03-23",
+"topic": "Building tools",
+"project": "release",
+"prompts": 6,
+"replies": 15,
+"files": {
+"/release/part73.py": 3
+}
+},
+{
+"id": "release-25",
+"agent": "Claude Code",
+"date": "2026-08-03",
+"topic": "Building tools",
+"project": "release",
+"prompts": 6,
+"replies": 51,
+"files": {
+"/release/part26.py": 1,
+"/release/part21.py": 3
+}
+},
+{
+"id": "release-26",
+"agent": "Claude Code",
+"date": "2026-06-06",
+"topic": "Building tools",
+"project": "release",
+"prompts": 6,
+"replies": 52,
+"files": {
+"/release/part6.py": 1
+}
+},
+{
+"id": "release-27",
+"agent": "Claude Code",
+"date": "2026-02-25",
+"topic": "Building tools",
+"project": "release",
+"prompts": 7,
+"replies": 61,
+"files": {}
+},
+{
+"id": "release-28",
+"agent": "Gemini CLI",
+"date": "2026-05-24",
+"topic": "Building tools",
+"project": "release",
+"prompts": 5,
+"replies": 14,
+"files": {}
+},
+{
+"id": "release-29",
+"agent": "Codex",
+"date": "2026-06-18",
+"topic": "Building tools",
+"project": "release",
+"prompts": 5,
+"replies": 34,
+"files": {}
+},
+{
+"id": "release-30",
+"agent": "Codex",
+"date": "2026-11-18",
+"topic": "Building tools",
+"project": "release",
+"prompts": 6,
+"replies": 30,
+"files": {}
+},
+{
+"id": "release-31",
+"agent": "Cursor",
+"date": "2026-11-03",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 20,
+"files": {
+"/release/part19.py": 1
+}
+},
+{
+"id": "release-32",
+"agent": "Codex",
+"date": "2026-12-07",
+"topic": "Building tools",
+"project": "release",
+"prompts": 10,
+"replies": 84,
+"files": {
+"/release/part21.py": 1,
+"/release/part31.py": 1
+}
+},
+{
+"id": "release-33",
+"agent": "Codex",
+"date": "2026-05-18",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 15,
+"files": {
+"/release/part10.py": 1
+}
+},
+{
+"id": "release-34",
+"agent": "Codex",
+"date": "2026-03-06",
+"topic": "Building tools",
+"project": "release",
+"prompts": 7,
+"replies": 30,
+"files": {}
+},
+{
+"id": "release-35",
+"agent": "Codex",
+"date": "2026-04-14",
+"topic": "Building tools",
+"project": "release",
+"prompts": 6,
+"replies": 53,
+"files": {
+"/release/part2.py": 3
+}
+},
+{
+"id": "release-36",
+"agent": "Claude Code",
+"date": "2026-07-16",
+"topic": "Building tools",
+"project": "release",
+"prompts": 5,
+"replies": 24,
+"files": {
+"/release/part18.py": 3
+}
+},
+{
+"id": "release-37",
+"agent": "Codex",
+"date": "2026-08-28",
+"topic": "Building tools",
+"project": "release",
+"prompts": 5,
+"replies": 15,
+"files": {}
+},
+{
+"id": "release-38",
+"agent": "Claude Code",
+"date": "2026-11-29",
+"topic": "Building tools",
+"project": "release",
+"prompts": 7,
+"replies": 47,
+"files": {
+"/release/part70.py": 3,
+"/release/part0.py": 1
+}
+},
+{
+"id": "release-39",
+"agent": "Codex",
+"date": "2026-04-21",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 10,
+"files": {
+"/release/part79.py": 1
+}
+},
+{
+"id": "release-40",
+"agent": "Codex",
+"date": "2026-12-10",
+"topic": "Building tools",
+"project": "release",
+"prompts": 5,
+"replies": 23,
+"files": {}
+},
+{
+"id": "release-41",
+"agent": "Codex",
+"date": "2026-03-19",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 11,
+"files": {
+"/release/part44.py": 3,
+"/release/part42.py": 1
+}
+},
+{
+"id": "release-42",
+"agent": "Claude Code",
+"date": "2026-11-04",
+"topic": "Building tools",
+"project": "release",
+"prompts": 5,
+"replies": 14,
+"files": {
+"/release/part71.py": 3
+}
+},
+{
+"id": "release-43",
+"agent": "Codex",
+"date": "2026-01-28",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 30,
+"files": {}
+},
+{
+"id": "release-44",
+"agent": "Codex",
+"date": "2026-11-15",
+"topic": "Building tools",
+"project": "release",
+"prompts": 11,
+"replies": 87,
+"files": {
+"/release/part79.py": 1,
+"/release/part40.py": 1
+}
+},
+{
+"id": "release-45",
+"agent": "Codex",
+"date": "2026-09-26",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 30,
+"files": {
+"/release/part53.py": 1,
+"/release/part6.py": 3
+}
+},
+{
+"id": "release-46",
+"agent": "Cursor",
+"date": "2026-02-26",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 29,
+"files": {
+"/release/part41.py": 1
+}
+},
+{
+"id": "release-47",
+"agent": "Codex",
+"date": "2026-05-29",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 36,
+"files": {}
+},
+{
+"id": "release-48",
+"agent": "Codex",
+"date": "2026-12-16",
+"topic": "Building tools",
+"project": "release",
+"prompts": 18,
+"replies": 105,
+"files": {
+"/release/part57.py": 3
+}
+},
+{
+"id": "release-49",
+"agent": "Codex",
+"date": "2026-04-16",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 13,
+"files": {
+"/release/part23.py": 3
+}
+},
+{
+"id": "release-50",
+"agent": "Codex",
+"date": "2026-10-23",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 15,
+"files": {}
+},
+{
+"id": "release-51",
+"agent": "Claude Code",
+"date": "2026-04-10",
+"topic": "Building tools",
+"project": "release",
+"prompts": 7,
+"replies": 16,
+"files": {
+"/release/part63.py": 3
+}
+},
+{
+"id": "release-52",
+"agent": "Codex",
+"date": "2026-01-05",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 13,
+"files": {
+"/release/part69.py": 3,
+"/release/part72.py": 1
+}
+},
+{
+"id": "release-53",
+"agent": "Claude Code",
+"date": "2026-02-18",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 36,
+"files": {
+"/release/part69.py": 3,
+"/release/part46.py": 1
+}
+},
+{
+"id": "release-54",
+"agent": "Gemini CLI",
+"date": "2026-04-11",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 21,
+"files": {}
+},
+{
+"id": "release-55",
+"agent": "Claude Code",
+"date": "2026-04-28",
+"topic": "Building tools",
+"project": "release",
+"prompts": 7,
+"replies": 17,
+"files": {
+"/release/part65.py": 3,
+"/release/part32.py": 3
+}
+},
+{
+"id": "release-56",
+"agent": "Codex",
+"date": "2026-02-05",
+"topic": "Building tools",
+"project": "release",
+"prompts": 12,
+"replies": 99,
+"files": {}
+},
+{
+"id": "release-57",
+"agent": "Claude Code",
+"date": "2026-06-06",
+"topic": "Building tools",
+"project": "release",
+"prompts": 2,
+"replies": 7,
+"files": {
+"/release/part5.py": 1,
+"/release/part13.py": 3
+}
+},
+{
+"id": "release-58",
+"agent": "Codex",
+"date": "2026-02-23",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 22,
+"files": {
+"/release/part65.py": 1,
+"/release/part21.py": 3
+}
+},
+{
+"id": "release-59",
+"agent": "Claude Code",
+"date": "2026-02-06",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 16,
+"files": {
+"/release/part36.py": 3
+}
+},
+{
+"id": "release-60",
+"agent": "Codex",
+"date": "2026-03-08",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 20,
+"files": {
+"/release/part77.py": 3
+}
+},
+{
+"id": "release-61",
+"agent": "Codex",
+"date": "2026-09-28",
+"topic": "Building tools",
+"project": "release",
+"prompts": 2,
+"replies": 13,
+"files": {
+"/release/part53.py": 3
+}
+},
+{
+"id": "release-62",
+"agent": "Claude Code",
+"date": "2026-09-26",
+"topic": "Building tools",
+"project": "release",
+"prompts": 22,
+"replies": 70,
+"files": {}
+},
+{
+"id": "release-63",
+"agent": "Codex",
+"date": "2026-07-15",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 23,
+"files": {
+"/release/part66.py": 3
+}
+},
+{
+"id": "release-64",
+"agent": "Cursor",
+"date": "2026-06-19",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 21,
+"files": {
+"/release/part33.py": 1
+}
+},
+{
+"id": "release-65",
+"agent": "Codex",
+"date": "2026-02-08",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 17,
+"files": {
+"/release/part17.py": 1
+}
+},
+{
+"id": "release-66",
+"agent": "Codex",
+"date": "2026-03-09",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 17,
+"files": {
+"/release/part78.py": 1
+}
+},
+{
+"id": "release-67",
+"agent": "Codex",
+"date": "2026-01-30",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 12,
+"files": {
+"/release/part56.py": 3,
+"/release/part35.py": 3
+}
+},
+{
+"id": "release-68",
+"agent": "Cursor",
+"date": "2026-10-08",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 19,
+"files": {}
+},
+{
+"id": "release-69",
+"agent": "Codex",
+"date": "2026-06-01",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 23,
+"files": {}
+},
+{
+"id": "release-70",
+"agent": "Claude Code",
+"date": "2026-07-21",
+"topic": "Building tools",
+"project": "release",
+"prompts": 2,
+"replies": 14,
+"files": {
+"/release/part76.py": 1,
+"/release/part59.py": 3
+}
+},
+{
+"id": "release-71",
+"agent": "Gemini CLI",
+"date": "2026-10-06",
+"topic": "Building tools",
+"project": "release",
+"prompts": 4,
+"replies": 32,
+"files": {}
+},
+{
+"id": "release-72",
+"agent": "Claude Code",
+"date": "2026-03-17",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 13,
+"files": {
+"/release/part26.py": 1
+}
+},
+{
+"id": "release-73",
+"agent": "Claude Code",
+"date": "2026-06-27",
+"topic": "Building tools",
+"project": "release",
+"prompts": 2,
+"replies": 6,
+"files": {}
+},
+{
+"id": "release-74",
+"agent": "Claude Code",
+"date": "2026-01-05",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 22,
+"files": {
+"/release/part69.py": 1,
+"/release/part38.py": 3
+}
+},
+{
+"id": "release-75",
+"agent": "Cursor",
+"date": "2026-09-13",
+"topic": "Building tools",
+"project": "release",
+"prompts": 5,
+"replies": 31,
+"files": {}
+},
+{
+"id": "release-76",
+"agent": "Claude Code",
+"date": "2026-06-05",
+"topic": "Building tools",
+"project": "release",
+"prompts": 2,
+"replies": 12,
+"files": {
+"/release/part35.py": 3
+}
+},
+{
+"id": "release-77",
+"agent": "Cursor",
+"date": "2026-05-21",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 26,
+"files": {
+"/release/part63.py": 3,
+"/release/part30.py": 3
+}
+},
+{
+"id": "release-78",
+"agent": "Codex",
+"date": "2026-06-28",
+"topic": "Building tools",
+"project": "release",
+"prompts": 2,
+"replies": 13,
+"files": {
+"/release/part73.py": 1,
+"/release/part25.py": 3
+}
+},
+{
+"id": "release-79",
+"agent": "Claude Code",
+"date": "2026-06-07",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 12,
+"files": {
+"/release/part11.py": 1
+}
+},
+{
+"id": "release-80",
+"agent": "Codex",
+"date": "2026-03-06",
+"topic": "Building tools",
+"project": "release",
+"prompts": 3,
+"replies": 13,
+"files": {
+"/release/part34.py": 3,
+"/release/part77.py": 1
+}
+},
+{
+"id": "release-81",
+"agent": "Claude Code",
+"date": "2026-06-25",
+"topic": "Building tools",
+"project": "release",
+"prompts": 2,
+"replies": 13,
+"files": {}
+},
+{
+"id": "exam-0",
+"agent": "Cursor",
+"date": "2026-07-03",
+"topic": "Study",
+"project": "exam",
+"prompts": 106,
+"replies": 723,
+"files": {},
+"name": "Exam|sidekick"
+},
+{
+"id": "exam-1",
+"agent": "Aider",
+"date": "2026-03-17",
+"topic": "Study",
+"project": "exam",
+"prompts": 48,
+"replies": 190,
+"files": {
+"/exam/part13.py": 3
+},
+"name": "Explain|it again"
+},
+{
+"id": "exam-2",
+"agent": "Claude Code",
+"date": "2026-05-25",
+"topic": "Study",
+"project": "exam",
+"prompts": 44,
+"replies": 204,
+"files": {
+"/exam/part2.py": 3,
+"/exam/part26.py": 1,
+"/exam/part28.py": 3,
+"/exam/part22.py": 3
+}
+},
+{
+"id": "exam-3",
+"agent": "Codex",
+"date": "2026-12-20",
+"topic": "Study",
+"project": "exam",
+"prompts": 29,
+"replies": 88,
+"files": {
+"/exam/part13.py": 3
+}
+},
+{
+"id": "exam-4",
+"agent": "Codex",
+"date": "2026-01-27",
+"topic": "Study",
+"project": "exam",
+"prompts": 24,
+"replies": 89,
+"files": {
+"/exam/part21.py": 3,
+"/exam/part30.py": 1,
+"/exam/part31.py": 1,
+"/exam/part27.py": 1
+}
+},
+{
+"id": "exam-5",
+"agent": "Claude Code",
+"date": "2026-01-11",
+"topic": "Study",
+"project": "exam",
+"prompts": 29,
+"replies": 124,
+"files": {
+"/exam/part29.py": 1
+}
+},
+{
+"id": "exam-6",
+"agent": "Claude Code",
+"date": "2026-08-28",
+"topic": "Study",
+"project": "exam",
+"prompts": 15,
+"replies": 119,
+"files": {
+"/exam/part6.py": 1,
+"/exam/part9.py": 3,
+"/exam/part12.py": 1
+}
+},
+{
+"id": "exam-7",
+"agent": "Claude Code",
+"date": "2026-04-28",
+"topic": "Study",
+"project": "exam",
+"prompts": 19,
+"replies": 133,
+"files": {
+"/exam/part33.py": 1,
+"/exam/part30.py": 3
+}
+},
+{
+"id": "exam-8",
+"agent": "Codex",
+"date": "2026-12-19",
+"topic": "Study",
+"project": "exam",
+"prompts": 18,
+"replies": 103,
+"files": {
+"/exam/part6.py": 1,
+"/exam/part12.py": 1,
+"/exam/part22.py": 3
+}
+},
+{
+"id": "exam-9",
+"agent": "Claude Code",
+"date": "2026-04-04",
+"topic": "Study",
+"project": "exam",
+"prompts": 16,
+"replies": 133,
+"files": {}
+},
+{
+"id": "exam-10",
+"agent": "Cursor",
+"date": "2026-08-23",
+"topic": "Study",
+"project": "exam",
+"prompts": 15,
+"replies": 66,
+"files": {
+"/exam/part30.py": 1,
+"/exam/part31.py": 3,
+"/exam/part3.py": 1
+}
+},
+{
+"id": "exam-11",
+"agent": "Cursor",
+"date": "2026-06-06",
+"topic": "Study",
+"project": "exam",
+"prompts": 14,
+"replies": 59,
+"files": {
+"/exam/part7.py": 1,
+"/exam/part26.py": 1,
+"/exam/part29.py": 1
+}
+},
+{
+"id": "exam-12",
+"agent": "Gemini CLI",
+"date": "2026-06-28",
+"topic": "Study",
+"project": "exam",
+"prompts": 13,
+"replies": 94,
+"files": {
+"/exam/part36.py": 3,
+"/exam/part29.py": 1,
+"/exam/part15.py": 3
+}
+},
+{
+"id": "exam-13",
+"agent": "Codex",
+"date": "2026-07-18",
+"topic": "Study",
+"project": "exam",
+"prompts": 16,
+"replies": 98,
+"files": {
+"/exam/part32.py": 1,
+"/exam/part18.py": 1
+}
+},
+{
+"id": "exam-14",
+"agent": "Claude Code",
+"date": "2026-04-07",
+"topic": "Study",
+"project": "exam",
+"prompts": 9,
+"replies": 61,
+"files": {}
+},
+{
+"id": "exam-15",
+"agent": "Claude Code",
+"date": "2026-04-15",
+"topic": "Study",
+"project": "exam",
+"prompts": 8,
+"replies": 44,
+"files": {}
+},
+{
+"id": "exam-16",
+"agent": "Cursor",
+"date": "2026-03-28",
+"topic": "Study",
+"project": "exam",
+"prompts": 10,
+"replies": 84,
+"files": {
+"/exam/part19.py": 3,
+"/exam/part21.py": 3
+}
+},
+{
+"id": "exam-17",
+"agent": "Claude Code",
+"date": "2026-05-01",
+"topic": "Study",
+"project": "exam",
+"prompts": 10,
+"replies": 41,
+"files": {}
+},
+{
+"id": "exam-18",
+"agent": "Claude Code",
+"date": "2026-06-15",
+"topic": "Study",
+"project": "exam",
+"prompts": 9,
+"replies": 62,
+"files": {
+"/exam/part4.py": 3
+}
+},
+{
+"id": "exam-19",
+"agent": "Claude Code",
+"date": "2026-09-19",
+"topic": "Study",
+"project": "exam",
+"prompts": 6,
+"replies": 51,
+"files": {
+"/exam/part27.py": 3,
+"/exam/part34.py": 3
+}
+},
+{
+"id": "exam-20",
+"agent": "Codex",
+"date": "2026-10-22",
+"topic": "Study",
+"project": "exam",
+"prompts": 6,
+"replies": 19,
+"files": {
+"/exam/part24.py": 1,
+"/exam/part17.py": 1
+}
+},
+{
+"id": "exam-21",
+"agent": "Codex",
+"date": "2026-07-31",
+"topic": "Study",
+"project": "exam",
+"prompts": 8,
+"replies": 34,
+"files": {
+"/exam/part3.py": 1
+}
+},
+{
+"id": "exam-22",
+"agent": "Codex",
+"date": "2026-07-03",
+"topic": "Study",
+"project": "exam",
+"prompts": 8,
+"replies": 47,
+"files": {
+"/exam/part6.py": 3
+}
+},
+{
+"id": "exam-23",
+"agent": "Cursor",
+"date": "2026-10-29",
+"topic": "Study",
+"project": "exam",
+"prompts": 11,
+"replies": 74,
+"files": {
+"/exam/part0.py": 3,
+"/exam/part36.py": 3
+}
+},
+{
+"id": "exam-24",
+"agent": "Claude Code",
+"date": "2026-04-09",
+"topic": "Study",
+"project": "exam",
+"prompts": 6,
+"replies": 46,
+"files": {
+"/exam/part32.py": 3,
+"/exam/part24.py": 1
+}
+},
+{
+"id": "exam-25",
+"agent": "Claude Code",
+"date": "2026-01-17",
+"topic": "Study",
+"project": "exam",
+"prompts": 5,
+"replies": 20,
+"files": {
+"/exam/part26.py": 3,
+"/exam/part20.py": 1
+}
+},
+{
+"id": "exam-26",
+"agent": "Codex",
+"date": "2026-01-05",
+"topic": "Study",
+"project": "exam",
+"prompts": 7,
+"replies": 57,
+"files": {
+"/exam/part27.py": 3,
+"/exam/part12.py": 3
+}
+},
+{
+"id": "exam-27",
+"agent": "Claude Code",
+"date": "2026-05-11",
+"topic": "Study",
+"project": "exam",
+"prompts": 5,
+"replies": 16,
+"files": {
+"/exam/part18.py": 3
+}
+},
+{
+"id": "exam-28",
+"agent": "Codex",
+"date": "2026-02-01",
+"topic": "Study",
+"project": "exam",
+"prompts": 6,
+"replies": 30,
+"files": {}
+},
+{
+"id": "exam-29",
+"agent": "Claude Code",
+"date": "2026-06-30",
+"topic": "Study",
+"project": "exam",
+"prompts": 5,
+"replies": 18,
+"files": {}
+},
+{
+"id": "exam-30",
+"agent": "Codex",
+"date": "2026-05-21",
+"topic": "Study",
+"project": "exam",
+"prompts": 6,
+"replies": 25,
+"files": {}
+},
+{
+"id": "exam-31",
+"agent": "Codex",
+"date": "2026-01-16",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 31,
+"files": {}
+},
+{
+"id": "exam-32",
+"agent": "Codex",
+"date": "2026-11-17",
+"topic": "Study",
+"project": "exam",
+"prompts": 8,
+"replies": 17,
+"files": {
+"/exam/part29.py": 3
+}
+},
+{
+"id": "exam-33",
+"agent": "Claude Code",
+"date": "2026-12-12",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 30,
+"files": {
+"/exam/part1.py": 3
+}
+},
+{
+"id": "exam-34",
+"agent": "Codex",
+"date": "2026-03-04",
+"topic": "Study",
+"project": "exam",
+"prompts": 5,
+"replies": 36,
+"files": {}
+},
+{
+"id": "exam-35",
+"agent": "Codex",
+"date": "2026-01-14",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 13,
+"files": {
+"/exam/part6.py": 3,
+"/exam/part20.py": 1
+}
+},
+{
+"id": "exam-36",
+"agent": "Gemini CLI",
+"date": "2026-02-20",
+"topic": "Study",
+"project": "exam",
+"prompts": 6,
+"replies": 25,
+"files": {
+"/exam/part29.py": 1
+}
+},
+{
+"id": "exam-37",
+"agent": "Codex",
+"date": "2026-06-13",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 26,
+"files": {
+"/exam/part0.py": 3
+}
+},
+{
+"id": "exam-38",
+"agent": "Cursor",
+"date": "2026-09-06",
+"topic": "Study",
+"project": "exam",
+"prompts": 5,
+"replies": 32,
+"files": {
+"/exam/part28.py": 1
+}
+},
+{
+"id": "exam-39",
+"agent": "Claude Code",
+"date": "2026-09-11",
+"topic": "Study",
+"project": "exam",
+"prompts": 20,
+"replies": 69,
+"files": {
+"/exam/part14.py": 1,
+"/exam/part22.py": 3,
+"/exam/part30.py": 3
+}
+},
+{
+"id": "exam-40",
+"agent": "Codex",
+"date": "2026-07-08",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 30,
+"files": {}
+},
+{
+"id": "exam-41",
+"agent": "Claude Code",
+"date": "2026-03-06",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 23,
+"files": {
+"/exam/part35.py": 1,
+"/exam/part18.py": 1
+}
+},
+{
+"id": "exam-42",
+"agent": "Claude Code",
+"date": "2026-10-19",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 27,
+"files": {
+"/exam/part1.py": 1
+}
+},
+{
+"id": "exam-43",
+"agent": "Claude Code",
+"date": "2026-03-31",
+"topic": "Study",
+"project": "exam",
+"prompts": 7,
+"replies": 60,
+"files": {
+"/exam/part14.py": 1,
+"/exam/part20.py": 1
+}
+},
+{
+"id": "exam-44",
+"agent": "Codex",
+"date": "2026-12-19",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 22,
+"files": {}
+},
+{
+"id": "exam-45",
+"agent": "Claude Code",
+"date": "2026-11-17",
+"topic": "Study",
+"project": "exam",
+"prompts": 10,
+"replies": 67,
+"files": {
+"/exam/part11.py": 1
+}
+},
+{
+"id": "exam-46",
+"agent": "Codex",
+"date": "2026-03-13",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 27,
+"files": {
+"/exam/part20.py": 1,
+"/exam/part19.py": 3
+}
+},
+{
+"id": "exam-47",
+"agent": "Cursor",
+"date": "2026-09-03",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 23,
+"files": {}
+},
+{
+"id": "exam-48",
+"agent": "Claude Code",
+"date": "2026-03-10",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 12,
+"files": {
+"/exam/part10.py": 3,
+"/exam/part33.py": 1
+}
+},
+{
+"id": "exam-49",
+"agent": "Claude Code",
+"date": "2026-07-22",
+"topic": "Study",
+"project": "exam",
+"prompts": 5,
+"replies": 43,
+"files": {}
+},
+{
+"id": "exam-50",
+"agent": "Codex",
+"date": "2026-03-24",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 35,
+"files": {}
+},
+{
+"id": "exam-51",
+"agent": "Codex",
+"date": "2026-06-04",
+"topic": "Study",
+"project": "exam",
+"prompts": 6,
+"replies": 28,
+"files": {
+"/exam/part26.py": 1
+}
+},
+{
+"id": "exam-52",
+"agent": "Claude Code",
+"date": "2026-01-22",
+"topic": "Study",
+"project": "exam",
+"prompts": 8,
+"replies": 53,
+"files": {
+"/exam/part36.py": 3
+}
+},
+{
+"id": "exam-53",
+"agent": "Codex",
+"date": "2026-02-26",
+"topic": "Study",
+"project": "exam",
+"prompts": 8,
+"replies": 30,
+"files": {
+"/exam/part35.py": 3,
+"/exam/part11.py": 1
+}
+},
+{
+"id": "exam-54",
+"agent": "Codex",
+"date": "2026-06-29",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 16,
+"files": {}
+},
+{
+"id": "exam-55",
+"agent": "Claude Code",
+"date": "2026-11-29",
+"topic": "Study",
+"project": "exam",
+"prompts": 10,
+"replies": 65,
+"files": {
+"/exam/part35.py": 3
+}
+},
+{
+"id": "exam-56",
+"agent": "Aider",
+"date": "2026-08-02",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 33,
+"files": {}
+},
+{
+"id": "exam-57",
+"agent": "Claude Code",
+"date": "2026-02-24",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 10,
+"files": {
+"/exam/part19.py": 1
+}
+},
+{
+"id": "exam-58",
+"agent": "Cursor",
+"date": "2026-06-10",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 17,
+"files": {
+"/exam/part28.py": 3
+}
+},
+{
+"id": "exam-59",
+"agent": "Claude Code",
+"date": "2026-01-21",
+"topic": "Study",
+"project": "exam",
+"prompts": 2,
+"replies": 5,
+"files": {
+"/exam/part33.py": 3
+}
+},
+{
+"id": "exam-60",
+"agent": "Codex",
+"date": "2026-03-25",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 10,
+"files": {}
+},
+{
+"id": "exam-61",
+"agent": "Codex",
+"date": "2026-03-24",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 11,
+"files": {
+"/exam/part11.py": 3
+}
+},
+{
+"id": "exam-62",
+"agent": "Claude Code",
+"date": "2026-03-08",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 12,
+"files": {}
+},
+{
+"id": "exam-63",
+"agent": "Codex",
+"date": "2026-01-06",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 17,
+"files": {
+"/exam/part12.py": 1
+}
+},
+{
+"id": "exam-64",
+"agent": "Codex",
+"date": "2026-09-08",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 20,
+"files": {
+"/exam/part26.py": 3
+}
+},
+{
+"id": "exam-65",
+"agent": "Claude Code",
+"date": "2026-10-03",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 24,
+"files": {
+"/exam/part0.py": 1
+}
+},
+{
+"id": "exam-66",
+"agent": "Codex",
+"date": "2026-09-10",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 11,
+"files": {
+"/exam/part21.py": 1
+}
+},
+{
+"id": "exam-67",
+"agent": "Claude Code",
+"date": "2026-12-16",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 14,
+"files": {
+"/exam/part20.py": 3
+}
+},
+{
+"id": "exam-68",
+"agent": "Claude Code",
+"date": "2026-11-09",
+"topic": "Study",
+"project": "exam",
+"prompts": 4,
+"replies": 28,
+"files": {
+"/exam/part12.py": 1,
+"/exam/part28.py": 3
+}
+},
+{
+"id": "exam-69",
+"agent": "Codex",
+"date": "2026-03-20",
+"topic": "Study",
+"project": "exam",
+"prompts": 5,
+"replies": 15,
+"files": {
+"/exam/part8.py": 1,
+"/exam/part2.py": 1
+}
+},
+{
+"id": "exam-70",
+"agent": "Claude Code",
+"date": "2026-12-19",
+"topic": "Study",
+"project": "exam",
+"prompts": 2,
+"replies": 9,
+"files": {
+"/exam/part28.py": 1,
+"/exam/part36.py": 3
+}
+},
+{
+"id": "exam-71",
+"agent": "Cursor",
+"date": "2026-11-11",
+"topic": "Study",
+"project": "exam",
+"prompts": 3,
+"replies": 12,
+"files": {
+"/exam/part5.py": 3,
+"/exam/part18.py": 3
+}
+},
+{
+"id": "exam-72",
+"agent": "Gemini CLI",
+"date": "2026-05-16",
+"topic": "Study",
+"project": "exam",
+"prompts": 2,
+"replies": 9,
+"files": {
+"/exam/part7.py": 1
+}
+},
+{
+"id": "exam-73",
+"agent": "Claude Code",
+"date": "2026-08-30",
+"topic": "Study",
+"project": "exam",
+"prompts": 7,
+"replies": 30,
+"files": {}
+},
+{
+"id": "exam-74",
+"agent": "Claude Code",
+"date": "2026-12-02",
+"topic": "Study",
+"project": "exam",
+"prompts": 5,
+"replies": 30,
+"files": {
+"/exam/part26.py": 3,
+"/exam/part11.py": 1
+}
+},
+{
+"id": "jobs-0",
+"agent": "Codex",
+"date": "2026-02-06",
+"topic": "Study",
+"project": "jobs",
+"prompts": 93,
+"replies": 352,
+"files": {
+"/jobs/part26.py": 3
+},
+"name": "Interview|boss fight"
+},
+{
+"id": "jobs-1",
+"agent": "Claude Code",
+"date": "2026-09-11",
+"topic": "Study",
+"project": "jobs",
+"prompts": 41,
+"replies": 295,
+"files": {},
+"name": "So, about|yourself"
+},
+{
+"id": "jobs-2",
+"agent": "Codex",
+"date": "2026-03-10",
+"topic": "Study",
+"project": "jobs",
+"prompts": 45,
+"replies": 119,
+"files": {
+"/jobs/part24.py": 1,
+"/jobs/part30.py": 1,
+"/jobs/part8.py": 3
+},
+"name": "Pick|me!"
+},
+{
+"id": "jobs-3",
+"agent": "Claude Code",
+"date": "2026-07-27",
+"topic": "Study",
+"project": "jobs",
+"prompts": 26,
+"replies": 117,
+"files": {
+"/jobs/part25.py": 3,
+"/jobs/part34.py": 1
+}
+},
+{
+"id": "jobs-4",
+"agent": "Gemini CLI",
+"date": "2026-11-08",
+"topic": "Study",
+"project": "jobs",
+"prompts": 27,
+"replies": 84,
+"files": {
+"/jobs/part5.py": 3
+}
+},
+{
+"id": "jobs-5",
+"agent": "Codex",
+"date": "2026-08-04",
+"topic": "Study",
+"project": "jobs",
+"prompts": 18,
+"replies": 49,
+"files": {
+"/jobs/part33.py": 3,
+"/jobs/part14.py": 1,
+"/jobs/part16.py": 1
+}
+},
+{
+"id": "jobs-6",
+"agent": "Codex",
+"date": "2026-10-02",
+"topic": "Study",
+"project": "jobs",
+"prompts": 23,
+"replies": 195,
+"files": {
+"/jobs/part20.py": 3,
+"/jobs/part25.py": 1
+}
+},
+{
+"id": "jobs-7",
+"agent": "Codex",
+"date": "2026-07-06",
+"topic": "Study",
+"project": "jobs",
+"prompts": 15,
+"replies": 31,
+"files": {}
+},
+{
+"id": "jobs-8",
+"agent": "Codex",
+"date": "2026-11-21",
+"topic": "Study",
+"project": "jobs",
+"prompts": 10,
+"replies": 29,
+"files": {
+"/jobs/part29.py": 1,
+"/jobs/part4.py": 1
+}
+},
+{
+"id": "jobs-9",
+"agent": "Claude Code",
+"date": "2026-06-30",
+"topic": "Study",
+"project": "jobs",
+"prompts": 18,
+"replies": 62,
+"files": {
+"/jobs/part33.py": 1,
+"/jobs/part21.py": 1,
+"/jobs/part30.py": 3
+}
+},
+{
+"id": "jobs-10",
+"agent": "Codex",
+"date": "2026-11-08",
+"topic": "Study",
+"project": "jobs",
+"prompts": 15,
+"replies": 107,
+"files": {}
+},
+{
+"id": "jobs-11",
+"agent": "Claude Code",
+"date": "2026-03-27",
+"topic": "Study",
+"project": "jobs",
+"prompts": 13,
+"replies": 58,
+"files": {}
+},
+{
+"id": "jobs-12",
+"agent": "Claude Code",
+"date": "2026-05-31",
+"topic": "Study",
+"project": "jobs",
+"prompts": 13,
+"replies": 49,
+"files": {
+"/jobs/part8.py": 1
+}
+},
+{
+"id": "jobs-13",
+"agent": "Codex",
+"date": "2026-08-18",
+"topic": "Study",
+"project": "jobs",
+"prompts": 9,
+"replies": 50,
+"files": {
+"/jobs/part16.py": 3,
+"/jobs/part17.py": 3
+}
+},
+{
+"id": "jobs-14",
+"agent": "Claude Code",
+"date": "2026-06-27",
+"topic": "Study",
+"project": "jobs",
+"prompts": 11,
+"replies": 94,
+"files": {
+"/jobs/part12.py": 3
+}
+},
+{
+"id": "jobs-15",
+"agent": "Claude Code",
+"date": "2026-07-03",
+"topic": "Study",
+"project": "jobs",
+"prompts": 10,
+"replies": 87,
+"files": {
+"/jobs/part11.py": 1,
+"/jobs/part32.py": 3
+}
+},
+{
+"id": "jobs-16",
+"agent": "Cursor",
+"date": "2026-04-19",
+"topic": "Study",
+"project": "jobs",
+"prompts": 10,
+"replies": 57,
+"files": {
+"/jobs/part10.py": 3,
+"/jobs/part15.py": 3
+}
+},
+{
+"id": "jobs-17",
+"agent": "Codex",
+"date": "2026-07-16",
+"topic": "Study",
+"project": "jobs",
+"prompts": 10,
+"replies": 85,
+"files": {
+"/jobs/part4.py": 3,
+"/jobs/part33.py": 3
+}
+},
+{
+"id": "jobs-18",
+"agent": "Codex",
+"date": "2026-11-19",
+"topic": "Study",
+"project": "jobs",
+"prompts": 10,
+"replies": 76,
+"files": {
+"/jobs/part7.py": 3,
+"/jobs/part0.py": 3
+}
+},
+{
+"id": "jobs-19",
+"agent": "Gemini CLI",
+"date": "2026-07-27",
+"topic": "Study",
+"project": "jobs",
+"prompts": 9,
+"replies": 67,
+"files": {
+"/jobs/part32.py": 1,
+"/jobs/part20.py": 1
+}
+},
+{
+"id": "jobs-20",
+"agent": "Codex",
+"date": "2026-04-16",
+"topic": "Study",
+"project": "jobs",
+"prompts": 8,
+"replies": 18,
+"files": {
+"/jobs/part5.py": 3,
+"/jobs/part14.py": 3
+}
+},
+{
+"id": "jobs-21",
+"agent": "Cursor",
+"date": "2026-08-08",
+"topic": "Study",
+"project": "jobs",
+"prompts": 7,
+"replies": 57,
+"files": {
+"/jobs/part8.py": 3
+}
+},
+{
+"id": "jobs-22",
+"agent": "Claude Code",
+"date": "2026-11-22",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 33,
+"files": {
+"/jobs/part10.py": 3,
+"/jobs/part0.py": 1
+}
+},
+{
+"id": "jobs-23",
+"agent": "Codex",
+"date": "2026-11-23",
+"topic": "Study",
+"project": "jobs",
+"prompts": 8,
+"replies": 51,
+"files": {
+"/jobs/part26.py": 3,
+"/jobs/part17.py": 1
+}
+},
+{
+"id": "jobs-24",
+"agent": "Claude Code",
+"date": "2026-08-16",
+"topic": "Study",
+"project": "jobs",
+"prompts": 7,
+"replies": 21,
+"files": {
+"/jobs/part8.py": 1,
+"/jobs/part6.py": 1
+}
+},
+{
+"id": "jobs-25",
+"agent": "Codex",
+"date": "2026-08-14",
+"topic": "Study",
+"project": "jobs",
+"prompts": 8,
+"replies": 39,
+"files": {}
+},
+{
+"id": "jobs-26",
+"agent": "Codex",
+"date": "2026-08-17",
+"topic": "Study",
+"project": "jobs",
+"prompts": 6,
+"replies": 47,
+"files": {
+"/jobs/part1.py": 3,
+"/jobs/part26.py": 1
+}
+},
+{
+"id": "jobs-27",
+"agent": "Claude Code",
+"date": "2026-04-15",
+"topic": "Study",
+"project": "jobs",
+"prompts": 13,
+"replies": 57,
+"files": {
+"/jobs/part23.py": 3,
+"/jobs/part13.py": 3,
+"/jobs/part16.py": 1
+}
+},
+{
+"id": "jobs-28",
+"agent": "Codex",
+"date": "2026-05-18",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 24,
+"files": {
+"/jobs/part17.py": 1
+}
+},
+{
+"id": "jobs-29",
+"agent": "Claude Code",
+"date": "2026-09-03",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 34,
+"files": {
+"/jobs/part20.py": 3,
+"/jobs/part23.py": 3
+}
+},
+{
+"id": "jobs-30",
+"agent": "Claude Code",
+"date": "2026-12-08",
+"topic": "Study",
+"project": "jobs",
+"prompts": 7,
+"replies": 27,
+"files": {
+"/jobs/part24.py": 3
+}
+},
+{
+"id": "jobs-31",
+"agent": "Codex",
+"date": "2026-07-21",
+"topic": "Study",
+"project": "jobs",
+"prompts": 6,
+"replies": 54,
+"files": {
+"/jobs/part3.py": 3,
+"/jobs/part34.py": 3
+}
+},
+{
+"id": "jobs-32",
+"agent": "Codex",
+"date": "2026-12-11",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 28,
+"files": {
+"/jobs/part24.py": 3
+}
+},
+{
+"id": "jobs-33",
+"agent": "Cursor",
+"date": "2026-07-20",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 20,
+"files": {
+"/jobs/part5.py": 3,
+"/jobs/part4.py": 1
+}
+},
+{
+"id": "jobs-34",
+"agent": "Gemini CLI",
+"date": "2026-06-16",
+"topic": "Study",
+"project": "jobs",
+"prompts": 7,
+"replies": 50,
+"files": {}
+},
+{
+"id": "jobs-35",
+"agent": "Gemini CLI",
+"date": "2026-11-01",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 13,
+"files": {}
+},
+{
+"id": "jobs-36",
+"agent": "Codex",
+"date": "2026-10-31",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 14,
+"files": {
+"/jobs/part33.py": 3
+}
+},
+{
+"id": "jobs-37",
+"agent": "Codex",
+"date": "2026-08-28",
+"topic": "Study",
+"project": "jobs",
+"prompts": 8,
+"replies": 32,
+"files": {}
+},
+{
+"id": "jobs-38",
+"agent": "Codex",
+"date": "2026-07-11",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 23,
+"files": {
+"/jobs/part7.py": 1
+}
+},
+{
+"id": "jobs-39",
+"agent": "Codex",
+"date": "2026-12-12",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 22,
+"files": {
+"/jobs/part21.py": 3,
+"/jobs/part12.py": 3
+}
+},
+{
+"id": "jobs-40",
+"agent": "Cursor",
+"date": "2026-05-30",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 12,
+"files": {}
+},
+{
+"id": "jobs-41",
+"agent": "Codex",
+"date": "2026-09-09",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 12,
+"files": {
+"/jobs/part27.py": 3,
+"/jobs/part21.py": 3
+}
+},
+{
+"id": "jobs-42",
+"agent": "Codex",
+"date": "2026-02-19",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 31,
+"files": {
+"/jobs/part3.py": 3,
+"/jobs/part27.py": 3
+}
+},
+{
+"id": "jobs-43",
+"agent": "Cursor",
+"date": "2026-10-19",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 20,
+"files": {
+"/jobs/part29.py": 1
+}
+},
+{
+"id": "jobs-44",
+"agent": "Codex",
+"date": "2026-05-01",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 27,
+"files": {
+"/jobs/part13.py": 1
+}
+},
+{
+"id": "jobs-45",
+"agent": "Codex",
+"date": "2026-07-24",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 45,
+"files": {}
+},
+{
+"id": "jobs-46",
+"agent": "Codex",
+"date": "2026-06-02",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 11,
+"files": {
+"/jobs/part2.py": 3
+}
+},
+{
+"id": "jobs-47",
+"agent": "Claude Code",
+"date": "2026-10-07",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 28,
+"files": {}
+},
+{
+"id": "jobs-48",
+"agent": "Cursor",
+"date": "2026-08-28",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 27,
+"files": {}
+},
+{
+"id": "jobs-49",
+"agent": "Claude Code",
+"date": "2026-07-28",
+"topic": "Study",
+"project": "jobs",
+"prompts": 6,
+"replies": 46,
+"files": {}
+},
+{
+"id": "jobs-50",
+"agent": "Gemini CLI",
+"date": "2026-07-16",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 24,
+"files": {}
+},
+{
+"id": "jobs-51",
+"agent": "Codex",
+"date": "2026-08-10",
+"topic": "Study",
+"project": "jobs",
+"prompts": 15,
+"replies": 82,
+"files": {
+"/jobs/part29.py": 3
+}
+},
+{
+"id": "jobs-52",
+"agent": "Codex",
+"date": "2026-09-05",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 14,
+"files": {
+"/jobs/part4.py": 1
+}
+},
+{
+"id": "jobs-53",
+"agent": "Cursor",
+"date": "2026-01-15",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 8,
+"files": {
+"/jobs/part23.py": 3,
+"/jobs/part17.py": 1
+}
+},
+{
+"id": "jobs-54",
+"agent": "Codex",
+"date": "2026-09-21",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 10,
+"files": {
+"/jobs/part20.py": 1
+}
+},
+{
+"id": "jobs-55",
+"agent": "Claude Code",
+"date": "2026-05-12",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 14,
+"files": {
+"/jobs/part24.py": 1,
+"/jobs/part14.py": 3
+}
+},
+{
+"id": "jobs-56",
+"agent": "Codex",
+"date": "2026-06-10",
+"topic": "Study",
+"project": "jobs",
+"prompts": 7,
+"replies": 53,
+"files": {
+"/jobs/part21.py": 1
+}
+},
+{
+"id": "jobs-57",
+"agent": "Cursor",
+"date": "2026-08-27",
+"topic": "Study",
+"project": "jobs",
+"prompts": 19,
+"replies": 135,
+"files": {
+"/jobs/part34.py": 3,
+"/jobs/part11.py": 1,
+"/jobs/part10.py": 1
+}
+},
+{
+"id": "jobs-58",
+"agent": "Cursor",
+"date": "2026-04-01",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 25,
+"files": {
+"/jobs/part24.py": 3
+}
+},
+{
+"id": "jobs-59",
+"agent": "Codex",
+"date": "2026-06-20",
+"topic": "Study",
+"project": "jobs",
+"prompts": 2,
+"replies": 13,
+"files": {
+"/jobs/part3.py": 1
+}
+},
+{
+"id": "jobs-60",
+"agent": "Codex",
+"date": "2026-11-25",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 17,
+"files": {}
+},
+{
+"id": "jobs-61",
+"agent": "Claude Code",
+"date": "2026-02-18",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 28,
+"files": {
+"/jobs/part3.py": 1,
+"/jobs/part21.py": 3
+}
+},
+{
+"id": "jobs-62",
+"agent": "Aider",
+"date": "2026-10-31",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 34,
+"files": {}
+},
+{
+"id": "jobs-63",
+"agent": "Aider",
+"date": "2026-07-07",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 23,
+"files": {}
+},
+{
+"id": "jobs-64",
+"agent": "Claude Code",
+"date": "2026-07-18",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 32,
+"files": {
+"/jobs/part35.py": 3,
+"/jobs/part9.py": 1
+}
+},
+{
+"id": "jobs-65",
+"agent": "Cursor",
+"date": "2026-10-09",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 19,
+"files": {
+"/jobs/part27.py": 3,
+"/jobs/part29.py": 3
+}
+},
+{
+"id": "jobs-66",
+"agent": "Codex",
+"date": "2026-05-02",
+"topic": "Study",
+"project": "jobs",
+"prompts": 4,
+"replies": 9,
+"files": {}
+},
+{
+"id": "jobs-67",
+"agent": "Claude Code",
+"date": "2026-02-03",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 18,
+"files": {
+"/jobs/part19.py": 3
+}
+},
+{
+"id": "jobs-68",
+"agent": "Cursor",
+"date": "2026-07-11",
+"topic": "Study",
+"project": "jobs",
+"prompts": 3,
+"replies": 18,
+"files": {
+"/jobs/part33.py": 3
+}
+},
+{
+"id": "jobs-69",
+"agent": "Codex",
+"date": "2026-08-06",
+"topic": "Study",
+"project": "jobs",
+"prompts": 6,
+"replies": 25,
+"files": {
+"/jobs/part16.py": 1
+}
+},
+{
+"id": "jobs-70",
+"agent": "Cursor",
+"date": "2026-07-15",
+"topic": "Study",
+"project": "jobs",
+"prompts": 7,
+"replies": 30,
+"files": {}
+},
+{
+"id": "jobs-71",
+"agent": "Claude Code",
+"date": "2026-05-09",
+"topic": "Study",
+"project": "jobs",
+"prompts": 2,
+"replies": 14,
+"files": {
+"/jobs/part20.py": 3
+}
+},
+{
+"id": "jobs-72",
+"agent": "Claude Code",
+"date": "2026-01-28",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 42,
+"files": {
+"/jobs/part22.py": 1
+}
+},
+{
+"id": "jobs-73",
+"agent": "Claude Code",
+"date": "2026-12-18",
+"topic": "Study",
+"project": "jobs",
+"prompts": 2,
+"replies": 5,
+"files": {}
+},
+{
+"id": "jobs-74",
+"agent": "Claude Code",
+"date": "2026-05-23",
+"topic": "Study",
+"project": "jobs",
+"prompts": 5,
+"replies": 40,
+"files": {
+"/jobs/part12.py": 3
+}
+},
+{
+"id": "site-0",
+"agent": "Codex",
+"date": "2026-06-10",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 93,
+"replies": 674,
+"files": {
+"/site/part21.py": 3,
+"/site/part7.py": 3,
+"/site/part10.py": 1,
+"/site/part1.py": 3
+},
+"name": "Make it|bigger"
+},
+{
+"id": "site-1",
+"agent": "Claude Code",
+"date": "2026-07-22",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 52,
+"replies": 112,
+"files": {},
+"name": "Fresh|paint"
+},
+{
+"id": "site-2",
+"agent": "Codex",
+"date": "2026-06-04",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 42,
+"replies": 225,
+"files": {
+"/site/part13.py": 3
+},
+"name": "24px|or bust"
+},
+{
+"id": "site-3",
+"agent": "Codex",
+"date": "2026-01-20",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 30,
+"replies": 114,
+"files": {
+"/site/part18.py": 3,
+"/site/part5.py": 1
+}
+},
+{
+"id": "site-4",
+"agent": "Cursor",
+"date": "2026-06-13",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 26,
+"replies": 152,
+"files": {
+"/site/part21.py": 3
+}
+},
+{
+"id": "site-5",
+"agent": "Codex",
+"date": "2026-11-28",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 15,
+"replies": 38,
+"files": {
+"/site/part20.py": 3,
+"/site/part6.py": 1
+}
+},
+{
+"id": "site-6",
+"agent": "Codex",
+"date": "2026-08-30",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 15,
+"replies": 93,
+"files": {}
+},
+{
+"id": "site-7",
+"agent": "Claude Code",
+"date": "2026-12-14",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 16,
+"replies": 137,
+"files": {
+"/site/part15.py": 1,
+"/site/part17.py": 1,
+"/site/part4.py": 3
+}
+},
+{
+"id": "site-8",
+"agent": "Codex",
+"date": "2026-06-18",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 17,
+"replies": 124,
+"files": {
+"/site/part16.py": 1
+}
+},
+{
+"id": "site-9",
+"agent": "Claude Code",
+"date": "2026-02-09",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 18,
+"replies": 116,
+"files": {
+"/site/part20.py": 3
+}
+},
+{
+"id": "site-10",
+"agent": "Codex",
+"date": "2026-02-04",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 16,
+"replies": 67,
+"files": {
+"/site/part10.py": 1
+}
+},
+{
+"id": "site-11",
+"agent": "Claude Code",
+"date": "2026-06-27",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 12,
+"replies": 102,
+"files": {
+"/site/part5.py": 1,
+"/site/part14.py": 1,
+"/site/part21.py": 1
+}
+},
+{
+"id": "site-12",
+"agent": "Claude Code",
+"date": "2026-09-28",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 11,
+"replies": 75,
+"files": {
+"/site/part12.py": 1
+}
+},
+{
+"id": "site-13",
+"agent": "Claude Code",
+"date": "2026-11-05",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 11,
+"replies": 62,
+"files": {
+"/site/part5.py": 3,
+"/site/part3.py": 1
+}
+},
+{
+"id": "site-14",
+"agent": "Claude Code",
+"date": "2026-06-26",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 11,
+"replies": 61,
+"files": {}
+},
+{
+"id": "site-15",
+"agent": "Claude Code",
+"date": "2026-05-04",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 9,
+"replies": 38,
+"files": {
+"/site/part5.py": 1,
+"/site/part10.py": 3
+}
+},
+{
+"id": "site-16",
+"agent": "Claude Code",
+"date": "2026-04-22",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 11,
+"replies": 67,
+"files": {}
+},
+{
+"id": "site-17",
+"agent": "Cursor",
+"date": "2026-03-08",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 7,
+"replies": 49,
+"files": {
+"/site/part0.py": 3,
+"/site/part20.py": 1
+}
+},
+{
+"id": "site-18",
+"agent": "Cursor",
+"date": "2026-07-22",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 7,
+"replies": 50,
+"files": {
+"/site/part9.py": 1
+}
+},
+{
+"id": "site-19",
+"agent": "Codex",
+"date": "2026-08-13",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 6,
+"replies": 26,
+"files": {
+"/site/part10.py": 1
+}
+},
+{
+"id": "site-20",
+"agent": "Codex",
+"date": "2026-11-10",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 18,
+"replies": 105,
+"files": {
+"/site/part7.py": 1,
+"/site/part4.py": 3,
+"/site/part3.py": 1
+}
+},
+{
+"id": "site-21",
+"agent": "Claude Code",
+"date": "2026-09-29",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 11,
+"replies": 59,
+"files": {
+"/site/part15.py": 1,
+"/site/part6.py": 3
+}
+},
+{
+"id": "site-22",
+"agent": "Claude Code",
+"date": "2026-06-19",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 5,
+"replies": 26,
+"files": {}
+},
+{
+"id": "site-23",
+"agent": "Claude Code",
+"date": "2026-01-18",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 18,
+"replies": 107,
+"files": {
+"/site/part0.py": 3
+}
+},
+{
+"id": "site-24",
+"agent": "Codex",
+"date": "2026-04-25",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 7,
+"replies": 43,
+"files": {}
+},
+{
+"id": "site-25",
+"agent": "Cursor",
+"date": "2026-12-15",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 7,
+"replies": 33,
+"files": {
+"/site/part18.py": 3
+}
+},
+{
+"id": "site-26",
+"agent": "Codex",
+"date": "2026-09-09",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 5,
+"replies": 17,
+"files": {}
+},
+{
+"id": "site-27",
+"agent": "Claude Code",
+"date": "2026-06-26",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 5,
+"replies": 38,
+"files": {
+"/site/part14.py": 3,
+"/site/part2.py": 3
+}
+},
+{
+"id": "site-28",
+"agent": "Aider",
+"date": "2026-07-16",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 6,
+"replies": 39,
+"files": {
+"/site/part21.py": 1
+}
+},
+{
+"id": "site-29",
+"agent": "Codex",
+"date": "2026-11-03",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 4,
+"replies": 35,
+"files": {
+"/site/part2.py": 3
+}
+},
+{
+"id": "site-30",
+"agent": "Claude Code",
+"date": "2026-10-01",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 6,
+"replies": 16,
+"files": {
+"/site/part11.py": 3,
+"/site/part7.py": 1
+}
+},
+{
+"id": "site-31",
+"agent": "Claude Code",
+"date": "2026-02-05",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 6,
+"replies": 14,
+"files": {}
+},
+{
+"id": "site-32",
+"agent": "Codex",
+"date": "2026-01-11",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 6,
+"replies": 44,
+"files": {}
+},
+{
+"id": "site-33",
+"agent": "Cursor",
+"date": "2026-03-20",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 8,
+"replies": 57,
+"files": {
+"/site/part3.py": 1
+}
+},
+{
+"id": "site-34",
+"agent": "Codex",
+"date": "2026-02-11",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 7,
+"replies": 38,
+"files": {
+"/site/part17.py": 3
+}
+},
+{
+"id": "site-35",
+"agent": "Claude Code",
+"date": "2026-12-15",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 8,
+"replies": 17,
+"files": {
+"/site/part14.py": 1
+}
+},
+{
+"id": "site-36",
+"agent": "Claude Code",
+"date": "2026-09-16",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 6,
+"replies": 47,
+"files": {
+"/site/part5.py": 3,
+"/site/part19.py": 1
+}
+},
+{
+"id": "site-37",
+"agent": "Codex",
+"date": "2026-11-06",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 6,
+"replies": 22,
+"files": {
+"/site/part1.py": 1
+}
+},
+{
+"id": "site-38",
+"agent": "Codex",
+"date": "2026-07-24",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 4,
+"replies": 20,
+"files": {}
+},
+{
+"id": "site-39",
+"agent": "Gemini CLI",
+"date": "2026-07-10",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 3,
+"replies": 11,
+"files": {
+"/site/part3.py": 1
+}
+},
+{
+"id": "site-40",
+"agent": "Claude Code",
+"date": "2026-07-12",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 3,
+"replies": 10,
+"files": {}
+},
+{
+"id": "site-41",
+"agent": "Codex",
+"date": "2026-02-21",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 5,
+"replies": 22,
+"files": {
+"/site/part3.py": 1,
+"/site/part18.py": 1
+}
+},
+{
+"id": "site-42",
+"agent": "Claude Code",
+"date": "2026-05-17",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 5,
+"replies": 17,
+"files": {}
+},
+{
+"id": "site-43",
+"agent": "Claude Code",
+"date": "2026-09-01",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 4,
+"replies": 20,
+"files": {}
+},
+{
+"id": "site-44",
+"agent": "Claude Code",
+"date": "2026-07-04",
+"topic": "Site & creative",
+"project": "site",
+"prompts": 4,
+"replies": 28,
+"files": {
+"/site/part6.py": 3,
+"/site/part9.py": 1
+}
+},
+{
+"id": "slides-0",
+"agent": "Cursor",
+"date": "2026-06-01",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 90,
+"replies": 549,
+"files": {
+"/slides/part7.py": 3,
+"/slides/part17.py": 3,
+"/slides/part18.py": 3,
+"/slides/part16.py": 1,
+"/slides/part19.py": 1
+},
+"name": "One more|slide"
+},
+{
+"id": "slides-1",
+"agent": "Codex",
+"date": "2026-08-06",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 64,
+"replies": 239,
+"files": {
+"/slides/part5.py": 3
+},
+"name": "Any|questions?"
+},
+{
+"id": "slides-2",
+"agent": "Claude Code",
+"date": "2026-08-18",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 42,
+"replies": 188,
+"files": {}
+},
+{
+"id": "slides-3",
+"agent": "Claude Code",
+"date": "2026-10-23",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 21,
+"replies": 165,
+"files": {
+"/slides/part1.py": 1,
+"/slides/part21.py": 3
+}
+},
+{
+"id": "slides-4",
+"agent": "Codex",
+"date": "2026-11-12",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 18,
+"replies": 125,
+"files": {}
+},
+{
+"id": "slides-5",
+"agent": "Codex",
+"date": "2026-05-16",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 20,
+"replies": 41,
+"files": {}
+},
+{
+"id": "slides-6",
+"agent": "Claude Code",
+"date": "2026-06-14",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 17,
+"replies": 98,
+"files": {
+"/slides/part6.py": 1,
+"/slides/part11.py": 1
+}
+},
+{
+"id": "slides-7",
+"agent": "Codex",
+"date": "2026-08-19",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 14,
+"replies": 122,
+"files": {}
+},
+{
+"id": "slides-8",
+"agent": "Codex",
+"date": "2026-11-22",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 16,
+"replies": 47,
+"files": {}
+},
+{
+"id": "slides-9",
+"agent": "Codex",
+"date": "2026-10-12",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 14,
+"replies": 121,
+"files": {
+"/slides/part8.py": 1,
+"/slides/part5.py": 3,
+"/slides/part16.py": 3
+}
+},
+{
+"id": "slides-10",
+"agent": "Codex",
+"date": "2026-01-25",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 10,
+"replies": 65,
+"files": {}
+},
+{
+"id": "slides-11",
+"agent": "Cursor",
+"date": "2026-09-16",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 15,
+"replies": 128,
+"files": {
+"/slides/part10.py": 3,
+"/slides/part16.py": 1
+}
+},
+{
+"id": "slides-12",
+"agent": "Codex",
+"date": "2026-05-27",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 9,
+"replies": 81,
+"files": {
+"/slides/part14.py": 3
+}
+},
+{
+"id": "slides-13",
+"agent": "Cursor",
+"date": "2026-07-06",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 13,
+"replies": 114,
+"files": {}
+},
+{
+"id": "slides-14",
+"agent": "Codex",
+"date": "2026-03-24",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 12,
+"replies": 61,
+"files": {
+"/slides/part7.py": 1,
+"/slides/part5.py": 3,
+"/slides/part6.py": 3
+}
+},
+{
+"id": "slides-15",
+"agent": "Claude Code",
+"date": "2026-08-08",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 11,
+"replies": 50,
+"files": {
+"/slides/part2.py": 1
+}
+},
+{
+"id": "slides-16",
+"agent": "Claude Code",
+"date": "2026-12-12",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 13,
+"replies": 79,
+"files": {
+"/slides/part20.py": 3,
+"/slides/part6.py": 1
+}
+},
+{
+"id": "slides-17",
+"agent": "Cursor",
+"date": "2026-05-02",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 9,
+"replies": 52,
+"files": {
+"/slides/part14.py": 1,
+"/slides/part12.py": 1
+}
+},
+{
+"id": "slides-18",
+"agent": "Codex",
+"date": "2026-04-16",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 10,
+"replies": 85,
+"files": {
+"/slides/part6.py": 3,
+"/slides/part9.py": 3
+}
+},
+{
+"id": "slides-19",
+"agent": "Codex",
+"date": "2026-02-28",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 6,
+"replies": 38,
+"files": {}
+},
+{
+"id": "slides-20",
+"agent": "Cursor",
+"date": "2026-08-19",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 8,
+"replies": 59,
+"files": {
+"/slides/part17.py": 3,
+"/slides/part18.py": 3
+}
+},
+{
+"id": "slides-21",
+"agent": "Claude Code",
+"date": "2026-07-24",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 10,
+"replies": 23,
+"files": {
+"/slides/part12.py": 1,
+"/slides/part10.py": 1
+}
+},
+{
+"id": "slides-22",
+"agent": "Claude Code",
+"date": "2026-08-15",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 13,
+"replies": 50,
+"files": {
+"/slides/part12.py": 1
+}
+},
+{
+"id": "slides-23",
+"agent": "Codex",
+"date": "2026-03-30",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 8,
+"replies": 42,
+"files": {}
+},
+{
+"id": "slides-24",
+"agent": "Codex",
+"date": "2026-01-11",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 8,
+"replies": 33,
+"files": {
+"/slides/part20.py": 3
+}
+},
+{
+"id": "slides-25",
+"agent": "Codex",
+"date": "2026-09-18",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 9,
+"replies": 53,
+"files": {}
+},
+{
+"id": "slides-26",
+"agent": "Codex",
+"date": "2026-05-19",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 6,
+"replies": 37,
+"files": {}
+},
+{
+"id": "slides-27",
+"agent": "Claude Code",
+"date": "2026-02-16",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 6,
+"replies": 31,
+"files": {}
+},
+{
+"id": "slides-28",
+"agent": "Codex",
+"date": "2026-09-23",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 9,
+"replies": 39,
+"files": {
+"/slides/part1.py": 1,
+"/slides/part12.py": 1
+}
+},
+{
+"id": "slides-29",
+"agent": "Cursor",
+"date": "2026-03-05",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 7,
+"replies": 50,
+"files": {
+"/slides/part5.py": 3,
+"/slides/part16.py": 3
+}
+},
+{
+"id": "slides-30",
+"agent": "Claude Code",
+"date": "2026-11-09",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 4,
+"replies": 33,
+"files": {}
+},
+{
+"id": "slides-31",
+"agent": "Codex",
+"date": "2026-09-12",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 4,
+"replies": 25,
+"files": {
+"/slides/part7.py": 3
+}
+},
+{
+"id": "slides-32",
+"agent": "Codex",
+"date": "2026-03-17",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 4,
+"replies": 35,
+"files": {
+"/slides/part0.py": 1,
+"/slides/part19.py": 3
+}
+},
+{
+"id": "slides-33",
+"agent": "Claude Code",
+"date": "2026-07-10",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 5,
+"replies": 22,
+"files": {
+"/slides/part9.py": 1,
+"/slides/part7.py": 1
+}
+},
+{
+"id": "slides-34",
+"agent": "Claude Code",
+"date": "2026-04-02",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 11,
+"replies": 47,
+"files": {
+"/slides/part19.py": 1,
+"/slides/part0.py": 3
+}
+},
+{
+"id": "slides-35",
+"agent": "Codex",
+"date": "2026-05-09",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 6,
+"replies": 19,
+"files": {
+"/slides/part2.py": 3
+}
+},
+{
+"id": "slides-36",
+"agent": "Claude Code",
+"date": "2026-03-28",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 6,
+"replies": 19,
+"files": {
+"/slides/part0.py": 3,
+"/slides/part20.py": 3
+}
+},
+{
+"id": "slides-37",
+"agent": "Cursor",
+"date": "2026-05-05",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 4,
+"replies": 10,
+"files": {
+"/slides/part1.py": 1
+}
+},
+{
+"id": "slides-38",
+"agent": "Codex",
+"date": "2026-12-19",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 5,
+"replies": 14,
+"files": {
+"/slides/part15.py": 1
+}
+},
+{
+"id": "slides-39",
+"agent": "Codex",
+"date": "2026-08-09",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 5,
+"replies": 45,
+"files": {}
+},
+{
+"id": "slides-40",
+"agent": "Gemini CLI",
+"date": "2026-03-17",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 5,
+"replies": 34,
+"files": {
+"/slides/part3.py": 1
+}
+},
+{
+"id": "slides-41",
+"agent": "Claude Code",
+"date": "2026-07-14",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 5,
+"replies": 40,
+"files": {
+"/slides/part12.py": 1,
+"/slides/part19.py": 3
+}
+},
+{
+"id": "slides-42",
+"agent": "Claude Code",
+"date": "2026-07-26",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 4,
+"replies": 30,
+"files": {
+"/slides/part5.py": 1,
+"/slides/part14.py": 3
+}
+},
+{
+"id": "slides-43",
+"agent": "Codex",
+"date": "2026-06-23",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 5,
+"replies": 38,
+"files": {}
+},
+{
+"id": "slides-44",
+"agent": "Codex",
+"date": "2026-03-21",
+"topic": "Site & creative",
+"project": "slides",
+"prompts": 6,
+"replies": 17,
+"files": {
+"/slides/part3.py": 3,
+"/slides/part13.py": 1
+}
+},
+{
+"id": "misc-0",
+"agent": "Gemini CLI",
+"date": "2026-04-06",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 68,
+"replies": 183,
+"files": {
+"/misc/part4.py": 3,
+"/misc/part0.py": 3,
+"/misc/part14.py": 3,
+"/misc/part10.py": 1,
+"/misc/part17.py": 1,
+"/misc/part16.py": 3,
+"/misc/part6.py": 3
+},
+"name": "Ticket stakeout"
+},
+{
+"id": "misc-1",
+"agent": "Claude Code",
+"date": "2026-07-01",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 49,
+"replies": 179,
+"files": {},
+"name": "Network plumbing"
+},
+{
+"id": "misc-2",
+"agent": "Cursor",
+"date": "2026-03-18",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 26,
+"replies": 118,
+"files": {
+"/misc/part1.py": 3,
+"/misc/part12.py": 1,
+"/misc/part4.py": 3,
+"/misc/part5.py": 3
+},
+"name": "What was|that tool?"
+},
+{
+"id": "misc-3",
+"agent": "Gemini CLI",
+"date": "2026-08-19",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 33,
+"replies": 209,
+"files": {
+"/misc/part6.py": 1
+}
+},
+{
+"id": "misc-4",
+"agent": "Codex",
+"date": "2026-06-05",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 22,
+"replies": 50,
+"files": {
+"/misc/part3.py": 1,
+"/misc/part14.py": 3
+}
+},
+{
+"id": "misc-5",
+"agent": "Aider",
+"date": "2026-12-15",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 15,
+"replies": 37,
+"files": {
+"/misc/part14.py": 3
+}
+},
+{
+"id": "misc-6",
+"agent": "Gemini CLI",
+"date": "2026-09-21",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 22,
+"replies": 182,
+"files": {
+"/misc/part10.py": 3,
+"/misc/part9.py": 1
+}
+},
+{
+"id": "misc-7",
+"agent": "Codex",
+"date": "2026-04-16",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 19,
+"replies": 57,
+"files": {}
+},
+{
+"id": "misc-8",
+"agent": "Cursor",
+"date": "2026-12-10",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 17,
+"replies": 149,
+"files": {}
+},
+{
+"id": "misc-9",
+"agent": "Codex",
+"date": "2026-10-03",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 17,
+"replies": 75,
+"files": {
+"/misc/part19.py": 3,
+"/misc/part14.py": 3
+}
+},
+{
+"id": "misc-10",
+"agent": "Claude Code",
+"date": "2026-08-02",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 16,
+"replies": 52,
+"files": {
+"/misc/part18.py": 1,
+"/misc/part16.py": 3,
+"/misc/part6.py": 3
+}
+},
+{
+"id": "misc-11",
+"agent": "Codex",
+"date": "2026-03-08",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 9,
+"replies": 74,
+"files": {}
+},
+{
+"id": "misc-12",
+"agent": "Codex",
+"date": "2026-03-24",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 12,
+"replies": 85,
+"files": {
+"/misc/part5.py": 1,
+"/misc/part11.py": 3,
+"/misc/part1.py": 1
+}
+},
+{
+"id": "misc-13",
+"agent": "Claude Code",
+"date": "2026-11-01",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 33,
+"replies": 240,
+"files": {}
+},
+{
+"id": "misc-14",
+"agent": "Codex",
+"date": "2026-01-14",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 20,
+"replies": 64,
+"files": {
+"/misc/part8.py": 1,
+"/misc/part10.py": 3
+}
+},
+{
+"id": "misc-15",
+"agent": "Cursor",
+"date": "2026-07-21",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 12,
+"replies": 94,
+"files": {
+"/misc/part12.py": 3
+}
+},
+{
+"id": "misc-16",
+"agent": "Codex",
+"date": "2026-03-11",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 7,
+"replies": 33,
+"files": {
+"/misc/part8.py": 3,
+"/misc/part12.py": 3
+}
+},
+{
+"id": "misc-17",
+"agent": "Gemini CLI",
+"date": "2026-04-23",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 16,
+"replies": 141,
+"files": {
+"/misc/part15.py": 1,
+"/misc/part13.py": 3
+}
+},
+{
+"id": "misc-18",
+"agent": "Codex",
+"date": "2026-07-10",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 22,
+"replies": 86,
+"files": {
+"/misc/part1.py": 1
+}
+},
+{
+"id": "misc-19",
+"agent": "Codex",
+"date": "2026-02-15",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 7,
+"replies": 48,
+"files": {}
+},
+{
+"id": "misc-20",
+"agent": "Codex",
+"date": "2026-01-25",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 7,
+"replies": 41,
+"files": {
+"/misc/part6.py": 3,
+"/misc/part1.py": 3
+}
+},
+{
+"id": "misc-21",
+"agent": "Claude Code",
+"date": "2026-12-11",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 6,
+"replies": 17,
+"files": {}
+},
+{
+"id": "misc-22",
+"agent": "Codex",
+"date": "2026-08-02",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 8,
+"replies": 21,
+"files": {
+"/misc/part13.py": 1
+}
+},
+{
+"id": "misc-23",
+"agent": "Codex",
+"date": "2026-08-14",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 5,
+"replies": 37,
+"files": {}
+},
+{
+"id": "misc-24",
+"agent": "Claude Code",
+"date": "2026-09-18",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 6,
+"replies": 19,
+"files": {
+"/misc/part7.py": 1
+}
+},
+{
+"id": "misc-25",
+"agent": "Claude Code",
+"date": "2026-12-13",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 8,
+"replies": 61,
+"files": {}
+},
+{
+"id": "misc-26",
+"agent": "Claude Code",
+"date": "2026-02-13",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 8,
+"replies": 22,
+"files": {
+"/misc/part10.py": 1
+}
+},
+{
+"id": "misc-27",
+"agent": "Codex",
+"date": "2026-02-05",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 6,
+"replies": 53,
+"files": {
+"/misc/part5.py": 1
+}
+},
+{
+"id": "misc-28",
+"agent": "Claude Code",
+"date": "2026-06-11",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 19,
+"files": {
+"/misc/part6.py": 3,
+"/misc/part9.py": 1
+}
+},
+{
+"id": "misc-29",
+"agent": "Codex",
+"date": "2026-06-21",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 7,
+"replies": 55,
+"files": {}
+},
+{
+"id": "misc-30",
+"agent": "Gemini CLI",
+"date": "2026-06-08",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 8,
+"replies": 35,
+"files": {
+"/misc/part11.py": 1,
+"/misc/part4.py": 1
+}
+},
+{
+"id": "misc-31",
+"agent": "Codex",
+"date": "2026-06-25",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 11,
+"files": {
+"/misc/part7.py": 3
+}
+},
+{
+"id": "misc-32",
+"agent": "Gemini CLI",
+"date": "2026-07-30",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 5,
+"replies": 37,
+"files": {}
+},
+{
+"id": "misc-33",
+"agent": "Claude Code",
+"date": "2026-08-01",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 6,
+"replies": 50,
+"files": {
+"/misc/part6.py": 1
+}
+},
+{
+"id": "misc-34",
+"agent": "Codex",
+"date": "2026-07-25",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 30,
+"files": {
+"/misc/part12.py": 1,
+"/misc/part3.py": 3
+}
+},
+{
+"id": "misc-35",
+"agent": "Claude Code",
+"date": "2026-08-08",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 5,
+"replies": 14,
+"files": {
+"/misc/part18.py": 3
+}
+},
+{
+"id": "misc-36",
+"agent": "Claude Code",
+"date": "2026-07-17",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 9,
+"replies": 71,
+"files": {}
+},
+{
+"id": "misc-37",
+"agent": "Codex",
+"date": "2026-07-10",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 6,
+"replies": 29,
+"files": {
+"/misc/part17.py": 3
+}
+},
+{
+"id": "misc-38",
+"agent": "Gemini CLI",
+"date": "2026-01-20",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 31,
+"files": {
+"/misc/part0.py": 3,
+"/misc/part7.py": 1
+}
+},
+{
+"id": "misc-39",
+"agent": "Claude Code",
+"date": "2026-03-26",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 5,
+"replies": 45,
+"files": {
+"/misc/part0.py": 3
+}
+},
+{
+"id": "misc-40",
+"agent": "Codex",
+"date": "2026-10-16",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 5,
+"replies": 18,
+"files": {}
+},
+{
+"id": "misc-41",
+"agent": "Codex",
+"date": "2026-07-04",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 26,
+"files": {}
+},
+{
+"id": "misc-42",
+"agent": "Claude Code",
+"date": "2026-06-09",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 28,
+"files": {
+"/misc/part14.py": 3,
+"/misc/part5.py": 3
+}
+},
+{
+"id": "misc-43",
+"agent": "Codex",
+"date": "2026-11-10",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 21,
+"files": {}
+},
+{
+"id": "misc-44",
+"agent": "Claude Code",
+"date": "2026-09-07",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 9,
+"files": {}
+},
+{
+"id": "misc-45",
+"agent": "Codex",
+"date": "2026-06-30",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 5,
+"replies": 38,
+"files": {}
+},
+{
+"id": "misc-46",
+"agent": "Codex",
+"date": "2026-07-18",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 29,
+"files": {}
+},
+{
+"id": "misc-47",
+"agent": "Codex",
+"date": "2026-10-01",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 6,
+"replies": 44,
+"files": {}
+},
+{
+"id": "misc-48",
+"agent": "Claude Code",
+"date": "2026-04-20",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 13,
+"files": {
+"/misc/part8.py": 1
+}
+},
+{
+"id": "misc-49",
+"agent": "Codex",
+"date": "2026-06-17",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 8,
+"replies": 42,
+"files": {}
+},
+{
+"id": "misc-50",
+"agent": "Claude Code",
+"date": "2026-08-19",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 6,
+"replies": 51,
+"files": {
+"/misc/part10.py": 3,
+"/misc/part0.py": 1
+}
+},
+{
+"id": "misc-51",
+"agent": "Codex",
+"date": "2026-06-21",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 13,
+"files": {}
+},
+{
+"id": "misc-52",
+"agent": "Cursor",
+"date": "2026-12-09",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 15,
+"replies": 75,
+"files": {
+"/misc/part14.py": 3
+}
+},
+{
+"id": "misc-53",
+"agent": "Claude Code",
+"date": "2026-03-17",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 20,
+"files": {
+"/misc/part3.py": 3,
+"/misc/part9.py": 3
+}
+},
+{
+"id": "misc-54",
+"agent": "Cursor",
+"date": "2026-03-03",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 2,
+"replies": 8,
+"files": {
+"/misc/part4.py": 1,
+"/misc/part6.py": 3
+}
+},
+{
+"id": "misc-55",
+"agent": "Claude Code",
+"date": "2026-05-14",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 5,
+"replies": 11,
+"files": {}
+},
+{
+"id": "misc-56",
+"agent": "Claude Code",
+"date": "2026-01-10",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 15,
+"files": {
+"/misc/part15.py": 1
+}
+},
+{
+"id": "misc-57",
+"agent": "Codex",
+"date": "2026-09-12",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 15,
+"files": {
+"/misc/part7.py": 1,
+"/misc/part15.py": 3
+}
+},
+{
+"id": "misc-58",
+"agent": "Codex",
+"date": "2026-01-31",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 30,
+"files": {
+"/misc/part17.py": 3
+}
+},
+{
+"id": "misc-59",
+"agent": "Claude Code",
+"date": "2026-06-12",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 24,
+"files": {
+"/misc/part14.py": 1,
+"/misc/part10.py": 1
+}
+},
+{
+"id": "misc-60",
+"agent": "Claude Code",
+"date": "2026-07-21",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 28,
+"files": {
+"/misc/part13.py": 1,
+"/misc/part15.py": 3
+}
+},
+{
+"id": "misc-61",
+"agent": "Claude Code",
+"date": "2026-05-31",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 2,
+"replies": 7,
+"files": {}
+},
+{
+"id": "misc-62",
+"agent": "Codex",
+"date": "2026-07-07",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 7,
+"replies": 43,
+"files": {
+"/misc/part15.py": 3
+}
+},
+{
+"id": "misc-63",
+"agent": "Gemini CLI",
+"date": "2026-08-27",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 23,
+"files": {
+"/misc/part9.py": 3
+}
+},
+{
+"id": "misc-64",
+"agent": "Aider",
+"date": "2026-06-11",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 8,
+"files": {
+"/misc/part17.py": 3
+}
+},
+{
+"id": "misc-65",
+"agent": "Claude Code",
+"date": "2026-10-24",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 17,
+"files": {}
+},
+{
+"id": "misc-66",
+"agent": "Codex",
+"date": "2026-02-03",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 24,
+"files": {
+"/misc/part5.py": 3,
+"/misc/part0.py": 1
+}
+},
+{
+"id": "misc-67",
+"agent": "Cursor",
+"date": "2026-03-13",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 2,
+"replies": 15,
+"files": {
+"/misc/part12.py": 3,
+"/misc/part13.py": 3
+}
+},
+{
+"id": "misc-68",
+"agent": "Codex",
+"date": "2026-01-06",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 2,
+"replies": 16,
+"files": {
+"/misc/part9.py": 1
+}
+},
+{
+"id": "misc-69",
+"agent": "Aider",
+"date": "2026-08-04",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 7,
+"files": {}
+},
+{
+"id": "misc-70",
+"agent": "Codex",
+"date": "2026-11-29",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 2,
+"replies": 6,
+"files": {
+"/misc/part2.py": 3,
+"/misc/part7.py": 3
+}
+},
+{
+"id": "misc-71",
+"agent": "Claude Code",
+"date": "2026-06-14",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 22,
+"files": {
+"/misc/part17.py": 1,
+"/misc/part19.py": 1
+}
+},
+{
+"id": "misc-72",
+"agent": "Claude Code",
+"date": "2026-08-06",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 2,
+"replies": 7,
+"files": {
+"/misc/part13.py": 1
+}
+},
+{
+"id": "misc-73",
+"agent": "Codex",
+"date": "2026-07-24",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 2,
+"replies": 7,
+"files": {
+"/misc/part0.py": 3
+}
+},
+{
+"id": "misc-74",
+"agent": "Claude Code",
+"date": "2026-02-02",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 5,
+"replies": 39,
+"files": {
+"/misc/part0.py": 1,
+"/misc/part16.py": 3
+}
+},
+{
+"id": "misc-75",
+"agent": "Gemini CLI",
+"date": "2026-04-23",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 30,
+"files": {
+"/misc/part1.py": 3
+}
+},
+{
+"id": "misc-76",
+"agent": "Claude Code",
+"date": "2026-09-12",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 3,
+"replies": 25,
+"files": {
+"/misc/part2.py": 1,
+"/misc/part12.py": 1
+}
+},
+{
+"id": "misc-77",
+"agent": "Cursor",
+"date": "2026-06-26",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 36,
+"files": {}
+},
+{
+"id": "misc-78",
+"agent": "Aider",
+"date": "2026-12-19",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 18,
+"replies": 72,
+"files": {
+"/misc/part12.py": 3,
+"/misc/part7.py": 1,
+"/misc/part14.py": 1
+}
+},
+{
+"id": "misc-79",
+"agent": "Claude Code",
+"date": "2026-06-04",
+"topic": "Everyday",
+"project": "misc",
+"prompts": 4,
+"replies": 22,
+"files": {
+"/misc/part0.py": 1
+}
+},
+{
+"id": "nightly-0",
+"agent": "Claude Code",
+"date": "2026-03-27",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-1",
+"agent": "Claude Code",
+"date": "2026-07-26",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-2",
+"agent": "Cursor",
+"date": "2026-08-20",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-3",
+"agent": "Codex",
+"date": "2026-06-27",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-4",
+"agent": "Cursor",
+"date": "2026-11-27",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-5",
+"agent": "Codex",
+"date": "2026-10-11",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-6",
+"agent": "Claude Code",
+"date": "2026-03-30",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-7",
+"agent": "Codex",
+"date": "2026-12-12",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-8",
+"agent": "Codex",
+"date": "2026-08-29",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-9",
+"agent": "Codex",
+"date": "2026-05-05",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-10",
+"agent": "Claude Code",
+"date": "2026-04-24",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-11",
+"agent": "Aider",
+"date": "2026-05-27",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-12",
+"agent": "Codex",
+"date": "2026-05-03",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-13",
+"agent": "Codex",
+"date": "2026-09-11",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-14",
+"agent": "Cursor",
+"date": "2026-06-19",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-15",
+"agent": "Claude Code",
+"date": "2026-05-29",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-16",
+"agent": "Cursor",
+"date": "2026-05-04",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-17",
+"agent": "Claude Code",
+"date": "2026-03-24",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-18",
+"agent": "Codex",
+"date": "2026-01-25",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-19",
+"agent": "Codex",
+"date": "2026-10-11",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-20",
+"agent": "Aider",
+"date": "2026-12-14",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-21",
+"agent": "Codex",
+"date": "2026-05-31",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-22",
+"agent": "Codex",
+"date": "2026-11-05",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-23",
+"agent": "Claude Code",
+"date": "2026-08-05",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-24",
+"agent": "Codex",
+"date": "2026-09-26",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-25",
+"agent": "Codex",
+"date": "2026-03-21",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-26",
+"agent": "Codex",
+"date": "2026-04-22",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-27",
+"agent": "Codex",
+"date": "2026-08-07",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-28",
+"agent": "Gemini CLI",
+"date": "2026-06-11",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-29",
+"agent": "Codex",
+"date": "2026-06-26",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-30",
+"agent": "Codex",
+"date": "2026-07-10",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-31",
+"agent": "Aider",
+"date": "2026-12-02",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-32",
+"agent": "Claude Code",
+"date": "2026-05-15",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-33",
+"agent": "Codex",
+"date": "2026-07-15",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-34",
+"agent": "Codex",
+"date": "2026-07-14",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-35",
+"agent": "Codex",
+"date": "2026-05-08",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-36",
+"agent": "Codex",
+"date": "2026-08-30",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-37",
+"agent": "Cursor",
+"date": "2026-06-28",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-38",
+"agent": "Claude Code",
+"date": "2026-07-23",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-39",
+"agent": "Claude Code",
+"date": "2026-08-07",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-40",
+"agent": "Claude Code",
+"date": "2026-03-17",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-41",
+"agent": "Codex",
+"date": "2026-06-05",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-42",
+"agent": "Codex",
+"date": "2026-03-18",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-43",
+"agent": "Cursor",
+"date": "2026-05-08",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-44",
+"agent": "Codex",
+"date": "2026-01-23",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-45",
+"agent": "Aider",
+"date": "2026-11-01",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-46",
+"agent": "Codex",
+"date": "2026-08-26",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-47",
+"agent": "Cursor",
+"date": "2026-12-19",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-48",
+"agent": "Claude Code",
+"date": "2026-12-20",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-49",
+"agent": "Codex",
+"date": "2026-04-08",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-50",
+"agent": "Codex",
+"date": "2026-07-27",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-51",
+"agent": "Claude Code",
+"date": "2026-04-07",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-52",
+"agent": "Claude Code",
+"date": "2026-09-29",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-53",
+"agent": "Codex",
+"date": "2026-08-07",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-54",
+"agent": "Cursor",
+"date": "2026-06-11",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-55",
+"agent": "Claude Code",
+"date": "2026-11-13",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-56",
+"agent": "Claude Code",
+"date": "2026-08-25",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-57",
+"agent": "Claude Code",
+"date": "2026-06-05",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-58",
+"agent": "Cursor",
+"date": "2026-10-16",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-59",
+"agent": "Gemini CLI",
+"date": "2026-01-09",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-60",
+"agent": "Gemini CLI",
+"date": "2026-04-06",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-61",
+"agent": "Claude Code",
+"date": "2026-08-09",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-62",
+"agent": "Claude Code",
+"date": "2026-07-01",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-63",
+"agent": "Codex",
+"date": "2026-04-13",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-64",
+"agent": "Claude Code",
+"date": "2026-04-18",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-65",
+"agent": "Claude Code",
+"date": "2026-10-29",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-66",
+"agent": "Codex",
+"date": "2026-02-25",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-67",
+"agent": "Claude Code",
+"date": "2026-12-05",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-68",
+"agent": "Codex",
+"date": "2026-08-05",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-69",
+"agent": "Cursor",
+"date": "2026-02-22",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-70",
+"agent": "Codex",
+"date": "2026-05-10",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-71",
+"agent": "Claude Code",
+"date": "2026-09-27",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-72",
+"agent": "Codex",
+"date": "2026-02-11",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-73",
+"agent": "Cursor",
+"date": "2026-10-21",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-74",
+"agent": "Aider",
+"date": "2026-09-06",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-75",
+"agent": "Claude Code",
+"date": "2026-06-21",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-76",
+"agent": "Codex",
+"date": "2026-07-06",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-77",
+"agent": "Gemini CLI",
+"date": "2026-03-29",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-78",
+"agent": "Codex",
+"date": "2026-04-13",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-79",
+"agent": "Codex",
+"date": "2026-01-07",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-80",
+"agent": "Claude Code",
+"date": "2026-09-03",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-81",
+"agent": "Cursor",
+"date": "2026-04-14",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-82",
+"agent": "Cursor",
+"date": "2026-03-05",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-83",
+"agent": "Aider",
+"date": "2026-07-07",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-84",
+"agent": "Claude Code",
+"date": "2026-07-23",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-85",
+"agent": "Cursor",
+"date": "2026-12-12",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-86",
+"agent": "Aider",
+"date": "2026-09-17",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-87",
+"agent": "Claude Code",
+"date": "2026-06-13",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-88",
+"agent": "Claude Code",
+"date": "2026-04-17",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-89",
+"agent": "Cursor",
+"date": "2026-01-13",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-90",
+"agent": "Codex",
+"date": "2026-08-26",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-91",
+"agent": "Claude Code",
+"date": "2026-06-23",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 3,
+"files": {}
+},
+{
+"id": "nightly-92",
+"agent": "Claude Code",
+"date": "2026-01-25",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-93",
+"agent": "Codex",
+"date": "2026-07-25",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-94",
+"agent": "Codex",
+"date": "2026-04-18",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-95",
+"agent": "Codex",
+"date": "2026-08-31",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-96",
+"agent": "Codex",
+"date": "2026-08-12",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-97",
+"agent": "Claude Code",
+"date": "2026-07-24",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-98",
+"agent": "Gemini CLI",
+"date": "2026-03-24",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-99",
+"agent": "Claude Code",
+"date": "2026-02-10",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-100",
+"agent": "Codex",
+"date": "2026-05-15",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-101",
+"agent": "Codex",
+"date": "2026-11-06",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-102",
+"agent": "Codex",
+"date": "2026-07-30",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-103",
+"agent": "Claude Code",
+"date": "2026-12-11",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-104",
+"agent": "Gemini CLI",
+"date": "2026-03-27",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 7,
+"files": {}
+},
+{
+"id": "nightly-105",
+"agent": "Claude Code",
+"date": "2026-09-14",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-106",
+"agent": "Claude Code",
+"date": "2026-10-10",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-107",
+"agent": "Cursor",
+"date": "2026-06-30",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-108",
+"agent": "Claude Code",
+"date": "2026-11-03",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-109",
+"agent": "Claude Code",
+"date": "2026-11-18",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-110",
+"agent": "Codex",
+"date": "2026-01-31",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 8,
+"files": {}
+},
+{
+"id": "nightly-111",
+"agent": "Claude Code",
+"date": "2026-06-06",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-112",
+"agent": "Codex",
+"date": "2026-07-22",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-113",
+"agent": "Cursor",
+"date": "2026-07-24",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-114",
+"agent": "Codex",
+"date": "2026-11-15",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 9,
+"files": {}
+},
+{
+"id": "nightly-115",
+"agent": "Codex",
+"date": "2026-01-15",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+},
+{
+"id": "nightly-116",
+"agent": "Cursor",
+"date": "2026-11-04",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 5,
+"files": {}
+},
+{
+"id": "nightly-117",
+"agent": "Codex",
+"date": "2026-02-12",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-118",
+"agent": "Codex",
+"date": "2026-07-12",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 4,
+"files": {}
+},
+{
+"id": "nightly-119",
+"agent": "Claude Code",
+"date": "2026-02-14",
+"topic": "Automated runs",
+"project": "nightly",
+"prompts": 1,
+"replies": 6,
+"files": {}
+}
+]
+}

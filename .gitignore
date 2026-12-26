@@ -1,0 +1,18 @@
+# your own data: real titles, file paths and project names
+conversations*.json
+names*.csv
+coverage*.md
+*.jsonl
+*.db
+*.sqlite*
+*.vscdb
+*.pkl
+
+# your finished page: remove this line if you want to publish it
+my-year*.html
+
+__pycache__/
+.venv/
+.env
+.claude/
+.codex/

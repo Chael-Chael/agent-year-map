@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title></title>
+<style>
+/* six topic colours in order: c1 c2 c5 c3 bad ref (blue, orange, black, light blue, gray, pale gray for automated runs) */
+:root{color-scheme:light;--ink:#101010;--page:#fff;--fg-muted:#6f6f78;--dash:#d1d1d1;--c1:#1d5fe0;--c2:#ff581c;--c3:#6a9cff;--c5:#000;--bad:#9a9a9a;--ref:#cfcfcf;--on3:#0b1a33;--on5:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-scheme=light]){color-scheme:dark;--ink:#ededed;--page:#0e0e0f;--fg-muted:#9a9aa3;--dash:#34343a;--c1:#5b8def;--c3:#a9c4f7;--c5:#fff;--bad:#808080;--ref:#3d3d3d;--on5:#141413}}
+:root[data-scheme=dark]{color-scheme:dark;--ink:#ededed;--page:#0e0e0f;--fg-muted:#9a9aa3;--dash:#34343a;--c1:#5b8def;--c3:#a9c4f7;--c5:#fff;--bad:#808080;--ref:#3d3d3d;--on5:#141413}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:400 16px/1.55 'Hanken Grotesk',Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{width:min(960px,calc(100% - 32px));margin:0 auto;padding:36px 0 40px}
+h1{margin:0;font-size:clamp(22px,3.4vw,31px);font-weight:700;line-height:1.3;letter-spacing:-.025em}
+.sum{margin:4px 0 0;color:var(--fg-muted);font-size:16px}
+.sum b,.cap b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.fig{position:relative;margin-top:24px}
+canvas{display:block;width:100%;user-select:none;-webkit-user-select:none}#over{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .16s}#over.on{opacity:1}@media (prefers-reduced-motion:reduce){#over{transition:none}}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:18px 0 0;padding:0;list-style:none;font-size:13px}
+.legend button{display:inline-flex;align-items:center;gap:7px;padding:2px 0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.legend button:focus-visible{outline:2px solid var(--c1);outline-offset:2px;border-radius:3px}
+.legend i{width:9px;height:9px;border-radius:50%}
+.legend span{color:var(--fg-muted);font-variant-numeric:tabular-nums}
+.legend[data-on] button{opacity:.4}.legend[data-on] button[aria-pressed=true]{opacity:1}
+.cap{margin:12px 0 0;color:var(--fg-muted);font-size:13px;line-height:1.55;text-wrap:pretty}
+.tip{position:absolute;z-index:3;max-width:260px;padding:8px 11px;border:1px solid var(--dash);border-radius:7px;background:var(--page);box-shadow:0 6px 18px rgba(0,0,0,.1);font-size:12.5px;line-height:1.45;pointer-events:none;white-space:nowrap}
+.tip[hidden]{display:none}.tip b{font-weight:650}.tip div{color:var(--fg-muted);font-variant-numeric:tabular-nums}
+</style></head><body><main>
+<h1 id="title"></h1><p class="sum" id="sum"></p>
+<div class="fig" id="fig"><canvas id="base"></canvas><canvas id="over"></canvas><div class="tip" id="tip" hidden></div></div>
+<ul class="legend" id="legend"></ul>
+<p class="cap">Each circle is one conversation, sized by its messages. Threads lead back to the agent, with my prompts counted beside its name. Gray lines join conversations that touched the same files. <span id="note"></span></p>
+</main>
+<script>
+// D: n = [x, y (from the centre), radius, topic, agent, date, prompts, replies], e = [circle, circle, strength 0..1], l = {circle: name, "|" breaks the line}
+const D=__DATA__;
+const TH=D.topics.map(t=>t[0]),AUTO=t=>D.topics[t][1],TK=['--c1','--c2','--c5','--c3','--bad','--ref'],ON=['#fff','#fff','--on5','--on3','#fff','--ink'];
+const W=1000,R=D.R,CX=500,TOP=34,BAR=14,CY=TOP+BAR+78+R,H=CY+R+8;
+const plain=s=>s.replace(/-\|/g,'-').replace(/\|/g,' '),safe=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const $=i=>document.getElementById(i),fig=$('fig'),base=$('base'),over=$('over'),tip=$('tip'),fmt=n=>n.toLocaleString('en-US');
+const N=D.n.map((a,i)=>({i,x:CX+a[0],y:CY+a[1],r:a[2],t:a[3],g:a[4],d:a[5],p:a[6],m:a[7],l:D.l[i],hx:CX+a[0],hy:CY+a[1],ox:CX+a[0],oy:CY+a[1],wake:0,lk:[]})),big=[...N].sort((a,b)=>b.r-a.r);
+document.title=$('title').textContent=D.title;$('note').textContent=D.note;$('sum').innerHTML=`<b>${fmt(D.conversations)}</b> conversations, <b>${fmt(D.prompts)}</b> prompts`;
+const cnt=TH.map((_,t)=>N.filter(n=>n.t===t).length);
+$('legend').innerHTML=TH.map((t,i)=>cnt[i]&&`<li><button type="button" aria-pressed="false" data-t="${i}"><i style="background:var(${TK[i]})"></i>${safe(t)} <span>${fmt(cnt[i])}</span></button></li>`).filter(Boolean).join('');
+// threads leave each bar in the left-to-right order of their targets, so they rarely cross
+const mx=Math.max(...D.agents.map(a=>a[1])),maxP=Math.max(...N.filter(n=>!AUTO(n.t)).map(n=>n.p)),T=[];
+const bars=D.agents.map((a,g)=>({name:a[0],c:a[1],h:5+66*(a[1]/mx)**.8,own:N.filter(n=>n.g===g&&!AUTO(n.t)).sort((p,q)=>p.x-q.x)}));
+for(const b of bars)for(const n of b.own)T.push(n.th={n,x:0,w:.45+2*(n.p/maxP)**.6});
+const E=D.e.map(([a,b,q],i)=>{const p=N[a],n=N[b],k=(i%2?1:-1)*(.06+(i*37%100)/750);return{a:p,b:n,q,k}}).sort((a,b)=>a.q-b.q);for(const e of E){e.a.lk.push(e);e.b.lk.push(e)}
+let S=1,V={},focus=-1;const css=k=>k[0]==='#'?k:V[k]??=getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+function thread(c,t){const y0=TOP+BAR,dy=t.n.y-y0;c.beginPath();c.moveTo(t.x,y0);c.bezierCurveTo(t.x,y0+dy*.42,t.x*.45+t.n.x*.55,y0+dy*.62,t.n.x,t.n.y);c.stroke()}
+function link(c,{a,b,k}){c.beginPath();c.moveTo(a.x,a.y);c.quadraticCurveTo((a.x+b.x)/2+(b.y-a.y)*k,(a.y+b.y)/2-(b.x-a.x)*k,b.x,b.y);c.stroke()}
+function dot(c,n,ring=1){c.beginPath();c.arc(n.x,n.y,n.r,0,7);c.fillStyle=css(TK[n.t]);c.fill();if(ring){c.lineWidth=n.r>8?1.1:.4;c.strokeStyle=css('--page');c.stroke()}}
+const on=t=>focus<0||focus===t;
+const all=()=>true;let ops=[];
+function lines(c,f){c.lineCap='round';for(const t of T)if(f(t.n)){c.globalAlpha=on(t.n.t)?(t.n.t===2||t.n.t===4?.2:.3):.03;c.strokeStyle=css(TK[t.n.t]);c.lineWidth=t.w;thread(c,t)}c.globalAlpha=1}
+function links(c,f){c.lineCap='round';c.strokeStyle=css('--fg-muted');for(const e of E)if(f(e.a,e.b)){c.globalAlpha=(on(e.a.t)&&on(e.b.t)?1:.1)*(.12+.68*e.q**.9);c.lineWidth=.35+8*e.q**1.3;link(c,e)}c.globalAlpha=1}
+function dots(c,f){for(const n of big)if(f(n)){c.globalAlpha=on(n.t)?1:.12;dot(c,n,on(n.t))}c.globalAlpha=1}
+function texts(c,f){c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';for(const o of ops)if(f(o.n)){const x=o.x+o.n.x-o.n.hx,y=o.y+o.n.y-o.n.hy;c.font=o.font;if(o.halo){c.lineWidth=4/S;c.strokeStyle=css('--page');c.strokeText(o.s,x,y)}c.fillStyle=css(o.ink);c.fillText(o.s,x,y)}}
+function clear(c){const d=window.devicePixelRatio||1;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,c.canvas.width,c.canvas.height);c.setTransform(d*S,0,0,d*S,0,0)}
+let z=13;const f=(z,b)=>`${b} ${z/S}px 'Hanken Grotesk',Inter,system-ui,sans-serif`;
+// each bar gets a slot as wide as its label; the free space is shared out between them. Too narrow: the counts go.
+let counts=true;
+function placeBars(c){const w=t=>c.measureText(t).width,gap=6/S,label=()=>bars.reduce((s,b)=>{c.font=f(z,600);b.nw=w(b.name);c.font=f(z,400);b.tw=b.nw+(counts?gap+w(fmt(b.c)):0);b.slot=Math.max(b.tw,2*b.h);return s+b.slot},0);
+ counts=true;let sum=label();if(sum+(bars.length-1)*8/S>W){counts=false;sum=label()}
+ const free=Math.max(0,W-sum)/bars.length;let x=free/2;for(const b of bars){b.x=x+b.slot/2;x+=b.slot+free;b.own.forEach((n,k)=>n.th.x=b.x-b.h+2*b.h*(k+.5)/b.own.length)}}
+function heads(c,only){c.textBaseline='middle';c.textAlign='left';const y=Math.max(7.5/S,TOP-13/S);
+ for(const b of bars){if(only&&b!==only)continue;c.fillStyle=css('--ink');c.fillRect(b.x-b.h,TOP,2*b.h,BAR);const x=b.x-b.tw/2;c.font=f(z,600);c.fillText(b.name,x,y);if(counts){c.fillStyle=css('--fg-muted');c.font=f(z,400);c.fillText(fmt(b.c),x+b.nw+6/S,y)}}}
+function draw(){
+ rest();V={};ops=[];const w=fig.clientWidth,dpr=window.devicePixelRatio||1;S=w/W;for(const c of[base,over]){c.width=w*dpr;c.height=H*S*dpr;c.style.height=H*S+'px'}
+ const c=base.getContext('2d');c.setTransform(dpr*S,0,0,dpr*S,0,0);
+ z=Math.max(S<.45?9.5:10.5,Math.min(13,13*S+1));placeBars(c);lines(c,all);links(c,all);dots(c,all);heads(c);
+ // labels: inside when they fit, otherwise the least covered spot around the circle; skipped when nothing is free
+ const done=[],hit=(x,y,w,h)=>done.some(d=>Math.abs(d[0]-x)<(d[2]+w)/2&&Math.abs(d[1]-y)<(d[3]+h)/2);c.textAlign='center';c.lineJoin='round';
+ for(const n of big.filter(n=>n.l&&on(n.t)).slice(0,S<.55?28:undefined)){const L=n.l.split('|');let fz=Math.min(z,12.5);c.font=f(fz,650);const m=Math.max(...L.map(s=>c.measureText(s).width)),lh=fz*1.12/S;
+  if(Math.hypot(m/2,lh*L.length/2-.2*lh)<n.r*1.12){const k=Math.min(1.25,n.r*.9/Math.hypot(m/2,lh*L.length/2));c.font=f(fz*k,650);c.fillStyle=css(ON[n.t]);L.forEach((s,j)=>ops.push({n,s,x:n.x,y:n.y+(j-(L.length-1)/2)*lh*k+.5,font:c.font,ink:ON[n.t]}));done.push([n.x,n.y,m*k,lh*k*L.length]);continue}
+  const s=plain(n.l),w=c.measureText(s).width+4/S,h=lh*1.15;let b=null;
+  for(const o of[4,11,20,32,46,62])for(const[ux,uy]of[[1,0],[-1,0],[0,-1],[0,1],[.75,-.75],[-.75,-.75],[.75,.75],[-.75,.75]]){const x=n.x+ux*(n.r+o+w/2),y=n.y+uy*(n.r+o+h/2);if(x-w/2<0||x+w/2>W||y+h/2>H||hit(x,y,w,h))continue;let q=o*6;
+   for(const v of N){const dx=Math.max(0,Math.abs(v.x-x)-w/2),dy=Math.max(0,Math.abs(v.y-y)-h/2),k=v.r-Math.hypot(dx,dy);if(k>0)q+=k*v.r*(v.r>9?2.2:1)}if(!b||q<b[0])b=[q,x,y]}
+  if(!b)continue;done.push([b[1],b[2],w,h]);ops.push({n,s,x:b[1],y:b[2],font:c.font,ink:'--ink',halo:1})}
+ texts(c,all);
+}
+// the hovered circle, its thread, its agent and the circles it shares files with stay lit; the rest is veiled (not while dragging)
+function hover(n,quiet){const c=over.getContext('2d');tip.hidden=!n||!!quiet;base.style.cursor=quiet&&n?'grabbing':n?'grab':'';over.classList.toggle('on',!!n);if(!n){if(quiet)clear(c);return}
+ clear(c);if(!quiet){c.globalAlpha=.45;c.fillStyle=css('--page');c.fillRect(0,0,W,H);c.globalAlpha=1;if(bars[n.g])heads(c,bars[n.g])}
+ c.lineCap='round';const k=E.filter(e=>e.a===n||e.b===n);c.strokeStyle=css('--ink');for(const e of k){c.globalAlpha=.6;c.lineWidth=.8+6*e.q;link(c,e)}
+ c.globalAlpha=1;if(n.th){c.lineWidth=1.8;c.strokeStyle=css(TK[n.t]);thread(c,n.th)}
+ for(const e of k)dot(c,e.a===n?e.b:e.a);dot(c,n);c.lineWidth=1.8;c.strokeStyle=css('--ink');c.beginPath();c.arc(n.x,n.y,n.r+2.6,0,7);c.stroke();texts(c,m=>m===n||k.some(e=>e.a===m||e.b===m));if(quiet)return;
+ const pl=(a,b)=>`${fmt(a)} ${b}${a===1?'':b==='reply'?'':'s'}`.replace(/reply$/,a===1?'reply':'replies');
+ tip.innerHTML=`<b>${safe(n.l?plain(n.l):TH[n.t])}</b><div>${bars[n.g]?safe(bars[n.g].name)+', ':''}${n.d}</div><div>${pl(n.p,'prompt')}, ${pl(n.m,'reply')}</div>${k.length?`<div>Shares files with ${k.length}</div>`:''}`;
+ const x=n.x*S,y=n.y*S;tip.style.left=Math.max(0,Math.min(fig.clientWidth-tip.offsetWidth,x-tip.offsetWidth/2))+'px';tip.style.top=(y-n.r*S-tip.offsetHeight-10<0?y+n.r*S+10:y-n.r*S-tip.offsetHeight-10)+'px'}
+// Every circle hangs on a spring at its own place. Drag one: it shoves the others aside, tugs the ones it shares files with, and all swing back.
+const DT=1/120,CELL=24,GW=Math.ceil(W/CELL)+2,GH=Math.ceil(H/CELL)+2,grid=Array.from({length:GW*GH},()=>[]),calm=matchMedia('(prefers-reduced-motion:reduce)'),still=document.createElement('canvas'),front=document.createElement('canvas'),words=document.createElement('canvas');
+let grab=null,aim=null,raf=0,clock=0,owed=0,free=0,live=new Set(),mark=0;const seen=new Int32Array(N.length);
+const box=(n,f)=>{const a=Math.max(0,(n.x-n.r)/CELL|0),b=Math.min(GW-1,(n.x+n.r)/CELL|0),c=Math.max(0,(n.y-n.r)/CELL|0),d=Math.min(GH-1,(n.y+n.r)/CELL|0);for(let y=c;y<=d;y++)for(let x=a;x<=b;x++)f(grid[y*GW+x])};
+function step(){
+ const w=calm.matches?14:9.5,z=calm.matches?1:.2,damp=Math.exp(-2*z*w*DT),soft=grab?1:Math.max(0,Math.min(1,(2.6-free)/1.4));if(!grab)free+=DT;
+ for(const n of N){if(!n.wake)continue;if(n===grab){const dx=(aim.x-n.x)*.3,dy=(aim.y-n.y)*.3,k=Math.min(1,18/(Math.hypot(dx,dy)||1));n.ox=n.x;n.oy=n.y;n.x+=dx*k;n.y+=dy*k;continue}
+  let ax=(n.hx-n.x)*w*w,ay=(n.hy-n.y)*w*w;for(const e of n.lk){const m=e.a===n?e.b:e.a,k=55*e.q*Math.min(1,m.r/n.r);ax+=k*(m.x-m.hx-n.x+n.hx);ay+=k*(m.y-m.hy-n.y+n.hy)}
+  let vx=(n.x-n.ox)*damp,vy=(n.y-n.oy)*damp;const v=Math.hypot(vx,vy);if(v>14){vx*=14/v;vy*=14/v}n.ox=n.x;n.oy=n.y;n.x+=vx+ax*DT*DT;n.y+=vy+ay*DT*DT}
+ for(const n of N)if(n.wake)for(const e of n.lk){const m=e.a===n?e.b:e.a;if(!m.wake&&e.q*Math.hypot(n.x-n.hx,n.y-n.hy)>1.5)m.wake=1}
+ if(soft>0)for(let pass=0;pass<2;pass++){for(const g of grid)g.length=0;for(const n of N)box(n,g=>g.push(n));
+  for(const n of N){if(!n.wake)continue;mark++;box(n,g=>{for(const m of g){if(m===n||seen[m.i]===mark)continue;seen[m.i]=mark;if(m.wake&&m.i<n.i)continue;
+   let dx=m.x-n.x,dy=m.y-n.y,d=Math.hypot(dx,dy);const min=Math.min(n.r+m.r+.6,Math.hypot(m.hx-n.hx,m.hy-n.hy));if(d>=min-.01)continue;if(d<.01){dx=.01;dy=0;d=.01}
+   // the lighter one gives way; a held circle does not
+   const a=n===grab?0:1/(n.r*n.r),b=m===grab?0:1/(m.r*m.r),k=(min-d)/d/(a+b)*.8*soft;m.wake=1;n.x-=dx*k*a;n.y-=dy*k*a;m.x+=dx*k*b;m.y+=dy*k*b}})}}
+ for(const n of N)if(n.wake&&n!==grab&&Math.abs(n.x-n.hx)+Math.abs(n.y-n.hy)<.06&&Math.abs(n.x-n.ox)+Math.abs(n.y-n.oy)<.01){n.wake=0;n.x=n.ox=n.hx;n.y=n.oy=n.hy}
+}
+// what has not moved is painted once into three layers; only the moving part is redrawn each frame
+function cache(){const w=N.filter(n=>n.wake);live=new Set(w);for(const n of N)if(!live.has(n)&&w.some(m=>Math.hypot(m.x-n.x,m.y-n.y)<m.r+n.r+(m===grab?70:34)))live.add(n);
+ const off=n=>!live.has(n);for(const c of[still,front,words]){c.width=base.width;c.height=base.height;clear(c.getContext('2d'))}
+ const a=still.getContext('2d'),b=front.getContext('2d');lines(a,off);links(a,(p,q)=>off(p)&&off(q));heads(a);dots(b,off);texts(words.getContext('2d'),off)}
+function paint(){if(N.some(n=>n.wake&&!live.has(n)))cache();const c=base.getContext('2d'),is=n=>live.has(n),lay=l=>{c.save();c.setTransform(1,0,0,1,0,0);c.drawImage(l,0,0);c.restore()};
+ clear(c);lay(still);lines(c,is);links(c,(p,q)=>is(p)||is(q));lay(front);dots(c,is);lay(words);texts(c,is)}
+function rest(){cancelAnimationFrame(raf);raf=0;grab=null;live=new Set();for(const n of N){n.wake=0;n.x=n.ox=n.hx;n.y=n.oy=n.hy}}
+function tick(t){raf=0;owed=Math.min(owed+Math.min(.05,(t-clock)/1000),.05);clock=t;while(owed>=DT){step();owed-=DT}
+ if(!N.some(n=>n.wake)){live=new Set();const c=base.getContext('2d');clear(c);lines(c,all);links(c,all);heads(c);dots(c,all);texts(c,all);last=null;return}
+ paint();if(grab)hover(grab,true);raf=requestAnimationFrame(tick)}
+let last=null;const at=e=>{const b=base.getBoundingClientRect();return{x:(e.clientX-b.left)/S,y:(e.clientY-b.top)/S}},
+ find=(p,q)=>{let m=null;for(const n of N){if(!on(n.t))continue;const d=Math.hypot(n.x-p.x,n.y-p.y)-n.r;if(d<q){q=d;m=n}}return m},
+ pick=e=>{if(grab)return;const m=find(at(e),7/S);if(m!==last){last=m;hover(m)}};
+const reach=(e,n)=>{const p=at(e);aim={x:Math.max(n.r,Math.min(W-n.r,p.x-n.gx)),y:Math.max(TOP+BAR+n.r+4,Math.min(H-n.r,p.y-n.gy))}};
+base.addEventListener('pointerdown',e=>{if(e.button)return;pick(e);const n=find(at(e),(e.pointerType==='touch'?9:5)/S);if(!n)return;const p=at(e);n.gx=p.x-n.x;n.gy=p.y-n.y;n.px=e.clientX;n.py=e.clientY;n.held=1;last=n;base.setPointerCapture(e.pointerId)});
+base.addEventListener('pointermove',e=>{const n=last;if(!grab&&n?.held&&Math.hypot(e.clientX-n.px,e.clientY-n.py)>3){grab=n;n.wake=1;n.ox=n.x;n.oy=n.y;if(!raf){clock=performance.now();owed=0;raf=requestAnimationFrame(tick)}}if(grab)reach(e,grab);else pick(e)});
+const drop=()=>{for(const n of N)n.held=0;if(!grab)return;grab=null;free=0;last=null;hover(null,true)};
+for(const k of['pointerup','pointercancel','lostpointercapture'])base.addEventListener(k,drop);
+base.addEventListener('pointerleave',()=>{if(!grab){last=null;hover(null)}});
+// on a phone, a finger on a circle drags it; anywhere else still scrolls the page
+base.addEventListener('touchstart',e=>{const m=find(at(e.touches[0]),0);if(m&&m.r*S>7)e.preventDefault()},{passive:false});
+$('legend').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const t=+b.dataset.t;focus=focus===t?-1:t;$('legend').toggleAttribute('data-on',focus>=0);for(const x of $('legend').querySelectorAll('button'))x.setAttribute('aria-pressed',+x.dataset.t===focus);last=null;hover(null);draw()});
+const q=new URLSearchParams(location.search).get('scheme');if(q)document.documentElement.dataset.scheme=q;
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);
+let pw=0;Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,1200))]).then(()=>new ResizeObserver(()=>{if(fig.clientWidth!==pw){pw=fig.clientWidth;last=null;hover(null);draw()}}).observe(fig));
+</script></body></html>
