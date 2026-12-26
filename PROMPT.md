@@ -29,15 +29,14 @@ If `example/` is missing, build it yourself from sections 5 and 6. A live versio
 
 ## 2. Find every conversation
 
-Do not stop at the agents you know. Scan first, then identify:
+The goal is every AI tool I had conversations with: command-line agents, editor assistants, desktop chat apps, tools that launch other agents, and ones I built myself. How you find them is up to you. The points below are the minimum, not the limit. If you are not sure something counts, put it in the coverage list and let me decide.
 
-1. Scan every folder in my home directory that starts with `.`, plus `~/.config`, `~/.local/share` and:
-   - Windows: `%APPDATA%` and `%LOCALAPPDATA%`, and the home directory inside WSL if there is one
-   - macOS: `~/Library/Application Support`
-2. Collect `.jsonl`, `.json`, `.db`, `.sqlite`, `.sqlite3`, `.vscdb` and `.pb` files, compressed copies (`.zst`, `.gz`), and `.aider.chat.history.md` files in my project folders. Skip `node_modules`, caches, extensions and files that ship with an app. Do not follow symbolic links.
-3. **Identify logs by content**, not by app name. In JSONL, look for fields such as role, user and assistant. In SQLite, list tables and columns and look for session, thread, conversation, message, item and part.
-4. Logs can add up to many gigabytes. Read them line by line, several files at a time, and never load a whole file into your own context.
-5. One agent can keep logs in several places: command line, desktop app, editor extension, several config folders, archives, and tools that launch agents for me. Check them all.
+1. Look from two sides, then compare. **What is installed**: apps, commands, editor extensions. **What is on disk**: files that contain conversations. Every AI tool you find on one side needs an explanation on the other.
+2. Search my whole home directory, including hidden folders, app data folders and project folders. If I keep projects on other drives or inside WSL, search those too.
+3. **Identify logs by content**, not by app name or file extension. Most are JSON, JSONL or SQLite, sometimes compressed (`.zst`, `.gz`). Others are Markdown, LevelDB, Protobuf or something else. Signs of a conversation: roles such as user and assistant, message lists, session or thread ids.
+4. Skip dependencies, caches and program files. An editor extension's code can be skipped, but not the data it saved. Do not follow symbolic links.
+5. Logs can add up to many gigabytes. Read them line by line, several files at a time, and never load a whole file into your own context.
+6. One agent can keep logs in several places: command line, desktop app, editor extension, several config folders, archives, and tools that launch agents for me. Check them all.
 
 Finish your own scan and list every agent you found before you look at this table. Then use it to check whether you missed any. Agents that are not in the table count just the same, and where the table is wrong, trust what you see:
 
@@ -122,7 +121,7 @@ In `files`, 3 means written and 1 means only read.
 | Dark | `#5b8def` | `#ff581c` | `#fff` | `#a9c4f7` | `#808080` | `#3d3d3d` | `#0e0e0f` |
 
 - Draw on canvas in this order: threads, gray lines, circles, top bars, text. Circles have a thin outline in the background color.
-- Each agent is a bar at the top, wider for more prompts, with its name and prompt count. 5 bars at most; the rest become Other.
+- Each agent is a bar at the top, wider for more prompts, with its name and prompt count. 5 bars at most: with more agents, the 4 with the most prompts and Other. Every agent still counts and stays listed separately in `coverage.md`.
 - Threads are cubic Bézier curves that leave the bar vertically, in the topic's color at about 0.3 opacity. They leave the bar in the left-to-right order of their targets, which keeps crossings low.
 - A nickname goes inside its circle if it fits. Otherwise it goes to the least covered spot beside it, with an outline in the background color. Names never overlap. On phones, show only the 28 largest.
 - Under the title: total conversations and total prompts. Under the picture: the topic legend and one short note on how to read it. No other text.
