@@ -39,7 +39,7 @@
 4. 日志加起来可能有好几个 GB。逐行读取，多个文件并行，不要把整个文件读进你自己的上下文。
 5. 同一个 agent 可能有好几处记录：命令行版、桌面版、编辑器插件、多个配置目录、归档目录，以及替你启动 agent 的管理工具。都要查。
 
-常见位置如下，只是起点。软件版本会改格式，以你实际看到的为准：
+先完成你自己的扫描，列出找到的所有 agent，再看下表，用它核对有没有漏掉的。表里没有的 agent 同样要算；表里的位置不对时，以实际看到的为准：
 
 | Agent | 位置 |
 |---|---|
@@ -47,7 +47,7 @@
 | Codex | `~/.codex/sessions/**/rollout-*.jsonl`、`~/.codex/archived_sessions/`（常压缩成 `.jsonl.zst`）、`~/.codex/state_*.sqlite`、`~/.codex/thread_history_*.sqlite` |
 | Antigravity | `~/.gemini/antigravity*/brain/*/.system_generated/logs/transcript.jsonl` |
 | OpenCode | `~/.local/share/opencode/opencode.db` |
-| Cursor | 应用数据目录的 `User/globalStorage/state.vscdb`：表 `cursorDiskKV`，键以 `composerData:`（对话）和 `bubbleId:`（消息）开头；另查 `~/.cursor/projects/` |
+| Cursor | 应用数据目录的 `User/globalStorage/state.vscdb`，以及 `~/.cursor/projects/` |
 | VS Code Copilot、Windsurf、Trae | 各自应用数据目录的 `User/globalStorage` 和 `User/workspaceStorage`（`state.vscdb`、`chatSessions`）；Windsurf 另查 `~/.codeium/windsurf` |
 | Copilot CLI | `~/.copilot/session-state/` |
 | Gemini CLI | `~/.gemini/tmp/*/chats/` |

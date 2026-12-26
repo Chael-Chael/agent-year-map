@@ -39,7 +39,7 @@ Do not stop at the agents you know. Scan first, then identify:
 4. Logs can add up to many gigabytes. Read them line by line, several files at a time, and never load a whole file into your own context.
 5. One agent can keep logs in several places: command line, desktop app, editor extension, several config folders, archives, and tools that launch agents for me. Check them all.
 
-Common locations, as a starting point. Formats change between versions, so trust what you see:
+Finish your own scan and list every agent you found before you look at this table. Then use it to check whether you missed any. Agents that are not in the table count just the same, and where the table is wrong, trust what you see:
 
 | Agent | Location |
 |---|---|
@@ -47,7 +47,7 @@ Common locations, as a starting point. Formats change between versions, so trust
 | Codex | `~/.codex/sessions/**/rollout-*.jsonl`, `~/.codex/archived_sessions/` (often compressed as `.jsonl.zst`), `~/.codex/state_*.sqlite`, `~/.codex/thread_history_*.sqlite` |
 | Antigravity | `~/.gemini/antigravity*/brain/*/.system_generated/logs/transcript.jsonl` |
 | OpenCode | `~/.local/share/opencode/opencode.db` |
-| Cursor | `User/globalStorage/state.vscdb` in its data folder: table `cursorDiskKV`, keys starting with `composerData:` (conversations) and `bubbleId:` (messages). Also `~/.cursor/projects/` |
+| Cursor | `User/globalStorage/state.vscdb` in its data folder, and `~/.cursor/projects/` |
 | VS Code Copilot, Windsurf, Trae | `User/globalStorage` and `User/workspaceStorage` in each app's data folder (`state.vscdb`, `chatSessions`). For Windsurf, also `~/.codeium/windsurf` |
 | Copilot CLI | `~/.copilot/session-state/` |
 | Gemini CLI | `~/.gemini/tmp/*/chats/` |
