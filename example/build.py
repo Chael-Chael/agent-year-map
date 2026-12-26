@@ -81,9 +81,25 @@ def layout(r, home, pairs, q, steps=100):
     return p
 
 
+def check(convs):
+    """Stops with a readable message instead of drawing wrong numbers."""
+    bad, seen = [], set()
+    for k, c in enumerate(convs):
+        who = c.get('id', f'number {k}')
+        for key, kind in (('id', str), ('agent', str), ('date', str), ('prompts', int), ('replies', int)):
+            if not isinstance(c.get(key), kind) or c[key] == '' or kind is int and c[key] < 0: bad.append(f'{who}: "{key}" is {c.get(key)!r}')
+        try: datetime.date.fromisoformat(str(c.get('date'))[:10])
+        except ValueError: bad.append(f'{who}: "date" must look like 2026-03-14')
+        if who in seen: bad.append(f'{who}: this id appears twice')
+        seen.add(who)
+    if not convs: bad.append('there are no conversations')
+    if bad: sys.exit(f'Problems in the input ({len(bad)}):\n  ' + '\n  '.join(bad[:10]))
+
+
 def main(src, template, out):
     data = json.load(open(src, encoding='utf-8'))
     topics, convs = data['topics'], data['conversations']
+    check(convs)
     index = {t['name']: k for k, t in enumerate(topics)}
     lost = [c.get('id') for c in convs if c.get('topic') not in index]
     if lost: sys.exit(f'{len(lost)} conversations have no known topic, e.g. {lost[:5]}. Topics: {list(index)}')
@@ -93,6 +109,7 @@ def main(src, template, out):
     r = radii(msg); pairs, q = file_links(convs); p = layout(r, anchors(convs, topics, r), pairs, q)
 
     mine = [c for c in convs if index[c['topic']] not in auto]
+    if not mine: sys.exit('Every conversation is in an automated topic, so there is nothing of yours to draw.')
     count = collections.Counter()
     for c in mine: count[c['agent']] += c['prompts']
     named = [a for a, _ in count.most_common(5 if len(count) <= 5 else 4)]
@@ -115,7 +132,7 @@ def main(src, template, out):
     i, j = cKDTree(p).query_pairs(2 * r.max(), output_type='ndarray').T
     over = r[i] + r[j] - np.linalg.norm(p[i] - p[j], axis=1)
     print(f'{out}: {len(html) / 1024:.0f} KB, {len(convs)} circles ({len(mine)} mine), {page["prompts"]} prompts, {len(q)} links, {len(page["l"])} names')
-    print(f'largest radius {r.max():.1f}, worst overlap {over.max():.1f}, furthest edge {(np.linalg.norm(p, axis=1) + r).max():.1f} of {R}; agents {page["agents"]}')
+    print(f'largest radius {r.max():.1f}, worst overlap {max(over, default=0):.1f}, furthest edge {(np.linalg.norm(p, axis=1) + r).max():.1f} of {R}; agents {page["agents"]}')
 
 
 if __name__ == '__main__':

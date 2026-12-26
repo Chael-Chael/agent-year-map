@@ -1,6 +1,6 @@
 # Task: draw my year of conversations with every AI agent as one picture I can play with
 
-You can read and write files on my computer. Find the conversations I had this year with **every** agent I used, and turn them into one standalone HTML file.
+You can read and write files on my computer. Find the conversations I had this year with **every** agent I used, and turn them into one standalone HTML file. In January, ask me whether I mean last year.
 
 The picture is a big circle packed with small ones. Each small circle is one conversation: its area is the number of messages, its color is the topic. The agents I used stand along the top, and a thin thread runs from each agent down to its conversations. Gray lines join conversations that changed the same files. The circles can be dragged: they shove the others aside and spring back when released.
 
@@ -10,7 +10,7 @@ The picture is a big circle packed with small ones. Each small circle is one con
 |---|---|
 | `example.html` | The finished picture. Open it first |
 | `sample.json` | The input format |
-| `build.py` | Works out links, sizes and layout, and packs the HTML (needs numpy and scipy) |
+| `build.py` | Works out links, sizes and layout, and packs the HTML (needs numpy and scipy; install them in a virtual environment if they are missing) |
 | `template.html` | Drawing, labels, hover, drag physics, light and dark colors |
 
 You write the extraction scripts, because the logs differ on every computer. Put the result in the format of `sample.json`, then run:
@@ -21,7 +21,7 @@ If `example/` is missing, build it yourself from sections 5 and 6. A live versio
 
 ## 1. Rules
 
-- Treat the logs as read-only. Open SQLite files in read-only mode (`file:...?mode=ro`) and never change a database that is in use.
+- Treat the logs as read-only. Open SQLite files in read-only mode (`file:...?mode=ro`). If a database is locked or its latest rows are missing, copy it together with its `-wal` and `-shm` files to a temporary folder, read the copy, and delete the copy when you are done.
 - Extract, count and draw with local scripts. Do not upload the logs to any service.
 - Whatever you read yourself is sent to your model provider, so read as little as you can. Scripts show you field names, counts and times only, never message text. Read titles and working folders only to sort and name conversations. If a title is not enough, read that conversation's first prompt, cut to 100 characters.
 - The final HTML may contain only: circle positions and sizes, topics, agents, dates, message counts, links and nicknames. No message text, original titles, file paths, project names, people's names, email addresses or keys.
@@ -34,28 +34,33 @@ Do not stop at the agents you know. Scan first, then identify:
 1. Scan every folder in my home directory that starts with `.`, plus `~/.config`, `~/.local/share` and:
    - Windows: `%APPDATA%` and `%LOCALAPPDATA%`, and the home directory inside WSL if there is one
    - macOS: `~/Library/Application Support`
-2. Collect `.jsonl`, `.json`, `.db`, `.sqlite`, `.sqlite3`, `.vscdb` and `.pb` files. Skip `node_modules`, caches, extensions and files that ship with an app. Do not follow symbolic links.
+2. Collect `.jsonl`, `.json`, `.db`, `.sqlite`, `.sqlite3`, `.vscdb` and `.pb` files, compressed copies (`.zst`, `.gz`), and `.aider.chat.history.md` files in my project folders. Skip `node_modules`, caches, extensions and files that ship with an app. Do not follow symbolic links.
 3. **Identify logs by content**, not by app name. In JSONL, look for fields such as role, user and assistant. In SQLite, list tables and columns and look for session, thread, conversation, message, item and part.
-4. One agent can keep logs in several places: command line, desktop app, editor extension, several config folders, archives, and tools that launch agents for me. Check them all.
+4. Logs can add up to many gigabytes. Read them line by line, several files at a time, and never load a whole file into your own context.
+5. One agent can keep logs in several places: command line, desktop app, editor extension, several config folders, archives, and tools that launch agents for me. Check them all.
 
 Common locations, as a starting point. Formats change between versions, so trust what you see:
 
 | Agent | Location |
 |---|---|
 | Claude Code | `~/.claude/projects/**/*.jsonl`, or the folder in `CLAUDE_CONFIG_DIR` if it is set |
-| Codex | `~/.codex/sessions/**/rollout-*.jsonl`, `~/.codex/archived_sessions/`, `~/.codex/state_*.sqlite`, `~/.codex/thread_history_*.sqlite` |
+| Codex | `~/.codex/sessions/**/rollout-*.jsonl`, `~/.codex/archived_sessions/` (often compressed as `.jsonl.zst`), `~/.codex/state_*.sqlite`, `~/.codex/thread_history_*.sqlite` |
 | Antigravity | `~/.gemini/antigravity*/brain/*/.system_generated/logs/transcript.jsonl` |
 | OpenCode | `~/.local/share/opencode/opencode.db` |
-| Cursor, Windsurf, Trae, VS Code Copilot | `User/globalStorage` and `User/workspaceStorage` in each app's data folder (`state.vscdb`, `chatSessions`). For Windsurf, also `~/.codeium/windsurf` |
-| Gemini CLI, Grok, Qwen, Kimi, Aider and others | The hidden folder of that name in the home directory. Aider often logs inside project folders |
+| Cursor | `User/globalStorage/state.vscdb` in its data folder: table `cursorDiskKV`, keys starting with `composerData:` (conversations) and `bubbleId:` (messages). Also `~/.cursor/projects/` |
+| VS Code Copilot, Windsurf, Trae | `User/globalStorage` and `User/workspaceStorage` in each app's data folder (`state.vscdb`, `chatSessions`). For Windsurf, also `~/.codeium/windsurf` |
+| Copilot CLI | `~/.copilot/session-state/` |
+| Gemini CLI | `~/.gemini/tmp/*/chats/` |
+| Aider | `.aider.chat.history.md` in each project folder |
+| Grok, Qwen, Kimi and others | The hidden folder of that name in the home directory |
 
-After the scan, give me a coverage list: for each agent, where its logs are, how many conversations, the first and last date, and whether they can be read. Include the encrypted and unreadable ones. Also tell me how many titles you need to read next and which model provider will receive them. Wait for my OK before reading titles. Save the list as `coverage.md`.
+After the scan, give me a coverage list: for each agent, where its logs are, how many conversations, the first and last date, and whether they can be read. Include the encrypted and unreadable ones. Also list what this computer cannot show: conversations on websites, in the cloud, or on my other computers. If I bring you an export or a `conversations.json` made on another computer, merge it by conversation id. Also tell me how many titles you need to read next and which model provider will receive them. Wait for my OK before reading titles. Save the list as `coverage.md`.
 
 ## 3. Extract and clean
 
-For each conversation, take: agent, start date (local time zone), working folder, number of my prompts, number of agent replies, and files read or written. Keep this year only.
+For each conversation, take: agent, start date (local time zone), working folder, number of my prompts, number of agent replies, and files read or written. Keep the conversations that started this year. If one repository is checked out in several folders (git worktrees, for example), write its files as paths inside the repository, so the gray lines still connect them.
 
-**My prompts** are only the ones I sent myself. Leave out tool results, system reminders, injected context, compaction summaries, command wrappers and "interrupted" markers.
+**My prompts** are only the ones I sent myself. Leave out tool results, system reminders, injected context, compaction summaries, command wrappers and "interrupted" markers. If a message mixes injected context with something I typed, remove the injected part and count the message.
 
 **Agent replies** are counted by unique message id. One reply is often split over several lines.
 
@@ -68,7 +73,7 @@ These distort the numbers badly, so handle each one:
 - **Conversations started by programs** go to "Automated runs": scheduled jobs, heartbeats, tests, calls made inside an app. A long prompt repeated word for word 20 times or more almost always comes from a program. These do not count as my prompts and get no thread.
 - **Empty conversations** are dropped.
 
-Some agents delete old logs. If an agent has almost nothing for the early months, say so in the notes. It does not mean I was not using it.
+Some agents delete old logs. Claude Code and Gemini CLI keep 30 days by default. If an agent has almost nothing for the early months, say so in the notes. It does not mean I was not using it.
 
 For each agent, check the prompt count and date of 5 random conversations against the raw logs. Look at roles, times and lengths, not at the text.
 
@@ -76,7 +81,7 @@ For each agent, check the prompt count and date of 5 random conversations agains
 
 **Topics**: 6 at most. The last one is always `Automated runs` (with `"auto": true`). Choose the others from what I actually did, such as Research, Building tools, Study, Site & creative, Everyday. Judge by working folder first, then changed files, then title. `project` is the project name. It only decides which circles gather together and never reaches the page.
 
-**Nicknames** go on the 60 to 90 largest circles, in `name`:
+**Nicknames** go on the 60 to 90 largest circles, or on the largest third if there are fewer than 200 conversations. Put them in `name`:
 
 - English, 1 to 4 words. `|` marks a line break, as in `Interview|boss fight`.
 - Playful, but about that conversation. Training a model: `GPU go|brrr`. Chasing progress: `Are we there yet?`. Reading docs: `RTFM`. Editing a résumé: `So, about|yourself`.
@@ -84,7 +89,7 @@ For each agent, check the prompt count and date of 5 random conversations agains
 - Public open-source projects may use their real name.
 - For job hunting, health, money, relationships, or anything internal to a company or school, use wording that does not reveal who or what it was.
 
-Save the full table (nickname, date, message count, original title) as `names.csv` for me to go through. `conversations.json`, `names.csv` and `coverage.md` contain real titles, paths or project names. Never publish them.
+Save the full table (nickname, date, message count, original title) as `names.csv` for me to go through. When I have changed or deleted some, put my version into `conversations.json` and build again. `conversations.json`, `names.csv` and `coverage.md` contain real titles, paths or project names. Never publish them.
 
 ## 5. Data format and layout
 
@@ -136,7 +141,7 @@ In `files`, 3 means written and 1 means only read.
 Open the finished page and look at screenshots. Reading the code is not enough:
 
 - [ ] The coverage list also has each agent's conversations and prompts after cleaning, and the totals match the picture
-- [ ] A script searched the HTML for my user name, email address, `C:\`, `/Users/`, `/home/`, every project name and every original title, and found none
+- [ ] A script searched the HTML for my user name, email address, `C:\`, `/Users/`, `/home/`, every project name and every original title, and found none. Public project names used as nicknames and ordinary words such as "site" may stay; list those for me
 - [ ] Viewed in light mode, dark mode and at 390px phone width: no overlapping or cut-off text, no sideways scrolling
 - [ ] Drag the largest circle and let go: every circle returns to its place, and dragging is smooth
 - [ ] Hover, legend filter and resizing the window mid-drag all work, with no console errors
