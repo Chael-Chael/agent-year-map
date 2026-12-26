@@ -80,13 +80,20 @@ For each agent, check the prompt count and date of 5 random conversations agains
 
 **Topics**: 6 at most. The last one is always `Automated runs` (with `"auto": true`). Choose the others from what I actually did, such as Research, Building tools, Study, Site & creative, Everyday. Judge by working folder first, then changed files, then title. `project` is the project name. It only decides which circles gather together and never reaches the page.
 
-**Nicknames** go on the 60 to 90 largest circles, or on the largest third if there are fewer than 200 conversations. Put them in `name`:
+**Nicknames** go on the 60 to 90 largest circles, or on the largest third if there are fewer than 200 conversations. Put them in `name`.
 
-- English, 1 to 4 words. `|` marks a line break, as in `Interview|boss fight`.
-- Playful, but about that conversation. Training a model: `GPU go|brrr`. Chasing progress: `Are we there yet?`. Reading docs: `RTFM`. Editing a résumé: `So, about|yourself`.
-- Not flat labels such as `Code review` or `Paper slides`.
+When you give me the coverage list, also ask which tone I want, with 3 examples of each. If I have no preference, go with playful:
+
+- **Playful**: training a model is `GPU go|brrr`, reading docs is `RTFM`, preparing for an interview is `Interview|boss fight`.
+- **Plain**: `Model|training`, `Reading docs`, `Interview|prep`.
+
+Both tones follow these rules:
+
+- English by default, 1 to 4 words, with `|` for a line break. If I want another language, use that.
+- I should remember the conversation when I see the name. No empty names such as `Misc` or `Chat 12`.
 - Public open-source projects may use their real name.
-- For job hunting, health, money, relationships, or anything internal to a company or school, use wording that does not reveal who or what it was.
+- Job hunting and applications can be playful, but never name the company, school or person.
+- Health, money, relationships, and anything internal to a company or school always get the plain tone and only a broad category, such as `Paperwork` or `Planning`. No jokes, and nothing that reveals who or what it was. If in doubt, leave the circle unnamed.
 
 Save the full table (nickname, date, message count, original title) as `names.csv` for me to go through. When I have changed or deleted some, put my version into `conversations.json` and build again. `conversations.json`, `names.csv` and `coverage.md` contain real titles, paths or project names. Never publish them.
 
