@@ -61,6 +61,8 @@ For each conversation, take: agent, start date (local time zone), working folder
 
 **My prompts** are only the ones I sent myself. Leave out tool results, system reminders, injected context, compaction summaries, command wrappers and "interrupted" markers. If a message mixes injected context with something I typed, remove the injected part and count the message.
 
+**Files read or written** are needed for every agent, not just the easy ones. They are usually in the arguments of tool calls, such as reading a file, editing a file or applying a patch, or in a separate edit history. Record only the path and whether it was read or written. If an agent's logs really have no file records, do not guess: write "no gray lines" for it in `coverage.md` and mention it in `note`, which appears under the picture.
+
 **Agent replies** are counted by unique message id. One reply is often split over several lines.
 
 These distort the numbers badly, so handle each one:
@@ -78,7 +80,7 @@ For each agent, check the prompt count and date of 5 random conversations agains
 
 ## 4. Topics and nicknames
 
-**Topics**: 6 at most. The last one is always `Automated runs` (with `"auto": true`). Choose the others from what I actually did, such as Research, Building tools, Study, Site & creative, Everyday. Judge by working folder first, then changed files, then title. `project` is the project name. It only decides which circles gather together and never reaches the page.
+**Topics**: 6 at most. The last one is always `Automated runs` (with `"auto": true`). Look at my conversations before you choose the others: working folder first, then changed files, then title. Research, Building tools, Study, Site & creative and Everyday are only examples, so do not copy them. Then show me each topic's name, its number of conversations and 3 typical nicknames or titles. Draw the picture after I confirm or change them. `project` is the project name. It only decides which circles gather together and never reaches the page.
 
 **Nicknames** go on the 60 to 90 largest circles, or on the largest third if there are fewer than 200 conversations. Put them in `name`.
 
